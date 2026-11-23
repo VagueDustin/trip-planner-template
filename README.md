@@ -352,6 +352,7 @@ the assistant's API key stay on the server and are only sent to the people they 
 
 It comes with no warranty and no security support. You run your own copy, so review it to the
 standard your trip needs before you put it on the internet, and keep its dependencies up to date.
+See [SECURITY.md](SECURITY.md).
 
 ## Credits and licence
 
