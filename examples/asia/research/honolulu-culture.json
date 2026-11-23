@@ -1,0 +1,35 @@
+[
+  {
+    "id": "honolulu-house-without-a-key-sunset",
+    "kind": "place",
+    "title": "House Without a Key: sunset Hawaiian music and hula (Halekulani)",
+    "title_local": null,
+    "city": "honolulu",
+    "area": "Waikiki",
+    "lat": 21.2774759,
+    "lon": -157.8318823,
+    "tags": [
+      "culture",
+      "photography",
+      "nightlife"
+    ],
+    "theme": "live-music",
+    "summary": "Waikiki's classic sunset spot: an open-air lanai under a kiawe tree with Diamond Head behind it, and live Hawaiian music and hula every evening. It's a calmer, more traditional sunset than the beach crowd, and good for photos.",
+    "do": "Take a front lanai table by 17:15, order something light, shoot the sunset past the kiawe tree, and stay for hula from 18:30 as Diamond Head goes dark.",
+    "tips": "The sunset cocktail tables are first-come and take no reservations, so arrive by about 17:15 for a front table; sunset is around 18:00 in late October. Hawaiian music runs 17:30-20:30 and hula 18:30-20:30. Book OpenTable only if you want a full dinner. Dress is casual resort wear: a shirt and footwear are required. Mobile payments aren't accepted, so bring a card. Prices are resort-level.",
+    "price": null,
+    "url": "https://www.halekulani.com/dining/house-without-a-key/",
+    "booking_url": null,
+    "hours": "Sunset cocktails and dinner nightly 17:00-21:30; music 17:30-20:30, hula 18:30-20:30",
+    "duration_min": 90,
+    "best_time": "sunset",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.halekulani.com/dining/house-without-a-key/",
+      "https://nominatim.openstreetmap.org/search?format=json&q=House+Without+a+Key+Honolulu"
+    ],
+    "confidence": "verified",
+    "checked": "2026-10-24"
+  }
+]

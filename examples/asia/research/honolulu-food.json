@@ -1,0 +1,68 @@
+[
+  {
+    "id": "honolulu-haleiwa-matsumoto-shave-ice",
+    "kind": "place",
+    "title": "Hale'iwa town and Matsumoto Shave Ice",
+    "title_local": "Haleʻiwa",
+    "city": "honolulu",
+    "area": "Hale'iwa (North Shore)",
+    "lat": 21.5911027,
+    "lon": -158.1029442,
+    "tags": [
+      "food",
+      "photography",
+      "shopping"
+    ],
+    "summary": "The North Shore's historic surf town, with surf shops, galleries and food trucks in plantation-era buildings, and Matsumoto's, one of the most famous shave ice shops in the islands. The natural late-afternoon break on a circle-island day.",
+    "do": "Get a Matsumoto shave ice with ice cream added, walk the plantation-era storefronts with a fast prime, then end at Ali'i Beach Park by the harbor for sunset.",
+    "tips": "Matsumoto Shave Ice (66-111 Kamehameha Hwy) is open 10:00-18:00 daily, with long lines, so a weekday mid-afternoon is easiest. Shave ice is finer than a snow cone; ice cream is an add-on you order separately. The old storefronts suit street photography with a 24-70 or a fast prime. For sunset, Hale'iwa Ali'i Beach Park by the harbor is close (park open 05:00-22:00, its lot from 06:00); there is street parking in town.",
+    "price": null,
+    "url": "https://matsumotoshaveice.com/",
+    "booking_url": null,
+    "hours": "Matsumoto 10:00-18:00 daily",
+    "duration_min": 75,
+    "best_time": "afternoon",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://matsumotoshaveice.com/",
+      "https://www.gohawaii.com/islands/oahu/regions/north-shore/haleiwa",
+      "https://www.honolulu.gov/dpr/park-closure-hours/",
+      "https://wanderlustyle.com/best-sunset-spots-oahu-2026/",
+      "https://nominatim.openstreetmap.org/search?format=json&q=Matsumoto+Shave+Ice"
+    ],
+    "confidence": "verified",
+    "checked": "2026-10-24"
+  },
+  {
+    "id": "honolulu-kahuku-giovannis-shrimp",
+    "kind": "place",
+    "title": "Kahuku shrimp trucks: Giovanni's garlic shrimp",
+    "title_local": null,
+    "city": "honolulu",
+    "area": "Kahuku (North Shore)",
+    "lat": 21.677198,
+    "lon": -157.9484211,
+    "tags": [
+      "food"
+    ],
+    "summary": "The classic circle-island lunch: a garlic-butter shrimp scampi plate over rice from Giovanni's, the best-known of the Kahuku shrimp trucks, right on the highway between La'ie and the North Shore.",
+    "do": "Order the garlic shrimp scampi plate over rice, peel the shrimp with your hands and keep wet wipes ready; arrive before 11:00 or after 14:00 to skip the line.",
+    "tips": "Lines can pass 30 minutes in peak season (Dec-Mar), so late October is easier; arrive before 11:00 or after 14:00 to skip the rush. Most Oahu trucks take cards, but carry some cash. Bring wet wipes, it's messy. Fumi's, the other famous name, no longer has a Kahuku stand.",
+    "price": "About $16 scampi plate",
+    "url": "https://www.giovannisshrimptruck.com/",
+    "booking_url": null,
+    "hours": "About 10:30-17:00 daily (some listings say 18:30)",
+    "duration_min": 45,
+    "best_time": "afternoon",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://howtoliveinhawaii.com/best-food-trucks-oahu/",
+      "https://www.kitv.com/island-life/island-life-live/testing-the-most-famous-garlic-shrimp-in-hawaii/video_17ee0b1e-0604-5f52-9e18-094c552a8019.html",
+      "https://nominatim.openstreetmap.org/search?format=json&q=Giovanni%27s+Shrimp+Truck+Kahuku"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-24"
+  }
+]

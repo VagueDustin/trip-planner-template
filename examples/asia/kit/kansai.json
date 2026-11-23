@@ -1,0 +1,111 @@
+{
+  "country": "Kansai",
+  "city": "kyoto",
+  "cities": [
+    "kyoto",
+    "osaka"
+  ],
+  "name": "Kyoto/Osaka",
+  "base": "tokyo",
+  "currency": "JPY",
+  "sections": [
+    {
+      "id": "transit",
+      "title": "Transit",
+      "facts": [
+        {
+          "label": "Your Suica works here",
+          "text": "Suica (or any Japanese IC card) works on Hankyu, JR West, the Kyoto City Subway and Osaka Metro. Top up before you head out; credit cards do not work at Kyoto subway gates.",
+          "source": "https://www2.city.kyoto.lg.jp/kotsu/webguide/en/tika/howtoride_tika.html",
+          "checked": "2026-11-08"
+        },
+        {
+          "label": "Tokyo to Kyoto on Nov 9",
+          "text": "Nozomi 67 leaves Tokyo at 10:48 and reaches Kyoto at 13:00: ¥14,170 reserved, ¥13,970 on smartEX (the app takes up to 6 people on one booking), ¥13,320 non-reserved. A bag over 160 cm in total needs an oversized-baggage seat booked with the ticket.",
+          "source": "https://smart-ex.jp/en/product/plan/service/",
+          "checked": "2026-11-08",
+          "urgent": true
+        },
+        {
+          "label": "Kyoto to Osaka",
+          "text": "Hankyu from Karasuma to Osaka-Umeda: 42 minutes, ¥410, about every 10 minutes, no seat fee. Karasuma (exit 22) is a 12-minute walk from the Kyoto apartment. JR Special Rapid from Kyoto Station is 28 minutes and ¥580, but you ride the subway to Kyoto Station first.",
+          "source": "https://transit.yahoo.co.jp/",
+          "checked": "2026-11-08"
+        },
+        {
+          "label": "Around Kyoto",
+          "text": "Karasuma-Oike (exit 4-1) is a 5-minute walk from the Kyoto apartment, on both the Karasuma and Tozai lines. Kyoto Station is 5 minutes and ¥220. Subway fares run ¥220 to ¥360. A subway 1-day pass is ¥800 and pays off at about four rides; the ¥1,100 subway-and-bus pass only on a bus-heavy day.",
+          "source": "https://www2.city.kyoto.lg.jp/kotsu/webguide/en/tika/howtoride_tika.html",
+          "checked": "2026-11-08"
+        },
+        {
+          "label": "Around Osaka",
+          "text": "Osaka Metro fares run ¥190 to ¥390. The weekday 1-day pass is ¥820 and pays off at four ¥240 rides, but it does not cover the Hankyu from Kyoto.",
+          "source": "https://subway.osakametro.co.jp/en/guide/fare/category_digital_tickets/digital_tickets/digital_joshaken.php",
+          "checked": "2026-11-08"
+        },
+        {
+          "label": "To KIX on Nov 13",
+          "text": "Leave the Kyoto apartment by 12:45 for Haruka 31 from Kyoto Station platform 30 at 13:30, reaching KIX at 14:50, ¥3,060 non-reserved. Terminal 2 has no train: from the station go to Aeroplaza and ride the free shuttle bus, 7 to 9 minutes. Check-in is at the counter and closes about 15:50. With tax-free goods to clear, leave by 12:15 for Haruka 29 at 13:00 instead.",
+          "source": "https://www.westjr.co.jp/travel-information/en/tickets-passes/oneway/haruka/",
+          "checked": "2026-11-08",
+          "urgent": true
+        },
+        {
+          "label": "Bags at the Kyoto apartment",
+          "text": "The Kyoto apartment stores bags free from 7:00 to 22:00 on your check-in and check-out days. Space is limited, so tell the desk or email ahead. Check-in is 15:00 and check-out 11:00. Back after 22:00 on check-in day? Tell them ahead that you will check in late.",
+          "source": "https://www.japan.travel/en/plan/",
+          "checked": "2026-11-08"
+        }
+      ]
+    },
+    {
+      "id": "last-trains",
+      "title": "Last trains",
+      "facts": [
+        {
+          "label": "Osaka back to Kyoto",
+          "text": "Aim for the 23:15 Hankyu from Osaka-Umeda (Karasuma at 00:02). Leave Dotonbori or Namba by 22:40, Shinsekai by 22:45, or take the 23:06 Sakaisuji Line from Nipponbashi. Spares are the 23:30 and the last 23:45. From Namba the last Midosuji Line that connects is 23:23.",
+          "source": "https://transit.yahoo.co.jp/",
+          "checked": "2026-11-08"
+        },
+        {
+          "label": "JR from Osaka",
+          "text": "The 23:00 Special Rapid (Kyoto 23:29) is the last that connects to the subway. The 23:40 and last 00:00 still run, but you need a taxi from Kyoto Station.",
+          "source": "https://transit.yahoo.co.jp/",
+          "checked": "2026-11-08"
+        },
+        {
+          "label": "Inside Kyoto",
+          "text": "Last Karasuma Line from Kyoto Station to Karasuma-Oike is 23:47. Last Tozai Line from Sanjo-Keihan is 23:49. After that it is a walk or a taxi back to the Kyoto apartment.",
+          "source": "https://transit.yahoo.co.jp/",
+          "checked": "2026-11-08"
+        }
+      ]
+    },
+    {
+      "id": "emergency",
+      "title": "Emergency",
+      "facts": [
+        {
+          "label": "Police 110, fire and ambulance 119",
+          "text": "Free from any phone. Japan's 119 has English-speaking staff; say where you are, or have someone read out the address.",
+          "source": "https://jp.usembassy.gov/services/calling-for-help/",
+          "checked": "2026-10-24"
+        },
+        {
+          "label": "Japan Visitor Hotline +81-50-3816-2787",
+          "text": "JNTO, 24/7, English. For illness, accidents, disasters and general help. From a Japanese phone: 050-3816-2787.",
+          "source": "https://www.japan.travel/en/plan/hotline/",
+          "checked": "2026-10-24"
+        },
+        {
+          "label": "Your consulate (US: +81-6-6315-5900)",
+          "text": "Look up your own country's before you fly. For US passport holders, American Citizen Services handles a lost passport, an arrest or other serious trouble. From a Japanese phone: 06-6315-5900. 2-11-5 Nishitenma, Kita-ku, Osaka. The State Department's 24/7 line from abroad: +1-202-501-4444.",
+          "source": "https://jp.usembassy.gov/services/emergency-contact/",
+          "checked": "2026-11-08"
+        }
+      ]
+    }
+  ]
+}

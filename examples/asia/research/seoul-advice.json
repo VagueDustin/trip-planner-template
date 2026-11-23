@@ -1,0 +1,65 @@
+[
+  {
+    "id": "seoul-animal-cafes-note",
+    "advice": true,
+    "kind": "place",
+    "title": "Animal cafes: what changed (raccoon, meerkat, fox)",
+    "title_local": "야생동물카페",
+    "city": "seoul",
+    "area": "Citywide",
+    "lat": null,
+    "lon": null,
+    "tags": [
+      "themed-bar"
+    ],
+    "theme": "animal-cafe",
+    "summary": "Raccoon and meerkat cafes are on their way out and welfare groups advise skipping them.",
+    "tips": "If you want an animal cafe, cat or dog cafes (domestic animals) are outside the ban. Any wild-animal cafe still offering hands-on contact is breaking the law.",
+    "price": null,
+    "url": null,
+    "booking_url": null,
+    "hours": null,
+    "duration_min": 30,
+    "best_time": "any",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://www.koreatimes.co.kr/southkorea/society/20231213/neither-activists-nor-industry-happy-with-ban-on-wild-animal-cafes",
+      "https://www.koreaherald.com/article/3280930"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-23"
+  },
+  {
+    "id": "seoul-snack-street-cart-advice",
+    "kind": "place",
+    "title": "Street-cart snacks in the cold: hotteok, bungeoppang, eomuk",
+    "title_local": "호떡, 붕어빵, 어묵",
+    "city": "seoul",
+    "area": "Citywide",
+    "lat": null,
+    "lon": null,
+    "tags": [
+      "food",
+      "snack"
+    ],
+    "advice": true,
+    "summary": "As it turns cold, carts by subway exits and markets start selling hotteok, fish-shaped bungeoppang filled with red bean, and eomuk fish-cake skewers simmering in broth. They are the cheapest snacks in Korea and worth a stop whenever you see steam.",
+    "tips": null,
+    "do": "Point and hold up fingers for how many; at an eomuk cart, eat the skewers standing there, sip the broth from a paper cup, and pay for the sticks you used when you leave.",
+    "price": "₩500-2,000 a piece",
+    "url": null,
+    "booking_url": null,
+    "hours": null,
+    "duration_min": 15,
+    "best_time": "any",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://blog.namanecard.com/seoul-street-food-guide-2026-gwangjang-myeongdong-ko/",
+      "https://v.daum.net/v/x1ARDclfpj"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-27"
+  }
+]

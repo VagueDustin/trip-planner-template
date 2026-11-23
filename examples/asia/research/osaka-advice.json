@@ -1,0 +1,61 @@
+[
+  {
+    "id": "osaka-advice-last-trains-to-kyoto",
+    "kind": "place",
+    "title": "Last trains from Osaka back to Karasuma (hotel)",
+    "title_local": "大阪から烏丸への終電",
+    "city": "osaka",
+    "area": "Osaka to Kyoto",
+    "lat": null,
+    "lon": null,
+    "tags": [
+      "nightlife"
+    ],
+    "advice": true,
+    "summary": "You sleep in Kyoto, so every Osaka night ends with the Hankyu express that reaches Karasuma at 00:32. Anything that opens late or runs past midnight only works if you plan to pay for a long taxi.",
+    "tips": "Shinsaibashi 23:30 and Namba 23:19, by Midosuji Line and then a walking transfer to the Hankyu express (from Namba the change is Nishinakajima-Minamigata to Minamikata). Nippombashi 23:30 and Ebisucho 23:28, by Sakaisuji Line to Awaji, then change to Hankyu. Fare 650 yen by IC card from the subway stations. Leave 15 minutes of margin and check the route in a transit app that evening, since the page showed only its first few results.",
+    "do": "Set a phone alarm for 22:50 in Namba, or 23:15 near Umeda.",
+    "price": "About ¥650 by IC card",
+    "url": "https://transit.yahoo.co.jp/",
+    "booking_url": null,
+    "hours": null,
+    "duration_min": null,
+    "best_time": "night",
+    "booking": null,
+    "dates": [],
+    "sources": [],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "osaka-advice-touts-bar-charges",
+    "kind": "place",
+    "title": "Touts and surprise bar charges in Minami",
+    "title_local": "客引きとぼったくりに注意",
+    "city": "osaka",
+    "area": "Namba / Shinsaibashi / Soemon-cho",
+    "lat": null,
+    "lon": null,
+    "tags": [
+      "nightlife"
+    ],
+    "advice": true,
+    "summary": "Friendly strangers who invite you for a drink in Minami can leave you with a huge bill.",
+    "tips": "Police told him it was not fraud and that he should have asked whether the pair worked for the bar and whether their drinks would be billed to him; he settled for ¥20,000 after several hours. So only go to places you chose yourself, and walk past anyone who offers to take you to a bar. Concept bars add their own costs: time charges that extend automatically, staff drinks and photos. Before you sit down, ask for the price list and the total per hour, and agree which extras you want. Carry enough cash or a card to cover what you ordered.",
+    "do": "Open the map to the address yourself, say 'kekkou desu' (no thank you) and keep walking if someone approaches. Check the time on your phone when you sit down.",
+    "price": null,
+    "url": "https://www.thestandard.com.hk/news/article/319179/HK-mans-Osaka-stroll-turns-costly-as-friendly-drinks-escalate-into-60000-bill",
+    "booking_url": null,
+    "hours": null,
+    "duration_min": null,
+    "best_time": "night",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://www.thestandard.com.hk/news/article/319179/HK-mans-Osaka-stroll-turns-costly-as-friendly-drinks-escalate-into-60000-bill",
+      "https://succubus.tokyo/succubus-morrigan/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  }
+]

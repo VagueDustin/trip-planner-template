@@ -1,0 +1,100 @@
+[
+  {
+    "id": "kyoto-animate-shinkyogoku-otaku-walk",
+    "kind": "place",
+    "title": "Animate Kyoto and the Shinkyogoku otaku shops",
+    "title_local": "アニメイト京都（新京極）",
+    "city": "kyoto",
+    "area": "Shinkyogoku / Teramachi",
+    "lat": 35.0053633,
+    "lon": 135.7676076,
+    "tags": [
+      "anime",
+      "shopping",
+      "rainy-day"
+    ],
+    "summary": "A short walk that links Kyoto's small otaku strip: Animate on Shinkyogoku, then Lashinbang and Melonbooks nearby. It is no Akihabara, but it fits between dinner and a night in Kiyamachi.",
+    "tips": "Animate Kyoto is on 2F of the Passaggio (Yoshimoto) building on Shinkyogoku, south of Takoyakushi, open 11:00-21:00. Lashinbang has a main branch and a No. 2 branch around Shijo-Kawaramachi, and the second shares a building with Melonbooks, reached by an outside elevator. The Animate store page shows no Arknights or Endfield fair for your dates, so do not plan around one; the page links a fair search if you want to check a title.",
+    "do": "Do Animate for new goods first, then Lashinbang for used character goods and figures. Ask staff with a translation app whether they carry Arknights items, and shop for goods from your favourite series.",
+    "price": "Free to browse",
+    "url": "https://www.animate.co.jp/shop/kyoto/",
+    "booking_url": null,
+    "hours": "Animate Kyoto 11:00-21:00; other shops vary",
+    "duration_min": 75,
+    "best_time": "afternoon",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.animate.co.jp/shop/kyoto/",
+      "https://cmex.kyoto/2025/02/19/48661/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-demachi-masugata-tamako-market",
+    "kind": "place",
+    "title": "Demachi Masugata Shopping Street (Tamako Market pilgrimage)",
+    "title_local": "出町桝形商店街",
+    "city": "kyoto",
+    "area": "Demachi",
+    "lat": 35.030286,
+    "lon": 135.7688579,
+    "tags": [
+      "anime",
+      "photography",
+      "free",
+      "culture"
+    ],
+    "theme": "anime-pilgrimage",
+    "summary": "The real shopping arcade that Kyoto Animation's Tamako Market was based on, close to the Kamo River delta. It is a working neighbourhood street, so it doubles as a slice of everyday Kyoto you would not see downtown.",
+    "tips": "A few minutes on foot from Keihan Demachiyanagi Station. Free. Shop hours vary by store, and the mochi and fish shops that inspired the show are real businesses, so keep it quiet, buy something and don't photograph shop staff without asking. Demachi Futaba's mame-mochi, nearby, is the classic snack; check its hours and expect a queue.",
+    "do": "Walk the arcade from the west entrance and match the storefronts to the show, buy a mochi or a snack, then shoot the Kamo River delta stepping stones just to the east, a good combination of anime and photography.",
+    "price": "Free",
+    "url": null,
+    "booking_url": null,
+    "hours": "Varies by shop",
+    "duration_min": 60,
+    "best_time": "morning",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://www.travel.co.jp/guide/article/1367/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-international-manga-museum",
+    "kind": "place",
+    "title": "Kyoto International Manga Museum",
+    "title_local": "京都国際マンガミュージアム",
+    "city": "kyoto",
+    "area": "Karasuma-Oike",
+    "lat": 35.0116959,
+    "lon": 135.7591764,
+    "tags": [
+      "anime",
+      "culture",
+      "rainy-day"
+    ],
+    "summary": "A manga museum in a former primary school where the shelves are the point: you pull volumes off the walls and read.",
+    "tips": "The museum says hours can change without notice. Kamishibai (paper theatre) has its own schedule on the site; times for your dates were not listed on the pages read.",
+    "do": "Go straight to the long wall of manga shelves, pull a few volumes and browse them, then look for the kamishibai corner if a performance is on.",
+    "price": "¥1,200 adults",
+    "url": "https://kyotomm.jp/en/",
+    "booking_url": null,
+    "hours": "10:00-17:00 (last admission 16:30), closed Wednesdays",
+    "duration_min": 120,
+    "best_time": "afternoon",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://kyotomm.jp/en/opentime-cost/",
+      "https://kyotomm.jp/en/calendar/",
+      "https://kyotomm.jp/en/"
+    ],
+    "confidence": "verified",
+    "checked": "2026-11-08"
+  }
+]

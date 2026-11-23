@@ -1,0 +1,130 @@
+[
+  {
+    "id": "seoul-animate-hongdae",
+    "kind": "place",
+    "title": "Animate Hongdae",
+    "title_local": "애니메이트 홍대점",
+    "city": "seoul",
+    "area": "Hongdae",
+    "lat": 37.55792,
+    "lon": 126.926135,
+    "tags": [
+      "anime",
+      "shopping",
+      "rainy-day"
+    ],
+    "summary": "Seoul's best-known Japanese anime goods chain store, right on the Gyeongui Line Forest Park edge in Hongdae. Easy anchor for an anime shopping afternoon.",
+    "do": "Browse the Korean-edition manga and the Japan-imported goods for Korea-only items you can't get in Akihabara, then head out to the nearby arcades and coin karaoke.",
+    "tips": "Korean editions of manga and Japan-imported goods; compare prices with Akihabara before buying duplicates. Combine with the arcades and coin karaoke nearby.",
+    "price": "Free entry",
+    "url": null,
+    "booking_url": null,
+    "hours": "Roughly late morning to evening; check before going",
+    "duration_min": 60,
+    "best_time": "afternoon",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.openstreetmap.org/search?query=%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%ED%8A%B8%20%ED%99%8D%EB%8C%80%EC%A0%90"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-23"
+  },
+  {
+    "id": "seoul-otaku-dooly-museum",
+    "kind": "place",
+    "title": "Dooly Museum (Dobong)",
+    "title_local": "둘리뮤지엄",
+    "city": "seoul",
+    "area": "Ssangmun-dong (Dobong-gu)",
+    "lat": 37.6524379,
+    "lon": 127.0276565,
+    "tags": [
+      "anime",
+      "culture",
+      "rainy-day"
+    ],
+    "summary": "A museum for Dooly the Little Dinosaur, Korea's classic cartoon character from manhwa and TV animation, in Ssangmun-dong, the neighbourhood where the story is set. A look at Korean animation that you will not get from Japanese shops.",
+    "tips": "6 Siroubong-ro 1-gil, Dobong-gu. It's aimed at kids, so go for the animation history and the goods, and pair it with a morning on the Bukhansan or Dobongsan side of the city.",
+    "do": "Walk the exhibits to see how Dooly went from comic pages to TV, take the photo with the Dooly figures, and pick up Dooly goods you will not find outside Korea.",
+    "price": "₩4,000",
+    "url": "https://www.doolymuseum.or.kr/",
+    "booking_url": null,
+    "hours": "10:00-18:00 (last entry 17:00), closed Mondays",
+    "duration_min": 75,
+    "best_time": "afternoon",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.doolymuseum.or.kr/",
+      "https://en.wikivoyage.org/wiki/Seoul/North"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-27"
+  },
+  {
+    "id": "seoul-otaku-korea-manhwa-museum",
+    "kind": "place",
+    "title": "Korea Manhwa Museum (Bucheon)",
+    "title_local": "한국만화박물관",
+    "city": "seoul",
+    "area": "Bucheon (Gilju-ro)",
+    "lat": 37.5087778,
+    "lon": 126.742141,
+    "tags": [
+      "anime",
+      "culture",
+      "rainy-day"
+    ],
+    "summary": "The national museum of Korean comics, run by the Korea Manhwa Contents Agency: a permanent exhibition on manhwa history, special exhibitions, a large manhwa library with a reading room, and a cinema. It's where you see how Korean comics grew into today's webtoons, and a good rainy-day trip west of Seoul.",
+    "tips": "1 Gilju-ro, Wonmi-gu, Bucheon, a minute from Samsan Gymnasium Station (Line 7) Exit 5.",
+    "do": "Do the permanent exhibition for the history, see what the special exhibition hall has that week, then sit in the manhwa library and leaf through old Korean comics.",
+    "price": "₩5,000",
+    "url": "https://www.komacon.kr/comicsmuseum/",
+    "booking_url": null,
+    "hours": "10:00-18:00 (last entry 17:00), closed Mondays",
+    "duration_min": 120,
+    "best_time": "afternoon",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.komacon.kr/comicsmuseum/",
+      "https://en.wikivoyage.org/wiki/Bucheon"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-27"
+  },
+  {
+    "id": "seoul-yongsan-ipark-mall",
+    "kind": "place",
+    "title": "Yongsan I'Park Mall (Pokemon, Nintendo, PlayStation, Dopamine Station)",
+    "title_local": "용산 아이파크몰",
+    "city": "seoul",
+    "area": "Yongsan",
+    "lat": 37.529772,
+    "lon": 126.964742,
+    "tags": [
+      "anime",
+      "games",
+      "shopping",
+      "rainy-day"
+    ],
+    "summary": "The mall above Yongsan Station has become Seoul's subculture hub: Korea's largest Nintendo shop, a PlayStation store, the official Pokemon Card Shop and Dopamine Station (anime and game character goods, mechanical keyboards, capsule toys).",
+    "do": "Start at the Pokemon Card Shop on 8F, then find the Nintendo shop, PlayStation store and Dopamine Station on the mall directory and work the capsule toys before walking to the old electronics market.",
+    "tips": "Pokemon Card Shop is on 8F (about 10:30-20:30). Floors for the Nintendo shop and Dopamine Station not confirmed: check the mall directory. Walk across to the old Yongsan Electronics Market afterwards.",
+    "price": "Free entry",
+    "url": null,
+    "booking_url": null,
+    "hours": "Mall roughly 10:30-22:00; shop hours vary",
+    "duration_min": 120,
+    "best_time": "afternoon",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.koreatimes.co.kr/lifestyle/trends/20260421/yongsan-shopping-complex-in-seoul-emerges-as-subculture-hub-embracing-consumer-shift",
+      "https://mom-mom.net/en/travel/places/67d3d63675fa1a4213da4646"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-23"
+  }
+]

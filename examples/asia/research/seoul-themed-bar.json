@@ -1,0 +1,69 @@
+[
+  {
+    "id": "seoul-night-alice-cheongdam",
+    "kind": "place",
+    "title": "Alice Cheongdam, Wonderland speakeasy behind a flower shop",
+    "title_local": "앨리스 청담",
+    "city": "seoul",
+    "area": "Cheongdam (Gangnam)",
+    "lat": 37.52669,
+    "lon": 127.040953,
+    "tags": [
+      "themed-bar",
+      "nightlife"
+    ],
+    "theme": "speakeasy",
+    "summary": "An Alice in Wonderland speakeasy: follow the white rabbit signs into a flower shop, through a secret door at the back and down to a wood-panelled bar where the signature cocktails are drawn from the story. No.",
+    "do": "Follow the white rabbit signs into the flower shop and find the secret door at the back. Order a story-themed signature cocktail, or the old fashioned reviewers rave about.",
+    "tips": "Open 18:00-02:00, to 03:00 on Fridays and Saturdays. Reviewers rave about the service and the old fashioned. Book on CatchTable (linked from the bar's Instagram, alice_cheongdam) a few days ahead, or walk in right at 18:00. B1, 47 Dosan-daero 55-gil, 3 minutes from Apgujeong Rodeo Station; Zest is two minutes down the same street.",
+    "price": "Cocktails ₩25,000-28,000, plus a table charge",
+    "url": "https://www.instagram.com/alice_cheongdam/",
+    "booking_url": "https://app.catchtable.co.kr/ct/shop/alice_cheongdam",
+    "hours": "Sun-Thu 18:00-02:00, Fri-Sat 18:00-03:00",
+    "duration_min": 90,
+    "best_time": "evening",
+    "booking": "recommended",
+    "dates": [],
+    "sources": [
+      "https://www.the50.com/bars/asia/the-list/alice.html",
+      "https://place.map.kakao.com/26857068",
+      "https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260729/seoul-claims-4-spots-on-asias-50-best-bars-2026-zest-retains-no-2-ranking",
+      "https://www.instagram.com/alice_cheongdam/"
+    ],
+    "confidence": "verified",
+    "checked": "2026-10-24"
+  },
+  {
+    "id": "seoul-yare-yare-ojosama",
+    "kind": "place",
+    "title": "Yare Yare Ojosama butler and maid cafe",
+    "title_local": "야레야레 오죠사마",
+    "city": "seoul",
+    "area": "Hongdae (Wausan-ro 14-gil)",
+    "lat": 37.550092,
+    "lon": 126.923372,
+    "tags": [
+      "themed-bar",
+      "anime"
+    ],
+    "theme": "butler-cafe",
+    "summary": "Butler and maid concept cafe with set menus, a costume option and a photo with staff. Another themed option in the Hongdae area.",
+    "do": "Book an English set, order the set menu, try the costume option if you like, and finish with the staff photo; chat with the butlers and maids about the theme.",
+    "tips": "English booking sets run roughly US$16-34.",
+    "price": "About US$16-34 per set (booking site)",
+    "url": null,
+    "booking_url": "https://www.travelocity.com/things-to-do/yare-yare-ojosama-butler-maid-cafe-experience.a49110581.activity-details",
+    "hours": "Check the booking page",
+    "duration_min": 90,
+    "best_time": "afternoon",
+    "booking": "recommended",
+    "dates": [],
+    "sources": [
+      "https://www.travelocity.com/things-to-do/yare-yare-ojosama-butler-maid-cafe-experience.a49110581.activity-details",
+      "https://en.wikipedia.org/wiki/Butler_caf%C3%A9",
+      "https://www.wotif.com/things-to-do/yare-yare-ojosama-butler-maid-cafe-experience.a49110581.activity-details"
+    ],
+    "confidence": "unverified",
+    "checked": "2026-10-23"
+  }
+]

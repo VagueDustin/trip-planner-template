@@ -1,0 +1,205 @@
+{
+  "country": "Korea",
+  "city": "seoul",
+  "currency": "KRW",
+  "sections": [
+    {
+      "id": "entry",
+      "title": "Entry",
+      "facts": [
+        {
+          "label": "K-ETA: check your passport",
+          "text": "Several countries, the US among them, are exempt from K-ETA until Dec 31, 2026 (KST): check whether that has been extended for your dates. Applying anyway (paid) only spares you the arrival card.",
+          "source": "https://overseas.mofa.go.kr/us-en/brd/m_4500/view.do?seq=761106",
+          "checked": "2026-10-24",
+          "urgent": true
+        },
+        {
+          "label": "e-Arrival Card: required",
+          "text": "Without K-ETA you must file the e-Arrival Card. Free, on e-arrivalcard.go.kr only, from 3 days before arrival: file it from Nov 10 (KST) for the Nov 13 landing on XX303. Look-alike sites charge fees.",
+          "source": "https://overseas.mofa.go.kr/dk-en/brd/m_7038/view.do?seq=761304",
+          "checked": "2026-10-24",
+          "urgent": true
+        }
+      ]
+    },
+    {
+      "id": "transit",
+      "title": "Transit",
+      "facts": [
+        {
+          "label": "T-money card",
+          "text": "Buy one at a convenience store or a station machine (about ₩4,000, not refundable) and top up with cash (₩1,000 bills) at station machines or the register. Works on the subway, buses and many taxis nationwide.",
+          "source": "https://blog.liveanywhere.me/185514",
+          "checked": "2026-10-24"
+        },
+        {
+          "label": "Climate Card (unlimited)",
+          "text": "Short-term pass for Seoul subway and city buses: 1 day ₩5,000, 2 days ₩8,000, 3 days ₩10,000, 5 days ₩15,000, 7 days ₩20,000, plus ₩3,000 for the card (cash). From GS25, 7-Eleven or station service centers. A 7-day pass pays off at about 2 trips a day.",
+          "source": "https://10mag.com/a-complete-guide-to-climate-card-seoul/",
+          "checked": "2026-10-24"
+        },
+        {
+          "label": "Climate Card limits",
+          "text": "Seoul only: buses leaving Seoul don't accept it, and it likely doesn't cover the AREX ride to Incheon Airport. Use T-money for airport and day trips.",
+          "source": "https://10mag.com/a-complete-guide-to-climate-card-seoul/",
+          "checked": "2026-10-23",
+          "unconfirmed": true
+        },
+        {
+          "label": "Foreign cards at the gates",
+          "text": "Foreign contactless cards are generally not accepted at Seoul subway gates; use T-money, the Climate Card or WOWPASS.",
+          "source": "https://www.koreatimes.co.kr/amp/southkorea/society/20250326/seouls-transit-systems-dont-accept-international-payment-cards-despite-tourism-push",
+          "checked": "2026-10-23",
+          "unconfirmed": true
+        },
+        {
+          "label": "Incheon to Sam's place",
+          "text": "About 1.5 h by car (about 98 km to T1, 101 km to T2), more at rush hour. If you're on your own: intercity buses run from T2 to Pyeongtaek, about 1 h 50 min, ₩15,600; check the last departure for a late landing. XX303 lands at T1, so take the free shuttle train or bus to T2 first. Going back on Nov 20: leave by 16:00 to be at ICN by 18:00 for the 21:00 flight.",
+          "source": "https://transportation.asamaru.net/시외버스/시간표/인천공항2터미널/출발/송탄시외버스터미널/도착/",
+          "checked": "2026-10-24"
+        },
+        {
+          "label": "Seoul from Sam's place",
+          "text": "Line 1 from Pyeongtaek: about 90 min to Seoul Station, about 64 min on the express. KTX (the former SRT, merged since Sep 1, 2026) from Pyeongtaek-Jije to Suseo for Gangnam: 20-27 min, ₩7,700, book in the Korail+ app. Mugunghwa or ITX from Pyeongtaek Station to Seoul Station: 50-61 min, ₩4,900-7,200. By car: Gangnam about 45 min, Hongdae about 1 h with no traffic. The Climate Card doesn't cover Line 1 this far out, so use T-money.",
+          "source": "https://train.asamaru.net/시간표/수서역-수서평택고속선/출발/지제역-수서평택고속선/도착/",
+          "checked": "2026-10-24"
+        },
+        {
+          "label": "Incheon to the city",
+          "text": "AREX Express to Seoul Station: 43 min, about ₩13,000 at the counter (about ₩11,500 online; older guides say ₩9,500). AREX All-Stop: about 60 min, about ₩4,750 from T1 or ₩5,350 from T2 with T-money, stops at Hongik Univ. (Hongdae). Limousine buses 6001/6015 to Myeongdong: 60-90 min. Taxi: 60-80 min, about ₩65,000-100,000.",
+          "source": "https://www.theseoulguide.com/frequently-asked-questions/how-to-get-from-incheon-international-airport-to-seoul-station/",
+          "checked": "2026-10-24",
+          "unconfirmed": true
+        },
+        {
+          "label": "Maps",
+          "text": "Google Maps still lacks proper walking directions in Korea. Use Naver Map (has an English mode) or KakaoMap, and search small places by their Korean name.",
+          "source": "https://seoulstart.com/guides/naver-map-guide",
+          "checked": "2026-10-23"
+        },
+        {
+          "label": "Parking in Seoul",
+          "text": "City lots cost ₩100-400 per 5 minutes depending on the zone; 25 Gangnam lots are half price 20:00-08:00. The free 서울주차정보 app (or parking.seoul.go.kr) shows lots, fees and live free spaces.",
+          "source": "https://news.seoul.go.kr/traffic/archives/1869",
+          "checked": "2026-10-24"
+        }
+      ]
+    },
+    {
+      "id": "last-trains",
+      "title": "Last trains",
+      "facts": [
+        {
+          "label": "Last trains to Pyeongtaek",
+          "urgent": true,
+          "text": "Much earlier than Seoul's own. Line 1 to Pyeongtaek: last from Seoul Station 22:20 (Yongsan 22:25, Sindorim 22:38); later trains stop short at Byeongjeom or Seodongtan. Mugunghwa from Seoul Station to Pyeongtaek: 22:24, arrives 23:19. Latest of all: KTX from Suseo 22:55, arrives Pyeongtaek-Jije 23:21. Times as of October 2026; check Korail+ or Naver Map on the day.",
+          "source": "https://metro-time-info.appspot.com/seoul/%EC%84%9C%EC%9A%B8%EC%97%AD-%EC%B2%AB%EC%B0%A8-%EB%A7%89%EC%B0%A8-%EC%8B%9C%EA%B0%84%ED%91%9C",
+          "checked": "2026-10-24",
+          "unconfirmed": true
+        },
+        {
+          "label": "Typical last trains",
+          "text": "The subway runs from about 05:30; last trains leave about 23:30-00:30 depending on line and direction, earlier on Sundays and holidays. Check your station in Naver Map before you go out.",
+          "source": "https://thesoulofseoul.net/how-to-get-home-after-midnight-in-seoul/",
+          "checked": "2026-10-23",
+          "unconfirmed": true
+        },
+        {
+          "label": "After midnight",
+          "text": "Night buses with an N number (Owl buses) run roughly 23:30-06:00, about ₩2,500. Taxis via the Kakao T app.",
+          "source": "https://thesoulofseoul.net/how-to-get-home-after-midnight-in-seoul/",
+          "checked": "2026-10-23",
+          "unconfirmed": true
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Money",
+      "facts": [
+        {
+          "label": "Cards almost everywhere",
+          "text": "Cards are taken nearly everywhere, even for small amounts. Keep some cash for T-money top-ups, markets and street food.",
+          "source": "https://www.haniseoul.com/travels/korea/foreign-card-korea",
+          "checked": "2026-10-23",
+          "unconfirmed": true
+        },
+        {
+          "label": "WOWPASS",
+          "text": "Prepaid card for foreigners: load it with US dollars at WOWPASS kiosks, pay like a debit card, and use its T-money function (topped up separately).",
+          "source": "https://wowpass.oopy.io/en",
+          "checked": "2026-10-23"
+        },
+        {
+          "label": "Tax refund",
+          "text": "Shops with a Tax Free sign take the VAT off at the counter for purchases from ₩15,000, up to ₩1,000,000 per receipt and ₩5,000,000 per trip; show your passport. Bigger amounts: claim at Incheon before check-in, at a kiosk for refunds under ₩75,000, otherwise at customs.",
+          "source": "https://creatrip.com/en/blog/414/How-to-get-a-tax-refund-in-Korea",
+          "checked": "2026-10-24"
+        }
+      ]
+    },
+    {
+      "id": "connectivity",
+      "title": "Phone and power",
+      "facts": [
+        {
+          "label": "Bring a plug adapter",
+          "text": "Korea is 220 V with round two-pin (Type C/F) sockets, so North American plugs don't fit. Phone and laptop chargers rated 100-240 V only need the adapter.",
+          "source": "https://au.trip.com/guide/destination/korean-power-plug.html",
+          "checked": "2026-10-23",
+          "urgent": true
+        },
+        {
+          "label": "eSIM",
+          "text": "Same as Japan: unlocked phone, a Korea or Japan plus Korea data eSIM installed on Wi-Fi before you fly, your home line kept on for texts. Data-only plans give no Korean phone number.",
+          "source": "https://prepaidsim.gaj.jetboy.jp/eSIM/article/8",
+          "checked": "2026-10-23",
+          "unconfirmed": true
+        }
+      ]
+    },
+    {
+      "id": "emergency",
+      "title": "Emergency",
+      "facts": [
+        {
+          "label": "Police 112, fire and ambulance 119",
+          "text": "Free from any phone.",
+          "source": "https://koreabybike.com/tips/safety/emergency-numbers/",
+          "checked": "2026-10-23"
+        },
+        {
+          "label": "Korea Travel Hotline +82-2-1330",
+          "text": "Travel help and interpreting in English, also by chat (KakaoTalk, WhatsApp, Line) and as a free call over Wi-Fi on the VisitKorea site. From a Korean phone: 1330.",
+          "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140632&menuSn=454",
+          "checked": "2026-10-24"
+        },
+        {
+          "label": "Your embassy (US: +82-2-397-4114)",
+          "text": "Look up your own country's before you fly. For US passport holders, American Citizen Services takes emergencies day or night. From a Korean phone: 02-397-4114. 188 Sejong-daero, Jongno-gu, by Gwanghwamun Station exit 2. The State Department's 24/7 line from abroad: +1-202-501-4444.",
+          "source": "https://kr.usembassy.gov/contact-us/",
+          "checked": "2026-10-24"
+        }
+      ]
+    },
+    {
+      "id": "etiquette",
+      "title": "Bars and etiquette",
+      "facts": [
+        {
+          "label": "No tipping",
+          "text": "Prices include tax and service; leaving cash on the table can get it chased back to you.",
+          "source": "https://korea-travel-guide.inblog.ai/korean-etiquette-cultural-tips-tourists",
+          "checked": "2026-10-23"
+        },
+        {
+          "label": "Drinking",
+          "text": "Don't pour your own drink: fill others' glasses (older people first) and hold your glass with both hands when someone pours for you.",
+          "source": "https://korea-travel-guide.inblog.ai/korean-etiquette-cultural-tips-tourists",
+          "checked": "2026-10-23"
+        }
+      ]
+    }
+  ]
+}

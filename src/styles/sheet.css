@@ -1,0 +1,121 @@
+/* Item sheet, cards' extras, plan picker and the More links. */
+
+/* A sheet laid out edge to edge: a full-bleed header, padded content and a sticky bar at the bottom. */
+.sheet.flush { padding: 0; display: flex; flex-direction: column; }
+.sheet-pad { flex: 1 0 auto; padding: 0 16px 18px; }
+.sheet-bar { position: sticky; bottom: 0; z-index: 2; display: flex; gap: 8px; padding: 8px 12px calc(8px + var(--safe-b));
+  background: var(--glass); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-top: 1px solid var(--line); }
+@media (min-width: 1024px) {
+  .sheet-pad { padding: 0 24px 24px; }
+  .sheet-bar { padding: 12px 24px; }
+  /* Toasts from inside the side panel (sheets set body.locked) sit left of it, off its action bar. */
+  body.locked .toasts { right: calc(min(520px, 100%) + 16px); }
+}
+
+/* Header band in the category colour (--c). */
+.is-band { position: relative; padding: 4px 16px 14px; border-top: 4px solid var(--c); border-bottom: 1px solid var(--line);
+  background: linear-gradient(to bottom, color-mix(in srgb, var(--c) 18%, var(--bg2)), color-mix(in srgb, var(--c) 7%, var(--bg2))); }
+.is-band .sheet-grip { margin: 4px auto 8px; background: color-mix(in srgb, var(--fg) 25%, transparent); }
+.is-top { display: flex; gap: 12px; align-items: flex-start; }
+.is-titles { flex: 1; min-width: 0; }
+.is-kicker { margin: 4px 0 0; }
+.is-kicker::before { content: ''; width: 9px; height: 9px; background: var(--c); flex: none; }
+.is-band h2 { font: 700 1.45rem/1.15 var(--font-display); letter-spacing: .01em; margin-top: 6px; overflow-wrap: anywhere; }
+.is-local { margin: 3px 0 0; color: var(--fg2); font-size: .95rem; }
+.is-area { margin: 6px 0 0; display: flex; align-items: center; gap: 5px; color: var(--fg2); font-size: .88rem; }
+.is-band .icon-btn { background: color-mix(in srgb, var(--bg2) 70%, transparent); }
+@media (min-width: 1024px) {
+  .is-band { padding: 22px 24px 18px; }
+  .is-band h2 { font-size: 1.6rem; }
+}
+
+/* At a glance: open or on now, price with dollars, when it's planned. */
+.is-facts { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; padding: 0; }
+.is-facts li { display: inline-flex; align-items: center; gap: 6px; min-height: 30px; padding: 0 10px; border-radius: 999px;
+  background: color-mix(in srgb, var(--bg2) 75%, transparent); border: 1px solid var(--line); font-size: .85rem; font-weight: 600; }
+.is-facts svg { color: var(--fg2); }
+.is-status::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: currentColor; flex: none; }
+.st-ok { color: var(--ok); }
+.st-no { color: var(--danger); }
+.st-maybe { color: var(--warn); }
+.st-info { color: var(--fg); }
+.st-info::before { background: var(--c); }
+.is-usd { color: var(--fg2); font-weight: 500; }
+
+.is-tags { display: flex; flex-wrap: wrap; gap: 4px; margin: 14px 0 0; }
+.summary { margin: 10px 0; font-size: 1rem; }
+.is-who { display: flex; align-items: center; gap: 8px; margin: 10px 0; padding: 8px 12px; border-radius: 12px; font-size: .9rem; font-weight: 600;
+  background: color-mix(in srgb, var(--live) 12%, transparent); color: var(--fg); }
+.is-who svg { color: var(--live); flex: none; }
+
+/* One big way to get there (Naver Map in Seoul) plus Book; equal columns. */
+.is-main { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; margin: 14px 0 8px; }
+.is-main .btn { min-height: 50px; font-size: 1rem; }
+.is-asks { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; }
+.is-ask { width: 100%; justify-content: flex-start; }
+.is-ask svg { color: var(--accent-ink); flex: none; }
+/* Two buttons share a phone row: "to Alex" is for screen readers there. */
+@media (max-width: 479px) { .is-to { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
+.is-more { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 4px; }
+.is-more .btn { padding: 0 12px; font-size: .85rem; font-weight: 600; }
+.is-more .btn svg { color: var(--fg2); }
+
+/* Details as a ruled list. */
+.facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); margin: 18px 0 14px; font-size: .92rem; border-top: 1px solid var(--line); }
+.facts dt, .facts dd { margin: 0; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.facts dt { padding-right: 16px; color: var(--fg2); font: 600 .72rem/1.9 var(--font-display); letter-spacing: .12em; text-transform: uppercase; }
+.facts dd { overflow-wrap: anywhere; }
+.facts .is-usd { font-size: .85rem; margin-top: 2px; }
+.is-booked { display: inline-flex; align-items: center; gap: 3px; margin-left: 8px; color: var(--ok); font-weight: 600; }
+
+.tips { background: var(--bg3); border-radius: 12px; padding: 12px 14px; margin: 12px 0; border-left: 3px solid var(--c); }
+.tips h3 { margin-bottom: 4px; }
+.tips p { margin: 0; font-size: .92rem; white-space: pre-line; }
+.conf { font-size: .8rem; color: var(--fg2); }
+.conf-likely, .conf-unverified { color: var(--warn); }
+.sources { font-size: .8rem; color: var(--fg2); margin: 8px 0; }
+.sources summary { min-height: 32px; display: flex; align-items: center; cursor: pointer; }
+.sources ul { padding-left: 18px; margin: 6px 0; }
+.sources li { margin: 4px 0; }
+
+/* Sticky action bar: I'm in, Star, Done, On map. Icons over labels so four fit one-handed on a phone. */
+.is-foot .btn { flex: 1; flex-direction: column; gap: 2px; min-height: 54px; padding: 4px 2px; border-color: transparent; background: transparent;
+  font: 600 .72rem var(--font-display); letter-spacing: .06em; text-transform: uppercase; color: var(--fg2); }
+.is-foot .btn:hover { border-color: var(--line); }
+.is-foot .btn.on { background: var(--accent-soft); border-color: transparent; color: var(--fg); }
+.is-foot .btn.on svg { color: var(--accent-ink); }
+@media (min-width: 1024px) {
+  .is-foot .btn { flex-direction: row; gap: 7px; min-height: 46px; font-size: .78rem; border-color: var(--line); background: var(--bg3); }
+}
+
+/* Plan for... */
+.plan-pick { margin: 16px 0; padding: 12px 14px 14px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg3); }
+.plan-pick .eyebrow { margin-bottom: 8px; }
+.plan-pick .seg { margin: 0 0 10px; background: var(--bg2); }
+.plan-pick .seg button.on { background: var(--bg3); }
+.pp-now { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font-size: .9rem; }
+.pp-now svg { color: var(--accent-ink); flex: none; }
+.pp-now span { flex: 1; }
+.pp-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
+.pp-row .btn { grid-column: 1 / -1; }
+@media (min-width: 480px) { .pp-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; } .pp-row .btn { grid-column: auto; } }
+.pp-row select.input { min-height: 44px; width: 100%; background: var(--bg2); }
+
+/* ---------- Swap: the other options for one stop ---------- */
+.swap-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.swap-head h2 { margin: 2px 0 4px; font: 700 1.2rem/1.25 var(--font-display); }
+.swap-head .eyebrow { margin: 0; }
+.swap-sheet .seg small { opacity: .7; margin-left: 3px; }
+.swap-note { margin: 0 0 10px; font-size: .84rem; color: var(--fg2); }
+.swap-list { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 8px; }
+.swap-opt { position: relative; display: flex; align-items: stretch; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg2); overflow: hidden; }
+.swap-opt::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--c); }
+.swap-pick { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; padding: 10px 8px 10px 16px; border: 0; background: none; text-align: left; color: inherit; }
+.swap-pick:hover { background: color-mix(in srgb, var(--bg3) 60%, transparent); }
+.swap-gist { font-size: .84rem; color: var(--fg2); line-height: 1.35; }
+.swap-info { align-self: center; margin-right: 4px; }
+/* What you'll do there, and why the planner put it on the day. */
+.is-do, .is-why { margin: 10px 0 12px; }
+.is-do h3, .is-why h3 { margin-bottom: 4px; }
+.is-do p { margin: 0; font-size: .95rem; }
+.is-why ul { margin: 0; padding-left: 18px; font-size: .88rem; color: var(--fg2); }

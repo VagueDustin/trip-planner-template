@@ -1,0 +1,35 @@
+[
+  {
+    "id": "seoul-mulhyanggi-arboretum",
+    "kind": "place",
+    "title": "Mulhyanggi Arboretum (Osan)",
+    "title_local": "물향기수목원",
+    "city": "seoul",
+    "area": "Osan",
+    "lat": 37.16635,
+    "lon": 127.05715,
+    "tags": [
+      "nature",
+      "photography",
+      "free"
+    ],
+    "summary": "Entry is free, so it is an easy slow morning with a long lens when you don't want to drive far.",
+    "do": "Head to the maple garden first for the last of the color, then the water plant ponds and wetland with a long lens for reflections and close-ups; warm up in the greenhouse.",
+    "tips": "Free entry, and general entry needs no booking (only guided talks, hands-on programs and the mobility cart are reserved). November to February hours are 09:00-17:00 with last entry 16:00. Address: 211 Cheonghak-ro, Osan. About 18 minutes by car from Pyeongtaek (16 km, OSRM estimate with no traffic).",
+    "price": "Free",
+    "url": "https://forest.gg.go.kr/forest/10287",
+    "booking_url": null,
+    "hours": "09:00-17:00 (Nov-Feb, last entry 16:00), closed Mondays",
+    "duration_min": 120,
+    "best_time": "morning",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://forest.gg.go.kr/forest/10287",
+      "https://www.itwiki.kr/w/%EB%AC%BC%ED%96%A5%EA%B8%B0%EC%88%98%EB%AA%A9%EC%9B%90",
+      "https://khan.co.kr/article/202610170600121"
+    ],
+    "confidence": "verified",
+    "checked": "2026-10-24"
+  }
+]

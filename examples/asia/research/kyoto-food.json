@@ -1,0 +1,797 @@
+[
+  {
+    "id": "kyoto-breakfast-inoda-coffee-honten",
+    "kind": "place",
+    "title": "Inoda Coffee Honten",
+    "title_local": "イノダコーヒ本店",
+    "city": "kyoto",
+    "area": "Sakaimachi-Sanjo, near the hotel",
+    "lat": 35.0080944,
+    "lon": 135.7631906,
+    "tags": [
+      "food",
+      "breakfast"
+    ],
+    "summary": "Kyoto's classic old coffee house, open from 07:00 every day and a short walk from the hotel, for a traditional coffee-shop breakfast before heading out.",
+    "do": "Arrive around 07:00, order the Kyo no Choshoku breakfast set with a coffee, and take a table in the old main room.",
+    "tips": "About 7 minutes on foot from the hotel. Prices are not listed on the official shop page, and the breakfast set could not be confirmed there. Phone 075-221-0507.",
+    "price": null,
+    "url": "https://www.inoda-coffee.co.jp/shop/honten/",
+    "booking_url": null,
+    "hours": "07:00-18:00 (last order 17:30), open daily",
+    "duration_min": 60,
+    "best_time": "morning",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.inoda-coffee.co.jp/shop/honten/"
+    ],
+    "confidence": "verified",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-breakfast-smart-coffee",
+    "kind": "place",
+    "title": "Smart Coffee (Teramachi)",
+    "title_local": "スマート珈琲店",
+    "city": "kyoto",
+    "area": "Teramachi-Sanjo",
+    "lat": 35.0094523,
+    "lon": 135.7670992,
+    "tags": [
+      "food",
+      "breakfast"
+    ],
+    "summary": "A retro Teramachi coffee house known for hot cakes and French toast, open from 08:00 and a good warm-up before a walk through the arcades.",
+    "do": "Order the French toast or hot cake set (¥1,400), or an egg sandwich (¥850) for something savory.",
+    "tips": "The upstairs lunch room runs 11:00-14:30 and is closed Tuesdays. Seat count and reservations are not stated on the site; phone 075-231-6547.",
+    "price": "Hot cake or French toast set ¥1,400",
+    "url": "https://www.smartcoffee.jp/information",
+    "booking_url": null,
+    "hours": "08:00-19:00, open daily",
+    "duration_min": 50,
+    "best_time": "morning",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.smartcoffee.jp/information",
+      "https://www.smartcoffee.jp/menu"
+    ],
+    "confidence": "verified",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-food-akagakiya",
+    "kind": "place",
+    "title": "Akagakiya (izakaya, Kawabata-Nijo)",
+    "title_local": "赤垣屋",
+    "city": "kyoto",
+    "area": "Kawabata-Nijo, by the Kamo River",
+    "lat": 35.0127322,
+    "lon": 135.7725407,
+    "tags": [
+      "food",
+      "nightlife"
+    ],
+    "theme": "izakaya-alley",
+    "summary": "A local night out where the food is the point, not the drinks.",
+    "do": "Order shime saba, oden and the duck reviewers recommend, and take the counter if you can so you can watch the plates come out.",
+    "tips": "41 seats: 11 at the counter and 30 on a raised platform. You can reserve online or on 075-751-1416, but counter seats cannot be reserved, so book the platform for four or arrive at 17:00 and try the counter. Cash only, about ¥6,000-7,999 each. Five minutes on foot from Keihan Sanjo.",
+    "price": "About ¥6,000-7,999 per person (Tabelog reviewers), cash only",
+    "url": "https://tabelog.com/en/kyoto/A2601/A260302/26001072/",
+    "booking_url": "https://tabelog.com/en/kyoto/A2601/A260302/26001072/",
+    "hours": "Mon-Sat 17:00-23:00 (last order 22:30), closed Sundays",
+    "duration_min": 120,
+    "best_time": "evening",
+    "booking": "recommended",
+    "dates": [],
+    "sources": [
+      "https://tabelog.com/en/kyoto/A2601/A260302/26001072/",
+      "https://award.tabelog.com/hyakumeiten/izakaya_west"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-food-henkotsu",
+    "kind": "place",
+    "title": "Henkotsu (stew and oden, Kyoto Station)",
+    "title_local": "へんこつ",
+    "city": "kyoto",
+    "area": "Kyoto Station",
+    "lat": null,
+    "lon": null,
+    "tags": [
+      "food",
+      "nightlife"
+    ],
+    "theme": "izakaya-alley",
+    "summary": "A cheap, local end to a Kyoto Station or teamLab day.",
+    "do": "Order the stew the shop is known for and a plate of oden, and ask the staff what is best today.",
+    "tips": "Reservations are listed as unavailable, though the page is inconsistent about this; plan to walk in near 17:00. No cards, e-money or QR, so bring cash. Bottled beer, sake and shochu.",
+    "price": "About ¥2,000-2,999 per person (Tabelog), cash only",
+    "url": "https://tabelog.com/en/kyoto/A2601/A260101/26000797/",
+    "booking_url": null,
+    "hours": "Mon-Sat 17:00-23:00, closed Sundays and public holidays",
+    "duration_min": 75,
+    "best_time": "evening",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://tabelog.com/en/kyoto/A2601/A260101/26000797/",
+      "https://award.tabelog.com/hyakumeiten/izakaya_west"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-food-hinode-udon",
+    "kind": "place",
+    "title": "Hinode Udon (curry udon)",
+    "title_local": "日の出うどん",
+    "city": "kyoto",
+    "area": "Nanzenji, near the Philosopher's Path",
+    "lat": 35.0162557,
+    "lon": 135.7937444,
+    "tags": [
+      "food"
+    ],
+    "summary": "A local lunch for an autumn-color walk on the east side.",
+    "do": "Order the special curry udon (¥900) with beef and fried tofu, pick your spice level out of four, and wear something you do not mind splashing.",
+    "tips": "40 seats including tatami, no reservations, cash only. About 16 minutes on foot from Keage Station, or 2 minutes from the Miyanomae-cho bus stop.",
+    "price": "Special curry udon ¥900; about ¥1,000-1,999 (Tabelog), cash only",
+    "url": "https://tabelog.com/en/kyoto/A2601/A260301/26000815/",
+    "booking_url": null,
+    "hours": "Mon-Sat 11:00-15:30; closed Sundays. Also closed 1st and 3rd Mondays",
+    "duration_min": 45,
+    "best_time": "afternoon",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://tabelog.com/en/kyoto/A2601/A260301/26000815/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-food-ikemasa-tei",
+    "kind": "place",
+    "title": "Ikemasa-tei (Nishiki Market obanzai)",
+    "title_local": null,
+    "city": "kyoto",
+    "area": "Nishiki Market",
+    "lat": null,
+    "lon": null,
+    "tags": [
+      "food"
+    ],
+    "summary": "An obanzai restaurant in Nishiki Market: set meals at lunch and an izakaya at night, a sit-down way to eat market food close to the hotel.",
+    "do": "Order the lunch set and look for yuba with spinach, mizuna with fried tofu skin, or steamed turnip with minced fish.",
+    "tips": "Lunch 11:30-14:00, dinner 17:30-21:30; Sundays and Mondays are lunch only. Reservations and seat counts are not listed, so ring 075-221-3460 if you want a guaranteed table for four. Hours are from the Nishiki Market association, which warns they may have changed.",
+    "price": null,
+    "url": "https://www.kyoto-nishiki.or.jp/en/stores/ikemasatei/",
+    "booking_url": null,
+    "hours": "Wed-Sat 11:30-14:00, 17:30-21:30; Sun-Mon 11:30-14:00; closed Tuesdays",
+    "duration_min": 60,
+    "best_time": "afternoon",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://www.kyoto-nishiki.or.jp/en/stores/ikemasatei/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-food-issen-yoshoku",
+    "kind": "place",
+    "title": "Issen Yoshoku (Gion)",
+    "title_local": "壹銭洋食",
+    "city": "kyoto",
+    "area": "Gion, Nawate-dori",
+    "lat": 35.0040338,
+    "lon": 135.7731816,
+    "tags": [
+      "food"
+    ],
+    "summary": "A one-dish Gion shop serving a folded okonomiyaki-style pancake called issen yoshoku, open from late morning until very late every day. Cheap, quick, and easy to fit into a Gion evening.",
+    "do": "Order the single issen yoshoku (¥950) and pick your sauce: futsu has spicy sauce inside and sweet outside, ama is sweet both sides, kara is spicy both sides.",
+    "tips": "Hours are from the official site, whose notices look a few years old, so ring 075-533-0001 if you are counting on a late table. Close to Gion Shijo Station. Reservation and seating details could not be confirmed.",
+    "price": "¥950 for the signature dish, tax included",
+    "url": "https://issen-yosyoku.co.jp/",
+    "booking_url": null,
+    "hours": "Mon-Fri 11:00-01:00; Sat 11:00-03:00; Sun 10:30-22:00",
+    "duration_min": 40,
+    "best_time": "evening",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://issen-yosyoku.co.jp/",
+      "https://issen-yosyoku.co.jp/menu/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-food-okazuya-ishikawa",
+    "kind": "place",
+    "title": "Okazuya Ishikawa (obanzai)",
+    "title_local": "お数家いしかわ",
+    "city": "kyoto",
+    "area": "Takakura-Shijo, near Hankyu Karasuma",
+    "lat": null,
+    "lon": null,
+    "tags": [
+      "food"
+    ],
+    "summary": "A homely obanzai restaurant near Hankyu Karasuma where the dishes line the counter, so you can point at what you want, ideal with very little Japanese. Fresh daily sashimi and seasonal specials round it out.",
+    "do": "Sit at the counter and point at the bowls of obanzai in front of you, then add the potato salad and a plate of the day's sashimi.",
+    "tips": "Saturday is dinner only, after you leave. Book by phone for free between 14:00 and 16:30 (050-5596-4303); booking online through Tabelog costs ¥200 per person. Arriving more than 30 minutes late counts as a cancellation. 29 seats: 13 at the counter and 16 at tables. Two minutes on foot from Hankyu Karasuma Exit 15, so close to the hotel. Cards and PayPay accepted.",
+    "price": "Dinner about ¥5,000-5,999, lunch about ¥1,000-1,999 (Tabelog)",
+    "url": "https://tabelog.com/en/kyoto/A2601/A260201/26005542/",
+    "booking_url": "https://tabelog.com/en/kyoto/A2601/A260201/26005542/",
+    "hours": "Mon-Tue, Thu-Fri 11:30-13:30, 17:00-22:00; Sat-Sun 17:00-22:00; closed Wednesdays. Also closed 3rd and 4th Thursdays",
+    "duration_min": 90,
+    "best_time": "evening",
+    "booking": "recommended",
+    "dates": [],
+    "sources": [
+      "https://tabelog.com/en/kyoto/A2601/A260201/26005542/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-food-okutan-kiyomizu",
+    "kind": "place",
+    "title": "Okutan Kiyomizu (yudofu)",
+    "title_local": "奥丹 清水",
+    "city": "kyoto",
+    "area": "Kiyomizu, on the way up to the temple",
+    "lat": 34.9978418,
+    "lon": 135.7809124,
+    "tags": [
+      "food"
+    ],
+    "theme": "yudofu",
+    "summary": "Classic Kyoto yudofu (simmered tofu) in a historic setting on the Kiyomizu slope: a quiet, very Kyoto meal that gives you a break from ramen on a temple day.",
+    "do": "Order the yudofu course, one per person as the restaurant asks, and leave time to look around the grounds after.",
+    "tips": "Cash only per the official site, and each guest orders one course. 120 seats with tatami, so a table for four is easy. The Nanzenji branch is shown on Tabelog as status unconfirmed, so use this one.",
+    "price": "About ¥4,000-4,999 per person (Tabelog), cash only",
+    "url": "https://www.tofuokutan.info/",
+    "booking_url": null,
+    "hours": "Mon-Wed, Fri 11:00-16:00; Sat-Sun 11:00-17:00; closed Thursdays",
+    "duration_min": 75,
+    "best_time": "afternoon",
+    "booking": "recommended",
+    "dates": [],
+    "sources": [
+      "https://www.tofuokutan.info/",
+      "https://tabelog.com/en/kyoto/A2601/A260301/26001625/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-food-tempura-matsui",
+    "kind": "place",
+    "title": "Tempura Matsui (Tominokoji)",
+    "title_local": "富小路 天ぷらまつ井",
+    "city": "kyoto",
+    "area": "Tominokoji-Sanjo",
+    "lat": null,
+    "lon": null,
+    "tags": [
+      "food"
+    ],
+    "summary": "A small Kyoto-style tempura counter near Sanjo with lunch priced for a normal day, and open on the days you actually have free in Kyoto.",
+    "do": "At lunch take the ¥4,000 Aoi course or the live-shrimp set (¥2,800, 10 a day), and eat each piece the moment it lands.",
+    "tips": "Lunch 11:30-14:00, last order 13:30; dinner 17:30-21:00, last order 20:30. Hours may vary by season. 14 seats: 10 at the counter and one 4-seat table. Reserve through Tabelog online, since the phone line is shown as closed. Cards, Suica and QR accepted. A modest 3.29 on Tabelog from only 55 reviews; the famous Tempura Yoshikawa nearby is closed Tuesdays and Wednesdays, which rules it out for your Kyoto days.",
+    "price": "Lunch ¥1,300-5,000, dinner from ¥10,000 (Tabelog)",
+    "url": "https://tabelog.com/en/kyoto/A2601/A260202/26033471/",
+    "booking_url": "https://tabelog.com/en/kyoto/A2601/A260202/26033471/",
+    "hours": "11:30-14:00, 17:30-21:00 (last order 13:30 and 20:30), closed Thursdays",
+    "duration_min": 75,
+    "best_time": "any",
+    "booking": "recommended",
+    "dates": [],
+    "sources": [
+      "https://tabelog.com/en/kyoto/A2601/A260202/26033471/",
+      "https://tabelog.com/en/kyoto/A2601/A260202/26001150/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-food-torisei-honten",
+    "kind": "place",
+    "title": "Torisei Honten (Fushimi)",
+    "title_local": "鳥せい本店",
+    "city": "kyoto",
+    "area": "Fushimi, near Fushimi-Momoyama",
+    "lat": 34.9310756,
+    "lon": 135.7620725,
+    "tags": [
+      "food"
+    ],
+    "summary": "Yakitori and kamameshi from a Fushimi sake brewery's own restaurant in the old brewery district, a natural stop on a Fushimi day. You can try freshly pressed sake, but the food stands on its own without it.",
+    "do": "Order a yakitori assortment with the house sweet tare and a kamameshi rice pot for the table.",
+    "tips": "About 5 minutes on foot from Keihan Fushimi-Momoyama. Rurubu says groups should book ahead, so ring 075-622-5533 if you want a set time. Prices could not be confirmed.",
+    "price": null,
+    "url": "https://rurubu.jp/andmore/spot/80027324",
+    "booking_url": null,
+    "hours": "11:00-22:00, closed Mondays",
+    "duration_min": 75,
+    "best_time": "any",
+    "booking": "recommended",
+    "dates": [],
+    "sources": [
+      "https://rurubu.jp/andmore/spot/80027324"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-food-yudofu-sagano",
+    "kind": "place",
+    "title": "Yudofu Sagano (Arashiyama)",
+    "title_local": "湯豆腐 嵯峨野",
+    "city": "kyoto",
+    "area": "Arashiyama",
+    "lat": 35.014476,
+    "lon": 135.6745122,
+    "tags": [
+      "food"
+    ],
+    "theme": "yudofu",
+    "summary": "A simple yudofu set-meal restaurant in Arashiyama, the way to get Kyoto tofu into an Arashiyama photo day without planning around a reservation.",
+    "do": "Order the yudofu teishoku set (¥4,000), the one thing to decide here, and walk the bamboo grove before or after.",
+    "tips": "Mapple lists about 11:00 to 16:30 last order, closing around 17:30, with irregular closing days and early closing when it sells out, so go before 13:00 and have a backup. Five minutes on foot from Randen Arashiyama Station. Seating and booking policy could not be confirmed.",
+    "price": "Yudofu teishoku ¥4,000 (Mapple)",
+    "url": "https://www.mapple.net/article/88261/",
+    "booking_url": null,
+    "hours": "11:00-17:30 (last order 16:30), irregular holidays",
+    "duration_min": 60,
+    "best_time": "afternoon",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://www.mapple.net/article/88261/"
+    ],
+    "confidence": "unverified",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-ramen-hakata-nagahama-miyoshi",
+    "kind": "place",
+    "title": "Hakata Nagahama Ramen Miyoshi (Kiyamachi)",
+    "title_local": "博多長浜ラーメン みよし",
+    "city": "kyoto",
+    "area": "Kiyamachi, Sanjo",
+    "lat": 35.0085631,
+    "lon": 135.7705664,
+    "tags": [
+      "food",
+      "ramen"
+    ],
+    "summary": "The straight tonkotsu pick in central Kyoto: a Nagahama-style pork-bone shop on Kiyamachi near Sanjo that stays open past midnight, so it works as lunch or as a late bowl after a night out.",
+    "do": "Order the chashu ramen, the bowl reviewers keep naming, and ask for firm noodles the Nagahama way.",
+    "tips": "Tabelog lists no cards, e-money or QR, so bring cash. 150 m from Keihan Sanjo, about 15 minutes on foot from the hotel along Sanjo-dori.",
+    "price": "About ¥1,000-1,999 (Tabelog reviewers), bring cash",
+    "url": "https://tabelog.com/en/kyoto/A2601/A260301/26000628/",
+    "booking_url": null,
+    "hours": "Mon-Tue, Thu 11:00-15:00, 17:00-01:00; Fri 11:00-15:00, 17:00-03:00; Sat 11:00-03:00; Sun 11:00-01:00; closed Wednesdays",
+    "duration_min": 40,
+    "best_time": "any",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://tabelog.com/en/kyoto/A2601/A260301/26000628/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-ramen-honke-daiichi-asahi",
+    "kind": "place",
+    "title": "Honke Daiichi Asahi Honten",
+    "title_local": "本家 第一旭 本店",
+    "city": "kyoto",
+    "area": "Kyoto Station",
+    "lat": 34.986687,
+    "lon": 135.7624885,
+    "tags": [
+      "food",
+      "ramen"
+    ],
+    "summary": "It is the local cousin of tonkotsu, and very early and very late hours make it easy to fit in on a Kyoto Station day.",
+    "do": "Order the ramen with extra sliced pork and green onion, and share a table with the group; it is a good first bowl when you arrive in Kyoto on the 10th.",
+    "tips": "No reservations; cards, e-money and QR accepted. Tabelog lists 06:00-01:00, but a banner on the same page says 05:00-02:00, so do not count on the very first or last hour. Next door to Shinpuku Saikan, so if one line is too long, try the other.",
+    "price": "About ¥1,000-1,999 (Tabelog reviewers)",
+    "url": "https://tabelog.com/en/kyoto/A2601/A260101/26000873/",
+    "booking_url": null,
+    "hours": "06:00-01:00, closed Thursdays",
+    "duration_min": 40,
+    "best_time": "any",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://tabelog.com/en/kyoto/A2601/A260101/26000873/",
+      "https://award.tabelog.com/hyakumeiten/ramen_west"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-ramen-kunton-akutagawa",
+    "kind": "place",
+    "title": "Kunton Akutagawa (smoked tonkotsu, Teramachi)",
+    "title_local": "燻とん あくた川",
+    "city": "kyoto",
+    "area": "Teramachi, near Nishiki Market",
+    "lat": 35.0063535,
+    "lon": 135.7667847,
+    "tags": [
+      "food",
+      "ramen"
+    ],
+    "summary": "Tonkotsu with a twist: a pork-bone shop known for a smoked edge on the broth, on Teramachi a short walk from Nishiki Market. A solid neighbourhood bowl rather than a destination, and a good stop on a market day.",
+    "do": "Order the ajitama or chashu ramen and add the small rice (reviewers mention about ¥100) to finish the soup.",
+    "tips": "Tabelog lists no cards, e-money or QR, so bring cash. The seat count is not listed and there are no reservations, so plan to split up at the counter if it is busy. Ramen about ¥1,000-1,050 in reviews. 3.45 on Tabelog from 203 reviews. The other branch at Karasuma-Imadegawa is a different shop with different closed days.",
+    "price": "About ¥1,000-1,999 (Tabelog reviewers), bring cash",
+    "url": "https://tabelog.com/en/kyoto/A2601/A260201/26036841/",
+    "booking_url": null,
+    "hours": "11:00-21:00, closed Thursdays",
+    "duration_min": 40,
+    "best_time": "any",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://tabelog.com/en/kyoto/A2601/A260201/26036841/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-ramen-shinpuku-saikan-honten",
+    "kind": "place",
+    "title": "Shinpuku Saikan Honten",
+    "title_local": "新福菜館 本店",
+    "city": "kyoto",
+    "area": "Kyoto Station",
+    "lat": 34.9867552,
+    "lon": 135.762489,
+    "tags": [
+      "food",
+      "ramen"
+    ],
+    "summary": "Pick this for the darker, saltier Kyoto style.",
+    "do": "Order the ramen and split a plate of the fried rice (yakimeshi), the pairing this shop is known for.",
+    "tips": "09:00-20:00, last order 19:30. No reservations. Tabelog lists no cards, e-money or QR, so bring cash. About a 5-minute walk from Kyoto Station.",
+    "price": "About ¥1,000-1,999 (Tabelog reviewers), bring cash",
+    "url": "https://tabelog.com/en/kyoto/A2601/A260101/26000791/",
+    "booking_url": null,
+    "hours": "09:00-20:00 (last order 19:30), closed Wednesdays",
+    "duration_min": 40,
+    "best_time": "any",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://tabelog.com/en/kyoto/A2601/A260101/26000791/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-ramen-sugari",
+    "kind": "place",
+    "title": "Wajo Ryomen Sugari",
+    "title_local": "和醸良麺 すがり",
+    "city": "kyoto",
+    "area": "Shijo-Karasuma, near the hotel",
+    "lat": null,
+    "lon": null,
+    "tags": [
+      "food",
+      "ramen"
+    ],
+    "summary": "A Kyoto original rather than a tonkotsu: dipping noodles in a double broth of chicken and dried sardine, loaded with grilled offal.",
+    "do": "Order the Motsu Soba with the egg (about ¥850), dip the noodles, and stir the grilled offal through the broth as you go.",
+    "tips": "Two minutes on foot from Shijo subway Exit 24, also near Hankyu Karasuma. Cards, transit IC cards and QR accepted.",
+    "price": "Motsu Soba with egg about ¥850; about ¥1,000-1,999 overall (Tabelog)",
+    "url": "https://tabelog.com/en/kyoto/A2601/A260201/26006820/",
+    "booking_url": null,
+    "hours": "11:30-15:00, 18:00-22:00, open daily",
+    "duration_min": 40,
+    "best_time": "any",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://tabelog.com/en/kyoto/A2601/A260201/26006820/",
+      "https://award.tabelog.com/hyakumeiten/ramen_west"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-snack-kagizen-yoshifusa",
+    "kind": "place",
+    "title": "Kagizen Yoshifusa (Gion kuzukiri)",
+    "title_local": "鍵善良房 四条本店",
+    "city": "kyoto",
+    "area": "Gion",
+    "lat": 35.0040119,
+    "lon": 135.7747439,
+    "tags": [
+      "food",
+      "snack"
+    ],
+    "summary": "A Gion confectioner known for kuzukiri, chilled arrowroot noodles you dip in black syrup, in a tea room on Shijo-dori. A calm stop between shrine and street shots.",
+    "do": "Order the kuzukiri in the tea room and dip each strand in the black syrup.",
+    "tips": "Tea room 10:00-18:00, last order 17:30 (can change when busy); the shop sells sweets 09:30-18:00. Tea room reservations are not accepted, so you may have to wait. The official notice says November and December hours are unchanged. The kuzukiri price is not listed.",
+    "price": null,
+    "url": "https://www.kagizen.co.jp/pages/shops-honten",
+    "booking_url": null,
+    "hours": "10:00-18:00 (last order 17:30), closed Mondays",
+    "duration_min": 40,
+    "best_time": "afternoon",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.kagizen.co.jp/pages/shops-honten",
+      "https://www.kagizen.co.jp/"
+    ],
+    "confidence": "verified",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-snack-konnamonja",
+    "kind": "place",
+    "title": "Konnamonja (Nishiki soy doughnuts)",
+    "title_local": "こんなもんじゃ",
+    "city": "kyoto",
+    "area": "Nishiki Market",
+    "lat": 35.0051134,
+    "lon": 135.7632372,
+    "tags": [
+      "food",
+      "snack"
+    ],
+    "summary": "A tofu maker's stall in Nishiki Market selling small fresh soy milk doughnuts and soy milk soft serve, the classic Nishiki stop.",
+    "do": "Get a bag of warm soy milk doughnuts and a soy milk soft serve, and eat them by the stall.",
+    "tips": "At the northwest corner of Sakaimachi and Nishikikoji. Prices are not listed. The market asks you not to eat while walking. Phone 075-255-3231.",
+    "price": null,
+    "url": "https://www.kyoto-nishiki.or.jp/en/stores/konnamonja/",
+    "booking_url": null,
+    "hours": "10:00-18:00, irregular holidays",
+    "duration_min": 15,
+    "best_time": "any",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.kyoto-nishiki.or.jp/en/stores/konnamonja/",
+      "https://www.kyoto-nishiki.or.jp/en/contact/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-snack-miki-keiran",
+    "kind": "place",
+    "title": "Miki Keiran (Nishiki dashimaki)",
+    "title_local": "三木鶏卵",
+    "city": "kyoto",
+    "area": "Nishiki Market",
+    "lat": null,
+    "lon": null,
+    "tags": [
+      "food",
+      "snack"
+    ],
+    "summary": "A Nishiki Market egg shop known for dashimaki, the soft Kyoto-style rolled omelet, with conger and eel versions too.",
+    "do": "Buy a slice of the dashimaki or the anago (conger eel) version and eat it in front of the shop.",
+    "tips": "Many Nishiki shops close on Wednesdays, but not this one. The market asks you not to eat while walking, so stand by the shop to eat. Prices are not listed. Phone 075-221-1585.",
+    "price": null,
+    "url": "https://www.kyoto-nishiki.or.jp/en/stores/mikikeiran/",
+    "booking_url": null,
+    "hours": "Mon-Fri 09:00-16:30, Sat-Sun 09:00-17:00",
+    "duration_min": 15,
+    "best_time": "any",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.kyoto-nishiki.or.jp/en/stores/mikikeiran/",
+      "https://www.kyoto-nishiki.or.jp/en/contact/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-snack-sawawa",
+    "kind": "place",
+    "title": "Sawawa (Nishiki matcha sweets)",
+    "title_local": null,
+    "city": "kyoto",
+    "area": "Nishiki Market",
+    "lat": null,
+    "lon": null,
+    "tags": [
+      "food",
+      "snack"
+    ],
+    "summary": "A Uji-matcha sweets shop in Nishiki Market known for rich matcha warabimochi cut and packed to order, with an upstairs cafe where you can watch matcha being stone-ground.",
+    "do": "Upstairs, order the matcha warabimochi or a parfait and watch the stone mill work.",
+    "tips": "Upstairs cafe 10:30-17:30, last order 17:00; the shop below opens 10:00-18:00. Prices are not listed. Phone 075-708-6377.",
+    "price": null,
+    "url": "https://www.kyoto-nishiki.or.jp/en/stores/sawawa/",
+    "booking_url": null,
+    "hours": "10:30-17:30 (last order 17:00), no regular holiday",
+    "duration_min": 40,
+    "best_time": "afternoon",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.kyoto-nishiki.or.jp/en/stores/sawawa/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-sushi-enishi-shijo-karasuma",
+    "kind": "place",
+    "title": "Hyakuen Sushi Stand Enishi (Shijo-Karasuma)",
+    "title_local": "百圓寿司スタンド えにし",
+    "city": "kyoto",
+    "area": "Takakura-Takoyakushi, near Karasuma",
+    "lat": 35.0056939,
+    "lon": 135.7624845,
+    "tags": [
+      "food",
+      "sushi"
+    ],
+    "summary": "A cheap standing sushi bar with pieces from ¥110 and small plates like oden and simmered offal, close to the hotel and open until midnight. A loose, fun dinner that does not need planning.",
+    "do": "Stand at the counter, order a few pieces at a time, and add oden or the tekka maki.",
+    "tips": "Listed every day 11:30-24:00 on Tabelog, which also says closing days may vary, so have a backup. 35 can stand and up to 12 can sit; a ¥330 seat fee applies only if you sit. Reservations are online only. Cards and PayPay accepted, no e-money. A 5-minute walk from Shijo subway and Hankyu Karasuma. Other Enishi shops at Sanjo-Kawaramachi, Katsura and Rakusaiguchi keep different hours, so check you are at the Shijo-Karasuma one.",
+    "price": "Pieces from ¥110; about ¥1,000-1,999 per person (Tabelog)",
+    "url": "https://tabelog.com/en/kyoto/A2601/A260201/26043706/",
+    "booking_url": "https://tabelog.com/en/kyoto/A2601/A260201/26043706/",
+    "hours": "11:30-24:00, irregular holidays",
+    "duration_min": 60,
+    "best_time": "evening",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://tabelog.com/en/kyoto/A2601/A260201/26043706/",
+      "https://www.openstreetmap.org/node/13860509401"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-sushi-izuju",
+    "kind": "place",
+    "title": "Gion Izuju (pressed sushi)",
+    "title_local": "いづ重",
+    "city": "kyoto",
+    "area": "Gion, at the foot of Yasaka Shrine",
+    "lat": 35.0040609,
+    "lon": 135.7770591,
+    "tags": [
+      "food",
+      "sushi"
+    ],
+    "theme": "saba-zushi",
+    "summary": "A long-established Kyoto pressed-sushi shop at the northwest corner of the Yasaka Shrine steps, recently reopened after a long closure. A good sit-down lunch after shooting the shrine.",
+    "do": "Order the jo-hako-zushi (premium pressed box sushi) reviewers praise, and ask whether the mackerel sushi is available today.",
+    "tips": "Tabelog lists 10:30-17:00 and says it can close early when sold out; other listings say up to 19:00, so plan around 17:00. Credit cards only, no e-money or QR. Reservation status conflicts on Tabelog, so treat it as walk-in.",
+    "price": "About ¥2,000-3,999 (Tabelog)",
+    "url": "https://gion-izuju.com/",
+    "booking_url": null,
+    "hours": "10:30-17:00, closed Wed and Thu",
+    "duration_min": 60,
+    "best_time": "afternoon",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://gion-izuju.com/",
+      "https://tabelog.com/en/kyoto/A2601/A260301/26002550/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-sushi-izuu",
+    "kind": "place",
+    "title": "Izuu (saba-zushi, Gion)",
+    "title_local": "いづう",
+    "city": "kyoto",
+    "area": "Gion",
+    "lat": 35.0048605,
+    "lon": 135.7745035,
+    "tags": [
+      "food",
+      "sushi"
+    ],
+    "theme": "saba-zushi",
+    "summary": "Kyoto's saba-zushi institution, founded in 1781 and now run by the eighth generation: pressed sushi made from a whole mackerel, a Kyoto style you will not find at a nigiri counter.",
+    "do": "Order the saba sugata-zushi (whole-mackerel pressed sushi) to share at the table, and go to the Gion main shop for the full sit-down version.",
+    "tips": "The Michelin listing says it handles its own bookings, so ring 075-561-0751 between 11:00 and 22:00 if you want a set time; walk-in policy could not be confirmed. Credit cards accepted.",
+    "price": "Not listed on the official site (Michelin price band ¥)",
+    "url": "https://izuu.jp/",
+    "booking_url": null,
+    "hours": "Mon, Wed-Sat 11:00-22:00 (last order 21:30); Sun 11:00-21:00 (last order 20:30); closed Tuesdays",
+    "duration_min": 60,
+    "best_time": "any",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://izuu.jp/",
+      "https://guide.michelin.com/gb/en/kyoto-region/kyoto/restaurant/izuu"
+    ],
+    "confidence": "verified",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-sushi-musashi-sanjo",
+    "kind": "place",
+    "title": "Sushi no Musashi (Sanjo main shop)",
+    "title_local": "寿しのむさし 三条本店",
+    "city": "kyoto",
+    "area": "Kawaramachi-Sanjo",
+    "lat": 35.0089233,
+    "lon": 135.7687696,
+    "tags": [
+      "food",
+      "sushi"
+    ],
+    "summary": "A Kyoto-only conveyor-belt sushi shop at Kawaramachi-Sanjo, with about 50 kinds on the belt and plates from ¥146 before tax. The easiest sushi stop for four people on no fixed schedule.",
+    "do": "Take plates from the belt, then ask for the hamo (pike conger) pressed sushi, the Kyoto item the shop is known for.",
+    "tips": "No dine-in reservations (online booking is for takeout only). 36 counter seats on the first floor, plus 8 counter seats and 5 box seats upstairs, so ask for a box to sit together. Cards, e-money and QR accepted. About 15 minutes on foot from the hotel along Sanjo-dori.",
+    "price": "Plates from ¥146 before tax; about ¥2,000-2,999 per person (Tabelog reviewers)",
+    "url": "https://sushinomusashi.com/shop/",
+    "booking_url": null,
+    "hours": "11:00-21:45 (last order 21:30), open daily",
+    "duration_min": 60,
+    "best_time": "any",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://sushinomusashi.com/shop/",
+      "https://www.sushinomusashi.com/",
+      "https://tabelog.com/en/kyoto/A2601/A260202/26003605/"
+    ],
+    "confidence": "verified",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-sushi-nishiki-sushi-shin",
+    "kind": "place",
+    "title": "Nishiki Sushi Shin (Nishiki Market)",
+    "title_local": "錦 鮨しん",
+    "city": "kyoto",
+    "area": "Nishiki Market",
+    "lat": 35.004969,
+    "lon": 135.764145,
+    "tags": [
+      "food",
+      "sushi"
+    ],
+    "summary": "A set-menu sushi restaurant inside Nishiki Market with lunch omakase and seafood chirashi, handy when you are already walking the market.",
+    "do": "Order the lunch omakase (ten pieces of sushi plus rolls), or the sea bream chazuke if you want something lighter.",
+    "tips": "The Nishiki Market association lists lunch 11:00-15:00 and dinner from 18:00 with no closing time; Inside Kyoto says noon to 18:00, so ring 075-223-3355 if you are counting on an exact time. Sets ¥2,200-6,000. The official site has an English version and most diners are foreign visitors. Expect a queue at peak lunch; seat count and reservation policy could not be confirmed.",
+    "price": "Sets ¥2,200-6,000 (Inside Kyoto)",
+    "url": "https://www.kyoto-nishiki.or.jp/en/stores/sushi-shin/",
+    "booking_url": null,
+    "hours": "11:00-15:00, closed Wednesdays (dinner from 18:00)",
+    "duration_min": 60,
+    "best_time": "afternoon",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://www.kyoto-nishiki.or.jp/en/stores/sushi-shin/",
+      "https://insidekyoto.com/nishiki-sushi-shin"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  }
+]

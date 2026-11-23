@@ -1,0 +1,136 @@
+[
+  {
+    "id": "osaka-animate-nipponbashi",
+    "kind": "place",
+    "title": "Animate Osaka Nippombashi (try for Arknights goods)",
+    "title_local": "アニメイト大阪日本橋",
+    "city": "osaka",
+    "area": "Den Den Town",
+    "lat": 34.6605127,
+    "lon": 135.5046982,
+    "tags": [
+      "anime",
+      "shopping",
+      "games",
+      "rainy-day"
+    ],
+    "summary": "Animate's Den Den Town store for new anime goods, on two floors with a Gratte drink counter.",
+    "tips": "Address: Ikeda Bldg No. 2, 1F and 2F, Nippombashi-nishi 1-1-3, Naniwa-ku. Open year-round. The Gratte cafe runs weekdays 11:30-20:00 (last order 19:30). No list says which items each store received, so stock is luck: ask 'アークナイツの大陸版グッズはありますか?' (Do you have China-edition Arknights goods?) or show the Endfield logo on your phone. Card Labo is in the same building on 5F.",
+    "do": "Check the game-goods shelves for Arknights and Endfield, then grab a character drink at the Gratte counter before heading to the card shops upstairs.",
+    "price": "Free entry",
+    "url": "https://www.animate.co.jp/shop/nipponbashi/",
+    "booking_url": null,
+    "hours": "Mon-Fri 11:00-20:00, Sat-Sun and holidays 10:00-20:00, open year-round",
+    "duration_min": 45,
+    "best_time": "afternoon",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://www.animate.co.jp/shop/nipponbashi/",
+      "https://torecamap.co.jp/column/nipponbashi/"
+    ],
+    "confidence": "verified",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "osaka-jungle-nipponbashi",
+    "kind": "place",
+    "title": "Jungle (toys and collectibles on Sakaisuji)",
+    "title_local": "ジャングル",
+    "city": "osaka",
+    "area": "Den Den Town / Sakaisuji",
+    "lat": 34.661728,
+    "lon": 135.5061353,
+    "tags": [
+      "anime",
+      "shopping",
+      "rainy-day"
+    ],
+    "summary": "A toy and collectibles shop on Sakaisuji, listed in Osaka's official pop-culture guide to Den Den Town. It is an easy add-on to the retro game shops a block away.",
+    "tips": "Address: Nipponbashi 3-4-16, Naniwa-ku. Open year-round. Nearby, Volks Osaka Showroom at 4-9-18 opens 11:00-20:00, and Kotobukiya Nipponbashi at 4-15-18 opens 11:00-20:00, if anyone in the group builds kits or collects figures. Lashinbang's own store page could not be opened, so its Nipponbashi address and hours are not confirmed here.",
+    "do": "Browse the character toys and figures, then continue south to Volks or Kotobukiya if the group wants more.",
+    "price": "Free entry",
+    "url": "https://osaka-info.jp/en/osaka/pop-culture/pop-culture-osakanippombashi-sakaisuji/",
+    "booking_url": null,
+    "hours": "Mon-Fri 12:00-20:00, Sat-Sun and holidays 11:00-20:00, open year-round",
+    "duration_min": 30,
+    "best_time": "afternoon",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://osaka-info.jp/en/osaka/pop-culture/pop-culture-osakanippombashi-sakaisuji/",
+      "https://osaka-info.jp/en/osaka/pop-culture/pop-culture-osakanippombashi-otaroad/",
+      "https://www.jungle-scs.co.jp/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "osaka-mandarake-grand-chaos",
+    "kind": "place",
+    "title": "Mandarake Grand Chaos",
+    "title_local": "まんだらけ グランドカオス",
+    "city": "osaka",
+    "area": "Den Den Town",
+    "lat": 34.6591397,
+    "lon": 135.5055617,
+    "tags": [
+      "anime",
+      "shopping",
+      "games",
+      "rainy-day"
+    ],
+    "summary": "If you liked hunting through Mandarake in Tokyo, this is the Kansai version.",
+    "tips": "Address: Nipponbashi 4-12-6, Naniwa-ku. It does not open until noon, so do Super Potato first.",
+    "do": "Head for the toys and vintage sections first, then check the board games and cards. Ask at the counter for items in the glass cases.",
+    "price": "Free entry",
+    "url": "https://www.mandarake.co.jp/dir/gcs/",
+    "booking_url": null,
+    "hours": "12:00-20:00, open every day",
+    "duration_min": 75,
+    "best_time": "afternoon",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://www.mandarake.co.jp/dir/gcs/",
+      "https://www.mandarake.co.jp/dir/gcs/gcs-newopen-en.html"
+    ],
+    "confidence": "verified",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "osaka-pokemon-center-dx-cafe",
+    "kind": "place",
+    "title": "Pokemon Center Osaka DX and Pokemon Cafe",
+    "title_local": "ポケモンセンターオーサカDX / ポケモンカフェ",
+    "city": "osaka",
+    "area": "Shinsaibashi",
+    "lat": 34.6732574,
+    "lon": 135.5009565,
+    "tags": [
+      "anime",
+      "games",
+      "shopping",
+      "rainy-day"
+    ],
+    "summary": "The large Pokemon store and the reservation-only Pokemon Cafe, side by side on one floor of Daimaru Shinsaibashi. The shop is an easy walk-in, while a cafe table this late is a long shot.",
+    "tips": "Address: 9F, Daimaru Shinsaibashi Main Bldg, Shinsaibashisuji 1-7-1, Chuo-ku, connected underground to Shinsaibashi Station exit 4. The cafe opens 10:00-20:00 with last order at 19:00; a seat lasts 90 minutes and everyone aged 6 or over orders one item. The cafe has no walk-ins except last-minute cancellations offered at the door, and you can buy cafe goods without a table. A second store, Pokemon Center Osaka, is on 13F of LUCUA South at 3-1-1 Umeda, also 10:00-20:00.",
+    "price": "Free entry to the store; cafe requires one item per person",
+    "url": "https://shop.pokemon.co.jp/en/shop/pokemoncenter-osakadx/",
+    "booking_url": "https://www.pokemon-cafe.jp/en/cafe/reservation.html",
+    "hours": "Store 10:00-20:00; cafe 10:00-20:00 (last order 19:00), reservation only",
+    "duration_min": 60,
+    "best_time": "afternoon",
+    "booking": "recommended",
+    "dates": [],
+    "sources": [
+      "https://shop.pokemon.co.jp/en/shop/pokemoncenter-osakadx/",
+      "https://shop.pokemon.co.jp/en/shop/pokemoncenter-osaka/",
+      "https://www.pokemon-cafe.jp/en/cafe/",
+      "https://www.pokemon-cafe.jp/en/cafe/news/260918_3469.html",
+      "https://www.pokemon-cafe.jp/en/cafe/faq/"
+    ],
+    "confidence": "verified",
+    "checked": "2026-11-08"
+  }
+]

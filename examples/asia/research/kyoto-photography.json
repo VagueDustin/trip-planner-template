@@ -1,0 +1,173 @@
+[
+  {
+    "id": "kyoto-arashiyama-bamboo-tenryuji",
+    "kind": "place",
+    "title": "Arashiyama Bamboo Grove and Tenryu-ji",
+    "title_local": "竹林の小径 / 天龍寺",
+    "city": "kyoto",
+    "area": "Arashiyama",
+    "lat": 35.01687,
+    "lon": 135.6712,
+    "tags": [
+      "photography",
+      "nature",
+      "culture"
+    ],
+    "summary": "The bamboo path and the World Heritage Zen garden beside it, best very early before the tour groups.",
+    "tips": "The grove is free with no gate.",
+    "do": "Get to the grove by about 07:00 and shoot straight up the stems at 16-35mm, f/8, with the path empty. Then go into Tenryu-ji at opening and shoot Arashiyama reflected in Sogen Pond from the Hojo veranda.",
+    "price": "Bamboo grove free; Tenryu-ji garden 500 yen, buildings +300 yen, Dharma Hall 500 yen",
+    "url": "https://www.tenryuji.com/en/",
+    "booking_url": null,
+    "hours": null,
+    "duration_min": 120,
+    "best_time": "morning",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://www.tenryuji.com/en/info/",
+      "https://www.tenryuji.com/en/visit/",
+      "https://www.japan-guide.com/e/e3912.html",
+      "https://kyoto.travel/en/events/",
+      "https://tenki.jp/kouyou/6/29/",
+      "https://luggagent.com/travel-guide/japan-autumn-foliage-kyoto-tokyo",
+      "https://www.openstreetmap.org/way/1150077273"
+    ],
+    "confidence": "verified",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-fushimi-inari-sunrise",
+    "kind": "place",
+    "title": "Fushimi Inari Taisha",
+    "title_local": "伏見稲荷大社",
+    "city": "kyoto",
+    "area": "Fushimi",
+    "lat": 34.96722,
+    "lon": 135.77278,
+    "tags": [
+      "photography",
+      "hiking",
+      "culture",
+      "free"
+    ],
+    "summary": "The vermilion torii tunnels climbing Mount Inari, always open and free. It doubles as a real uphill hike, and it is the one famous Kyoto scene you can have nearly empty if you get up for it.",
+    "tips": "Open all day with no closing days, free. The full loop to the 233 m summit and back takes about 2-3 hours, and you can turn back at any point.",
+    "do": "Walk straight through the Senbon Torii while the gates are empty and shoot down the tunnels at 35-50mm, f/2.8 and high ISO. Then climb to the Yotsutsuji crossing and shoot west over Kyoto as the light comes up.",
+    "price": "Free",
+    "url": "https://inari.jp/en/",
+    "booking_url": null,
+    "hours": "Open all day, every day",
+    "duration_min": 150,
+    "best_time": "morning",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://www.japan-guide.com/e/e3915.html",
+      "https://inari.jp/en/",
+      "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s2711.html",
+      "https://en.wikipedia.org/wiki/Fushimi_Inari-taisha"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-gion-blue-hour",
+    "kind": "place",
+    "title": "Gion at blue hour",
+    "title_local": "祇園 花見小路 / 白川",
+    "city": "kyoto",
+    "area": "Gion",
+    "lat": 35.0035,
+    "lon": 135.77505,
+    "tags": [
+      "photography",
+      "culture",
+      "free"
+    ],
+    "summary": "Hanamikoji's wooden teahouses and the willow-lined Shirakawa canal, when the lanterns come on and the sky is still blue. Close to Kodai-ji if you want a full evening in one area.",
+    "tips": "Blue hour is about 17:15-17:40, based on a 16:52-16:55 sunset. Hanamikoji runs from Shijo Avenue to Kennin-ji. Some lanes in Gion are closed to tourists, with no-entry and no-photography signs, so respect them and stay on the public street. If you see a geiko or maiko, give them room and do not block their way or take close photos.",
+    "do": "Start at the Shirakawa canal and shoot the lit willows and water at 35mm, f/5.6, then walk Hanamikoji south with a 50mm for the lanterns against the deep blue.",
+    "price": "Free",
+    "url": null,
+    "booking_url": null,
+    "hours": "Streets open all day; some lanes are closed to tourists",
+    "duration_min": 75,
+    "best_time": "sunset",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://www.japan-guide.com/e/e3902.html",
+      "https://en.wikipedia.org/wiki/Gion",
+      "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s2711.html"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-pontocho-blue-hour",
+    "kind": "place",
+    "title": "Pontocho at blue hour",
+    "title_local": "先斗町",
+    "city": "kyoto",
+    "area": "Kawaramachi",
+    "lat": 35.00797,
+    "lon": 135.77111,
+    "tags": [
+      "photography",
+      "culture",
+      "free"
+    ],
+    "summary": "A one-person-wide lantern alley one block from the Kamo River, lined with old wooden restaurants.",
+    "tips": "Most restaurants open about 17:00-23:00, and many have English menus. The lane runs one block west of the river from Shijo to Sanjo. Blue hour is about 17:15-17:40. Watch for no-photography signs at private entrances, and move aside for diners and staff.",
+    "do": "Shoot down the length of the lane at 35-50mm once the lanterns are on, looking for the plover crest on the paper lanterns, then step to the riverbank and frame the Kamo at blue hour.",
+    "price": "Free",
+    "url": null,
+    "booking_url": null,
+    "hours": "Lane open all day; most restaurants 17:00-23:00",
+    "duration_min": 45,
+    "best_time": "evening",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://www.japan-guide.com/e/e3921.html",
+      "https://en.wikipedia.org/wiki/Ponto-ch%C5%8D",
+      "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s2711.html"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-yasaka-pagoda-sannenzaka",
+    "kind": "place",
+    "title": "Yasaka Pagoda and Sannenzaka at dawn",
+    "title_local": "八坂の塔 (法観寺) / 産寧坂",
+    "city": "kyoto",
+    "area": "Higashiyama",
+    "lat": 34.99855,
+    "lon": 135.77924,
+    "tags": [
+      "photography",
+      "culture",
+      "free"
+    ],
+    "summary": "The five-storey pagoda rising over old tiled streets, the classic Higashiyama shot. These lanes are packed all day but belong to you around sunrise, and they sit on the way up to Kiyomizu-dera.",
+    "tips": "The streets are free and open at all hours. Sunrise is 06:26-06:30 on your dates, and the lanes clear of shoppers until shops open later in the morning. Hokan-ji, the temple that owns the pagoda, has its own limited opening, so plan this as an exterior shot.",
+    "do": "Stand low on Yasaka-dori at 70-135mm and compress the pagoda over the rooflines at first light. Then walk up the Sannenzaka steps to Kiyomizu-dera, which is already open from 06:00.",
+    "price": "Free",
+    "url": null,
+    "booking_url": null,
+    "hours": "Streets open all day",
+    "duration_min": 45,
+    "best_time": "sunrise",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://ja.wikipedia.org/wiki/法観寺",
+      "https://ja.wikipedia.org/wiki/産寧坂",
+      "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s2711.html"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  }
+]

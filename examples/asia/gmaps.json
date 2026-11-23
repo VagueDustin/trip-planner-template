@@ -1,0 +1,230 @@
+{
+ "waikiki-hotel-breakfast-30": {
+  "q": "Kuhio Beach"
+ },
+ "waikiki-hotel-check-in": {
+  "q": "Kuhio Beach"
+ },
+ "waikiki-hotel-ramen": {
+  "q": "Kuhio Beach"
+ },
+ "honolulu-ala-moana-center": {
+  "q": "Ala Moana Center"
+ },
+ "honolulu-byodo-in-temple": {
+  "cid": "3560086810882605535"
+ },
+ "honolulu-diamond-head": {
+  "q": "Diamond Head State Monument"
+ },
+ "honolulu-diamond-head-lookouts-sunrise": {
+  "cid": "16316242189409051128"
+ },
+ "honolulu-ehukai-pipeline-surf": {
+  "cid": "1395921852572374212"
+ },
+ "honolulu-haleiwa-matsumoto-shave-ice": {
+  "cid": "4035416486816141681"
+ },
+ "honolulu-halona-blowhole": {
+  "q": "Hālona Blowhole Lookout"
+ },
+ "honolulu-hanauma-bay": {
+  "q": "Hanauma Bay Nature Preserve"
+ },
+ "honolulu-hoomaluhia-botanical-garden": {
+  "cid": "9207507988096413480"
+ },
+ "honolulu-house-without-a-key-sunset": {
+  "cid": "1086432809624291124"
+ },
+ "honolulu-kahana-bay-crouching-lion": {
+  "cid": "13472912502294388938"
+ },
+ "honolulu-kahuku-giovannis-shrimp": {
+  "cid": "1414744568131017062"
+ },
+ "honolulu-kakaako-murals-salt": {
+  "q": "SALT at Our Kakaʻako"
+ },
+ "honolulu-koko-crater-stairs": {
+  "q": "Koko Crater Trail"
+ },
+ "honolulu-kualoa-mokolii": {
+  "cid": "3586310568334214303"
+ },
+ "honolulu-laie-point": {
+  "cid": "11085717008959968080"
+ },
+ "honolulu-laniakea-turtles": {
+  "cid": "11301204741880216708"
+ },
+ "honolulu-lanikai-pillbox": {
+  "q": "Lanikai Pillbox Hike"
+ },
+ "honolulu-magic-island-skyline": {
+  "cid": "16980526655524009187"
+ },
+ "honolulu-makaha-beach-sunset": {
+  "cid": "10426916838498337199"
+ },
+ "honolulu-makapuu-lighthouse": {
+  "q": "Makapuʻu Point Lighthouse Trail"
+ },
+ "honolulu-manoa-falls": {
+  "q": "Mānoa Falls Trail"
+ },
+ "honolulu-nuuanu-pali-lookout": {
+  "cid": "14517673050352653783"
+ },
+ "honolulu-puu-ualakaa-sunset": {
+  "q": "Puʻu ʻUalakaʻa State Wayside"
+ },
+ "honolulu-waikiki-beach-sunset": {
+  "q": "Kūhiō Beach Park"
+ },
+ "honolulu-waimea-bay": {
+  "cid": "4177021371183759394"
+ },
+ "lounge-xx404": {
+  "q": "Matina Lounge Terminal 2"
+ },
+ "lounge-xx202": {
+  "q": "IASS Hawaii Lounge"
+ },
+ "seoul-animate-hongdae": {
+  "cid": "6978816397170871031"
+ },
+ "seoul-asan-hyeonchungsa-gokgyocheon-ginkgo": {
+  "cid": "5488005882534592422"
+ },
+ "seoul-asan-oeam-folk-village": {
+  "cid": "14819563765158628469"
+ },
+ "seoul-bukchon-hanok-village": {
+  "cid": "14824929312700491162"
+ },
+ "seoul-eat-anilok-anseong-seolleongtang": {
+  "cid": "4514873301591546663"
+ },
+ "seoul-eat-baegam-jeil-sikdang-sundae": {
+  "cid": "3622908050855946121"
+ },
+ "seoul-eat-balwoo-gongyang-temple-food": {
+  "cid": "12776303249540402548"
+ },
+ "seoul-eat-bon-suwon-galbi": {
+  "cid": "5723967253522164936"
+ },
+ "seoul-eat-cheonghwajip-byeongcheon-sundae": {
+  "cid": "10933434867586481521"
+ },
+ "seoul-eat-daedo-sikdang-wangsimni-hanwoo": {
+  "cid": "2045261372273941322"
+ },
+ "seoul-eat-geumdwaeji-sikdang": {
+  "cid": "7406042913726757850"
+ },
+ "seoul-eat-gobboksu-pyongyang-naengmyeon-pyeongtaek": {
+  "cid": "17843529893379063584"
+ },
+ "seoul-eat-hadongkwan-gomtang": {
+  "cid": "8446418764328367302"
+ },
+ "seoul-eat-hakata-bunko-sangsu": {
+  "cid": "17084956044386464723"
+ },
+ "seoul-eat-hoegi-imone-wangpajeon": {
+  "cid": "9073589538040285034"
+ },
+ "seoul-eat-hwangsaengga-kalguksu": {
+  "cid": "4499405557446185042"
+ },
+ "seoul-eat-imun-seolnongtang": {
+  "cid": "17126362908567651575"
+ },
+ "seoul-eat-jangchung-dong-ttungttungi-halmeoni-jokbal": {
+  "cid": "10067978040385116127"
+ },
+ "seoul-eat-korea-house-hanjeongsik": {
+  "cid": "6056267830984754334"
+ },
+ "seoul-eat-mabongnim-tteokbokki-sindang": {
+  "cid": "17634417966848454384"
+ },
+ "seoul-eat-menya-sandaime-hongdae-tonkotsu": {
+  "cid": "12334399026392220092"
+ },
+ "seoul-eat-ogeunnae-dakgalbi-yongsan": {
+  "cid": "5394277958324045002"
+ },
+ "seoul-eat-sinjeong-sikdang-onyang-milmyeon": {
+  "cid": "15532835688576778295"
+ },
+ "seoul-eat-songtan-choi-nei-jip-budae-jjigae": {
+  "cid": "12203830087745683824"
+ },
+ "seoul-eat-sosuheon-sushi": {
+  "cid": "10062871646077300036"
+ },
+ "seoul-eat-tosokchon-samgyetang": {
+  "cid": "16170311330052992851"
+ },
+ "seoul-eat-woo-lae-oak": {
+  "cid": "8303913792532717456"
+ },
+ "seoul-eat-yeolchajip-bindaetteok": {
+  "cid": "2052528026199304402"
+ },
+ "seoul-eat-yeonchun-asan-eel": {
+  "cid": "13751140832030176772"
+ },
+ "seoul-eat-yongseong-tongdak-suwon-chicken-street": {
+  "cid": "15408249772323672824"
+ },
+ "seoul-gongju-buyeo-baekje-day-trip": {
+  "cid": "17490486447489072498"
+ },
+ "seoul-hero-board-game-cafe-hongdae": {
+  "cid": "7518112010491048270"
+ },
+ "seoul-ihwa-mural-village": {
+  "cid": "4278177352344659895"
+ },
+ "seoul-jeonju-hanok-village-day-trip": {
+  "cid": "10301067274212115598"
+ },
+ "seoul-mulhyanggi-arboretum": {
+  "cid": "4634802675867778632"
+ },
+ "seoul-n-seoul-tower-namsan": {
+  "cid": "6699200636580889253"
+ },
+ "seoul-naksan-park-fortress-wall-night": {
+  "cid": "15040473258322216885"
+ },
+ "seoul-seosan-haemieupseong-day-trip": {
+  "cid": "1400287582814853225"
+ },
+ "seoul-songtan-international-market-budae-jjigae": {
+  "cid": "14880571360380128991"
+ },
+ "seoul-starfield-library": {
+  "cid": "3143025846765073303"
+ },
+ "seoul-starfield-suwon-byeolmadang-library": {
+  "cid": "6158970381120181760"
+ },
+ "seoul-yare-yare-ojosama": {
+  "cid": "16180758020427689452"
+ },
+ "seoul-yna-language-exchange-hongdae": {
+  "cid": "14734936944295566892"
+ },
+ "seoul-yongsan-electronics-market": {
+  "cid": "3471138971836692907"
+ },
+ "seoul-yongsan-ipark-mall": {
+  "cid": "11247477445632318416"
+ }
+}

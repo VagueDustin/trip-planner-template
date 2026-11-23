@@ -1,0 +1,35 @@
+[
+  {
+    "id": "osaka-namba-bears-live-house",
+    "kind": "place",
+    "title": "Namba Bears (underground live house)",
+    "title_local": "難波ベアーズ",
+    "city": "osaka",
+    "area": "Namba-naka / Daikokucho",
+    "lat": 34.6596631,
+    "lon": 135.4999258,
+    "tags": [
+      "nightlife",
+      "culture"
+    ],
+    "theme": "live-music",
+    "summary": "Osaka's original underground venue, open since 1986 and founded by Seiichi Yamamoto of the Boredoms: an 80-capacity basement with low entry and a bring-your-own-drinks policy. It gives you a night about the music, with no drinking culture to navigate.",
+    "tips": "Address: Shin-Nihon Namba Bldg B1, Namba-naka 3-14-5, Naniwa-ku, closer to Daikokucho Station than Namba Station. Shows generally suit your train if you leave by about 23:00, since the last Namba departure that reaches Karasuma is 23:19. Jazz club listings for those dates could not be confirmed.",
+    "do": "Check the listing on the day, buy entry at the door and bring your own drink. Stand near the front, and talk to the band at the merch table afterwards.",
+    "price": "Low entry fee, varies by show",
+    "url": "https://namba-bears.main.jp/",
+    "booking_url": null,
+    "hours": null,
+    "duration_min": 120,
+    "best_time": "night",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://namba-bears.main.jp/",
+      "https://namba-bears.main.jp/schedule.html",
+      "https://www.timeout.com/osaka/music/best-indie-and-underground-music-venues-in-osaka"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  }
+]

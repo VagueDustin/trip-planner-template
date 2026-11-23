@@ -1,0 +1,34 @@
+[
+  {
+    "id": "tokyo-kabukicho-safe-nightlife",
+    "advice": true,
+    "kind": "place",
+    "title": "Kabukicho at night: how to avoid rip-off bars",
+    "title_local": "歌舞伎町",
+    "city": "tokyo",
+    "area": "Shinjuku (Kabukicho)",
+    "lat": null,
+    "lon": null,
+    "tags": [
+      "nightlife",
+      "themed-bar"
+    ],
+    "theme": "nightlife-district",
+    "summary": "Most of the succubus and devil bars are in Kabukicho, which is fun but is Tokyo's main rip-off-bar zone.",
+    "tips": "Rule one: never follow a street tout (often a friendly foreigner offering cheap all-you-can-drink) and never use a 'free information center'; both are paid by the shops they send you to. Pick venues in advance (this list) and walk straight there. Red flags: no posted prices, 'girls bar' invites on the street, a woman from a dating app suggesting a specific bar, pressure to buy staff drinks or champagne, a bill with unexplained 'set' or 'table' items. Concept bars on this list post flat hourly prices: confirm the price and when the hour ends as you sit down, and pay per round if unsure. If overcharged, do not go to an ATM with staff; call 110 (English available) or the Japan Visitor Hotline 050-3816-2787. The main koban is near Kabukicho Tower (2-44-2 Kabukicho).",
+    "price": null,
+    "url": "https://unseen-japan.com/kabukicho-safe-tokyo-nightlife/",
+    "booking_url": null,
+    "hours": "Touts most active 20:00-03:00",
+    "duration_min": null,
+    "best_time": "night",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://soranews24.com/2026/07/14/man-arrested-in-tokyo-after-allegedly-luring-foreign-tourists-into-shady-kabukicho-establishments/",
+      "https://unseen-japan.com/kabukicho-safe-tokyo-nightlife/"
+    ],
+    "confidence": "verified",
+    "checked": "2026-10-23"
+  }
+]

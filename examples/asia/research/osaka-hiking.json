@@ -1,0 +1,41 @@
+[
+  {
+    "id": "osaka-minoo-falls-trail",
+    "kind": "place",
+    "title": "Minoo Falls and the Takimichi trail",
+    "title_local": "箕面大滝 滝道",
+    "city": "osaka",
+    "area": "Minoo",
+    "lat": 34.8347808,
+    "lon": 135.468244,
+    "tags": [
+      "hiking",
+      "nature",
+      "photography",
+      "free"
+    ],
+    "summary": "A gentle forest walk up a stream gorge from Hankyu Minoo Station to a 33 m waterfall, the classic Osaka autumn-colour outing and the closest thing to hiking on your Osaka days.",
+    "tips": "The pin marks the trailhead at Hankyu Minoo Station. About 40 minutes on foot (roughly 2.7 km) from there to the falls, with the Insect Museum about 15 minutes in.",
+    "do": "Walk the Takimichi from the station with a 24-70mm, stopping at Ryuanji temple and along the river for leaf-and-stream frames. At the falls, brace on a railing or use a small tripod for a 1 to 4 second exposure to smooth the water.",
+    "price": "Free",
+    "url": "https://www.mino-park.jp/",
+    "booking_url": null,
+    "hours": "Trail open all day",
+    "duration_min": 150,
+    "best_time": "morning",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://www.mino-park.jp/koyo/",
+      "https://www.mino-park.jp/",
+      "https://www.mino-park.jp/event/art/1087/",
+      "https://www.city.minoh.lg.jp/brandsenryaku/kankou/takmichi_tsukodome.html",
+      "https://www.city.minoh.lg.jp/kouhou/momijidayori/momiji2611/documents/p02-03_momijimaturi.txt",
+      "https://watabi.org/articles/minoo-falls-guide",
+      "https://www.openstreetmap.org/node/7835147281",
+      "https://www.openstreetmap.org/node/962963605"
+    ],
+    "confidence": "verified",
+    "checked": "2026-11-08"
+  }
+]

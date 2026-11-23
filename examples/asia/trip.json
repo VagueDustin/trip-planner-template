@@ -1,0 +1,462 @@
+{
+  "name": "Trip 2027",
+  "title": "Tokyo & Seoul 2027",
+  "tagline": "Honolulu · Tokyo · Seoul",
+  "description": "Day-by-day ideas and a live timeline for the Honolulu, Tokyo, Kyoto, Osaka and Seoul trip.",
+  "owner": "alex",
+  "home": "Seattle",
+  "homeTz": "America/Los_Angeles",
+  "homeCurrency": "USD",
+  "countries": { "US": "Hawaii", "JP": "Japan", "KR": "Korea" },
+  "cities": {
+    "honolulu": {
+      "name": "Honolulu",
+      "offsetMin": -600,
+      "lat": 21.3069,
+      "lon": -157.8583,
+      "country": "US",
+      "tz": "Pacific/Honolulu",
+      "byCar": true,
+      "callingCode": "1",
+      "dates": ["2027-10-27", "2027-10-29"],
+      "box": [21.2, 21.75, -158.3, -157.6],
+      "wide": [18.8, 22.3, -160.3, -154.7]
+    },
+    "tokyo": {
+      "name": "Tokyo",
+      "offsetMin": 540,
+      "lat": 35.6812,
+      "lon": 139.7671,
+      "country": "JP",
+      "tz": "Asia/Tokyo",
+      "lang": "ja",
+      "langName": "Japanese",
+      "lastTrains": true,
+      "rail": "tokyo",
+      "fare": {
+        "cur": "JPY",
+        "bands": [
+          [
+            [6, 178],
+            [11, 209],
+            [19, 252],
+            [27, 293],
+            [40, 324]
+          ],
+          [
+            [50, 902],
+            [60, 1034],
+            [70, 1221],
+            [80, 1408],
+            [90, 1595],
+            [100, 1782],
+            [120, 2090],
+            [140, 2420],
+            [160, 2750],
+            [180, 3190],
+            [200, 3520]
+          ]
+        ]
+      },
+      "callingCode": "81",
+      "currency": "JPY",
+      "dates": ["2027-10-30", "2027-11-12"],
+      "box": [35.05, 36.2, 138.9, 140.5],
+      "wide": [34.5, 37.2, 137.5, 141]
+    },
+    "kyoto": {
+      "name": "Kyoto",
+      "offsetMin": 540,
+      "lat": 35.0116,
+      "lon": 135.7681,
+      "country": "JP",
+      "tz": "Asia/Tokyo",
+      "lang": "ja",
+      "langName": "Japanese",
+      "lastTrains": true,
+      "rail": "kansai",
+      "fare": {
+        "cur": "JPY",
+        "bands": [
+          [
+            [3, 220],
+            [7, 260],
+            [11, 290],
+            [15, 330],
+            [30, 360]
+          ],
+          [
+            [65, 410],
+            [120, 1520],
+            [160, 1980]
+          ]
+        ]
+      },
+      "callingCode": "81",
+      "currency": "JPY",
+      "dates": ["2027-11-09", "2027-11-13"],
+      "box": [34.85, 35.3, 135.55, 135.95],
+      "wide": [34.3, 35.6, 135.2, 136.35]
+    },
+    "osaka": {
+      "name": "Osaka",
+      "offsetMin": 540,
+      "lat": 34.6937,
+      "lon": 135.5023,
+      "country": "JP",
+      "tz": "Asia/Tokyo",
+      "lang": "ja",
+      "langName": "Japanese",
+      "lastTrains": true,
+      "rail": "kansai",
+      "lastTrainHome": { "at": "22:40", "to": "Kyoto", "km": 15 },
+      "fare": {
+        "cur": "JPY",
+        "bands": [
+          [
+            [3, 190],
+            [7, 240],
+            [13, 290],
+            [19, 340],
+            [30, 390]
+          ],
+          [
+            [65, 410],
+            [120, 1520],
+            [160, 1980]
+          ]
+        ]
+      },
+      "callingCode": "81",
+      "currency": "JPY",
+      "dates": ["2027-11-09", "2027-11-13"],
+      "box": [34.4, 34.9, 135.3, 135.75],
+      "wide": [34.2, 35, 134.6, 136]
+    },
+    "seoul": {
+      "name": "Seoul",
+      "offsetMin": 540,
+      "lat": 37.5665,
+      "lon": 126.978,
+      "country": "KR",
+      "tz": "Asia/Seoul",
+      "lang": "ko",
+      "langName": "Korean",
+      "lastTrains": true,
+      "rail": "korea",
+      "maps": "naver",
+      "lastTrainHome": { "at": "22:20", "to": "Pyeongtaek", "km": 40 },
+      "fare": {
+        "cur": "KRW",
+        "base": 1550,
+        "baseKm": 10,
+        "maxKm": 178,
+        "steps": [
+          { "to": 50, "every": 5, "add": 100 },
+          { "every": 8, "add": 100 }
+        ]
+      },
+      "callingCode": "82",
+      "currency": "KRW",
+      "dates": ["2027-11-12", "2027-11-20"],
+      "box": [36.6, 38.35, 126.3, 127.8],
+      "wide": [33, 38.7, 124.5, 131]
+    }
+  },
+  "airports": {
+    "SEA": { "name": "Seattle", "tz": "America/Los_Angeles" },
+    "LAX": { "name": "Los Angeles", "tz": "America/Los_Angeles" },
+    "SFO": { "name": "San Francisco", "tz": "America/Los_Angeles" },
+    "PHX": { "name": "Phoenix", "tz": "America/Phoenix" },
+    "DEN": { "name": "Denver", "tz": "America/Denver" },
+    "DFW": { "name": "Dallas", "tz": "America/Chicago" },
+    "ORD": { "name": "Chicago", "tz": "America/Chicago" },
+    "JFK": { "name": "New York", "tz": "America/New_York" },
+    "HNL": { "name": "Honolulu", "tz": "Pacific/Honolulu", "city": "honolulu", "inMin": 60, "outMin": 180 },
+    "NRT": { "name": "Tokyo Narita", "tz": "Asia/Tokyo", "city": "tokyo", "inMin": 90, "outMin": 240 },
+    "HND": { "name": "Tokyo Haneda", "tz": "Asia/Tokyo", "city": "tokyo", "inMin": 60, "outMin": 180 },
+    "KIX": { "name": "Osaka Kansai", "tz": "Asia/Tokyo", "city": "osaka", "inMin": 75, "outMin": 255 },
+    "ITM": { "name": "Osaka Itami", "tz": "Asia/Tokyo", "city": "osaka", "inMin": 45, "outMin": 150 },
+    "ICN": { "name": "Seoul Incheon", "tz": "Asia/Seoul", "city": "seoul", "inMin": 90, "outMin": 300 },
+    "GMP": { "name": "Seoul Gimpo", "tz": "Asia/Seoul", "city": "seoul", "inMin": 60, "outMin": 210 }
+  },
+  "defaultBases": {
+    "seoul": { "lat": 36.9908, "lon": 127.0853, "label": "Sam's place", "name": "Sam's place, Pyeongtaek" }
+  },
+  "stays": {
+    "waikiki-hotel": {
+      "city": "honolulu",
+      "lat": 21.2766,
+      "lon": -157.8253,
+      "label": "Hotel",
+      "name": "Example Waikiki Hotel",
+      "address_local": "Kalakaua Ave, Waikiki, Honolulu",
+      "check_in": "2027-10-27",
+      "check_out": "2027-10-29"
+    },
+    "ginza-apartment": {
+      "city": "tokyo",
+      "lat": 35.6748,
+      "lon": 139.7773,
+      "label": "Apartment",
+      "name": "Example Ginza Apartment",
+      "name_local": "銀座アパートメント（例）",
+      "address_local": "東京都中央区 八丁堀駅",
+      "check_in": "2027-10-30",
+      "check_out": "2027-11-09"
+    },
+    "kyoto-apartment": {
+      "city": "kyoto",
+      "lat": 35.0107,
+      "lon": 135.7596,
+      "label": "Apartment",
+      "name": "Example Kyoto Apartment",
+      "name_local": "京都アパートメント（例）",
+      "address_local": "京都市中京区 烏丸御池駅",
+      "check_in": "2027-11-09",
+      "check_out": "2027-11-13"
+    }
+  },
+  "daySets": {
+    "alex": [
+      {
+        "date": "2027-10-27",
+        "city": "honolulu",
+        "free": ["12:00", "23:00"],
+        "note": "Land HNL 10:37, then pick up the rental car from 11:00"
+      },
+      {
+        "date": "2027-10-28",
+        "city": "honolulu",
+        "free": ["06:00", "23:00"]
+      },
+      {
+        "date": "2027-10-29",
+        "city": "honolulu",
+        "free": ["06:00", "08:30"],
+        "note": "XX202 departs 11:30: return the rental car at HNL by 9:00"
+      },
+      {
+        "date": "2027-10-30",
+        "city": "tokyo",
+        "free": ["18:00", "26:00"],
+        "note": "Land NRT 15:30, about 1.5h into the city. Sam lands at HND a few hours earlier"
+      },
+      { "from": "2027-10-31", "to": "2027-11-07", "city": "tokyo" },
+      {
+        "date": "2027-11-08",
+        "city": "tokyo",
+        "free": ["08:00", "26:00"],
+        "note": "Jordan and Riley check out of the Ginza apartment and head to Mt. Fuji"
+      },
+      {
+        "date": "2027-11-09",
+        "city": "kyoto",
+        "free": ["13:30", "26:00"],
+        "note": "Check out of the Ginza apartment by 10:00, Nozomi 67 at 10:48 to Kyoto. the Kyoto apartment holds your bags free from 7:00 to 22:00; if you are back after 22:00, tell them ahead that you will check in late"
+      },
+      {
+        "date": "2027-11-10",
+        "city": "kyoto",
+        "free": ["08:00", "26:00"]
+      },
+      {
+        "date": "2027-11-11",
+        "city": "osaka",
+        "free": ["08:00", "26:00"],
+        "note": "A day in Osaka: Hankyu from Karasuma to Osaka-Umeda, 42 min and ¥410 each way, every 10 min"
+      },
+      {
+        "date": "2027-11-12",
+        "city": "osaka",
+        "free": ["08:00", "26:00"],
+        "note": "A second day in Osaka by Hankyu from Karasuma"
+      },
+      {
+        "date": "2027-11-13",
+        "city": "kyoto",
+        "free": ["08:00", "12:00"],
+        "note": "Pack and check out of the Kyoto apartment before you head out (by 11:00) and leave your bags at the desk. Then XX303 from KIX Terminal 2 at 17:00, landing at Incheon Terminal 1 at 19:10; about 1.5 h by car to Sam's in Pyeongtaek"
+      },
+      { "from": "2027-11-14", "to": "2027-11-19", "city": "seoul" },
+      {
+        "date": "2027-11-20",
+        "city": "seoul",
+        "free": ["08:00", "15:30"],
+        "note": "XX404 departs ICN 21:00: leave Sam's by 16:00 (about 1.5 h by car, plus rush hour)"
+      }
+    ],
+    "group": [
+      {
+        "date": "2027-10-30",
+        "city": "tokyo",
+        "free": ["18:00", "26:00"],
+        "note": "The group meets in Tokyo"
+      },
+      { "from": "2027-10-31", "to": "2027-11-07", "city": "tokyo" },
+      {
+        "date": "2027-11-08",
+        "city": "tokyo",
+        "free": ["08:00", "26:00"],
+        "note": "Check out of the Ginza apartment with the group, then on to Mt. Fuji"
+      },
+      {
+        "date": "2027-11-09",
+        "city": "kyoto",
+        "free": ["13:30", "26:00"],
+        "note": "Meet the group at the Kyoto apartment"
+      },
+      {
+        "date": "2027-11-10",
+        "city": "kyoto",
+        "free": ["08:00", "26:00"]
+      },
+      {
+        "date": "2027-11-11",
+        "city": "osaka",
+        "free": ["08:00", "26:00"],
+        "note": "A day in Osaka: Hankyu from Karasuma to Osaka-Umeda, 42 min and ¥410 each way, every 10 min"
+      },
+      {
+        "date": "2027-11-12",
+        "city": "osaka",
+        "free": ["08:00", "26:00"],
+        "note": "A second day in Osaka by Hankyu from Karasuma"
+      },
+      {
+        "date": "2027-11-13",
+        "city": "kyoto",
+        "free": ["08:00", "26:00"],
+        "note": "Check out of the Kyoto apartment by 11:00"
+      }
+    ]
+  },
+  "groupDays": "group",
+  "travelers": {
+    "alex": {
+      "name": "Alex",
+      "days": "alex",
+      "stays": ["waikiki-hotel", "ginza-apartment", "kyoto-apartment"],
+      "flights": [
+        {
+          "id": "xx101",
+          "code": "XX101",
+          "airline": "Example Air",
+          "from": "SEA",
+          "to": "HNL",
+          "depart": "2027-10-27T07:00:00-07:00",
+          "arrive": "2027-10-27T10:37:00-10:00",
+          "note": "Leave home by 4:00 AM. Lounge: The Club at SEA"
+        },
+        {
+          "id": "xx202",
+          "code": "XX202",
+          "airline": "Example Air",
+          "from": "HNL",
+          "to": "NRT",
+          "depart": "2027-10-29T11:30:00-10:00",
+          "arrive": "2027-10-30T15:30:00+09:00",
+          "note": "HNL Terminal 2. Lounge: IASS Hawaii Lounge, T2 Garden Court, 7:30 AM to 6 PM, little food so eat first"
+        },
+        {
+          "id": "xx303",
+          "code": "XX303",
+          "airline": "Example Air",
+          "from": "KIX",
+          "to": "ICN",
+          "depart": "2027-11-13T17:00:00+09:00",
+          "arrive": "2027-11-13T19:10:00+09:00",
+          "note": "15 kg checked. KIX Terminal 2 to Incheon Terminal 1. Leave the Kyoto apartment at 12:45 PM for Haruka 31 (Kyoto 1:30 PM, KIX 2:50 PM), then the free shuttle bus to T2. Check-in closes about 3:50 PM"
+        },
+        {
+          "id": "xx404",
+          "code": "XX404",
+          "airline": "Example Air",
+          "from": "ICN",
+          "to": "SEA",
+          "depart": "2027-11-20T21:00:00+09:00",
+          "arrive": "2027-11-20T15:10:00-08:00",
+          "note": "ICN Terminal 2. Lounge: Matina, escalator near gate 252 to 4F (or Sky Hub near 247, open 24 h)"
+        }
+      ],
+      "cars": [
+        {
+          "id": "car-hnl",
+          "city": "honolulu",
+          "airport": "HNL",
+          "company": "Example Car Rental",
+          "car": "Full-size SUV",
+          "pickup": "2027-10-27T11:00:00-10:00",
+          "dropoff": "2027-10-29T09:00:00-10:00",
+          "place": "Honolulu airport (HNL)",
+          "address": "300 Rodgers Blvd, Honolulu, HI 96819",
+          "note": "Prepaid"
+        }
+      ]
+    },
+    "sam": {
+      "name": "Sam",
+      "follows": "alex",
+      "end": "2027-11-20",
+      "stays": ["ginza-apartment", "kyoto-apartment"],
+      "tbd": "Add your flights so your days start and end when you really land and leave: to Haneda on Oct 30, and from Kansai to Korea on Nov 13.",
+      "flights": [
+        {
+          "id": "sam-in",
+          "code": "TBD",
+          "airline": "Flight from Korea (details to come)",
+          "from": "ICN",
+          "to": "HND",
+          "depart": "2027-10-30T10:00:00+09:00",
+          "arrive": "2027-10-30T12:30:00+09:00",
+          "note": "Lands a few hours before Alex; exact flight to come"
+        },
+        {
+          "id": "sam-out",
+          "code": "TBD",
+          "airline": "Flight to Korea (details to come)",
+          "from": "KIX",
+          "to": "ICN",
+          "depart": "2027-11-13T17:00:00+09:00",
+          "arrive": "2027-11-13T19:10:00+09:00",
+          "note": "Assumed the same day as Alex; enter the real flight in Kit > Your trip"
+        }
+      ]
+    },
+    "jordan": {
+      "name": "Jordan",
+      "days": "group",
+      "flights": [],
+      "stays": [
+        { "id": "ginza-apartment", "check_out": "2027-11-08" },
+        "kyoto-apartment"
+      ],
+      "tbd": "Add your flights, and your stays after Nov 13, to see your whole trip."
+    },
+    "riley": {
+      "name": "Riley",
+      "days": "group",
+      "flights": [],
+      "stays": [
+        { "id": "ginza-apartment", "check_out": "2027-11-08" },
+        "kyoto-apartment"
+      ],
+      "tbd": "Add your flights, and your stays after Nov 13, to see your whole trip."
+    }
+  },
+  "fallbackRates": { "date": "2026-10-23", "JPY": 156.8, "KRW": 1324.45 },
+  "rail": {
+    "tokyo": {
+      "box": [35.2, 139, 36.1, 140.45],
+      "pbf": "kanto-latest.osm.pbf"
+    },
+    "korea": {
+      "box": [36.75, 126.55, 37.75, 127.35],
+      "pbf": "south-korea-latest.osm.pbf"
+    },
+    "kansai": {
+      "box": [34.38, 135.1, 35.15, 135.95],
+      "pbf": "kansai-latest.osm.pbf"
+    }
+  }
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "honolulu-diamond-head",
+    "kind": "place",
+    "title": "Diamond Head (Le'ahi) summit hike",
+    "title_local": "Lēʻahi",
+    "city": "honolulu",
+    "area": "Diamond Head",
+    "lat": 21.263457,
+    "lon": -157.805488,
+    "tags": [
+      "hiking",
+      "photography",
+      "nature"
+    ],
+    "summary": "The iconic crater hike above Waikiki, about 1.6 mi round trip with bunkers and a summit view over Honolulu. The must-do for a short stopover.",
+    "do": "Take the 06:00 slot, climb past the bunkers to the summit, and shoot west over Waikiki and east toward Koko Head in the low light with the 16-35 and 24-70.",
+    "tips": "Non-residents must reserve online in advance at gostateparks.hawaii.gov: entry $5/person, parking $10/vehicle, card only. Arrive within the first 30 minutes of your slot or you may be turned away. Refunds up to 3 days before; changes until midnight HST the day before. Open 6:00-18:00, last entry 16:30. Photos: the 06:00 slot gets you to the summit soon after the 06:33 sunrise, with low light across Waikiki to the west and toward Koko Head to the east; a 16-35 and 24-70 cover it, and the summit platform is narrow and busy, so leave the tripod behind. Skip it on a cloudy, rainy morning, when the view goes gray.",
+    "price": "$5 entry, $10 parking (non-residents)",
+    "url": "https://dlnr.hawaii.gov/dsp/parks/oahu/diamond-head-state-monument/",
+    "booking_url": "https://gostateparks.hawaii.gov/diamondhead/about",
+    "hours": "06:00-18:00 daily, last entry 16:30",
+    "duration_min": 120,
+    "best_time": "morning",
+    "booking": "required",
+    "dates": [],
+    "sources": [
+      "https://dlnr.hawaii.gov/dsp/parks/oahu/diamond-head-state-monument/",
+      "https://gostateparks.hawaii.gov/diamondhead/about"
+    ],
+    "confidence": "verified",
+    "checked": "2026-10-23"
+  },
+  {
+    "id": "honolulu-koko-crater-stairs",
+    "kind": "place",
+    "title": "Koko Crater Railway Trail (Koko Head stairs)",
+    "title_local": null,
+    "city": "honolulu",
+    "area": "Hawaii Kai",
+    "lat": 21.278031,
+    "lon": -157.693762,
+    "tags": [
+      "hiking",
+      "photography",
+      "free"
+    ],
+    "summary": "About 1,000 old tramway ties straight up the crater, a brutal 30-60 minute climb with a top view over Hanauma Bay and Hawaii Kai.",
+    "do": "Start up the ties by 05:15 with a headlamp, top out by first light, and shoot Hanauma Bay with the 16-35, then turn around for a 24-70 shot down the line of ties.",
+    "tips": "Trailhead behind Koko Head District Park (423 Kaumakani St), free parking. Go at sunrise: there is no shade. Stay on the tramway; the summit bunkers are closed off. Check honolulu.gov/dpr for short-notice closures. Koko Head District Park is open 04:00-23:00, so a pre-dawn start works: start climbing by about 05:15 with a headlamp so the 30-60 minute climb tops out by civil twilight (06:10) or at least the 06:33 sunrise. Photos: 16-35 for Hanauma Bay and Hawaii Kai in first light, 24-70 down the line of ties; carry a light tripod or brace on the rail. Skip it in rain, when the ties are slick and the top is in cloud.",
+    "price": "Free",
+    "url": "https://www.honolulu.gov/dpr/",
+    "booking_url": null,
+    "hours": "04:00-23:00 (Koko Head District Park)",
+    "duration_min": 120,
+    "best_time": "sunrise",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.honolulu.gov/dpr/dpr-news/koko-crater-tramway-remains-closed-pending-additional-bunker-sealing/",
+      "https://wanderlustyle.com/koko-head-stairs/",
+      "https://www.honolulu.gov/dpr/park-closure-hours/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-23"
+  },
+  {
+    "id": "honolulu-lanikai-pillbox",
+    "kind": "place",
+    "title": "Lanikai Pillbox (Ka'iwa Ridge Trail)",
+    "title_local": "Kaʻiwa Ridge",
+    "city": "honolulu",
+    "area": "Kailua (windward)",
+    "lat": 21.387919,
+    "lon": -157.717873,
+    "tags": [
+      "hiking",
+      "photography",
+      "free"
+    ],
+    "summary": "Short steep ridge hike to WWII pillboxes over Lanikai Beach and the Mokulua islets, one of Oahu's best sunrise photos.",
+    "do": "Park at Kailua Beach Park, climb by headlamp to be on top by 06:15, and shoot the sunrise over the Mokulua islets from the pillboxes; then walk down to Lanikai Beach for the low shot.",
+    "tips": "Easiest: park at Kailua Beach Park (lots open 05:00-22:00) and walk about 15 minutes to the trailhead. Trail is slippery when wet. About 1.5 h round trip. For sunrise, be on top by about 06:15 (civil twilight 06:10, sunrise 06:33) with a headlamp for the climb. Photos: the pillboxes face east over Lanikai and the Mokulua islets; 16-35 for the islets with the sunrise, 24-70 for the curve of the beach, 70-200 to compress the islets against the sun. The ridge is narrow, so bring a small tripod. Afterwards, walk down to Lanikai Beach for a beach-level shot of the islets. Skip it in a downpour. Take all gear with you; Lanikai streets are a break-in spot.",
+    "price": "Free",
+    "url": null,
+    "booking_url": null,
+    "hours": "05:00-22:00 (Kailua Beach Park lots; the ridge trail has no gate)",
+    "duration_min": 90,
+    "best_time": "sunrise",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.openstreetmap.org/search?query=Ka%CA%BBiwa%20Ridge%20Trail",
+      "https://www.honolulu.gov/dpr/park-closure-hours/",
+      "https://www.honolulu.gov/dts/lanikai-tmp/",
+      "https://www.honolulu.gov/mayor/lanikai-transportation-management-plan-parking-regulations-update-presentation-available-online/",
+      "https://wanderlustyle.com/kailua-lanikai-guide-2026/",
+      "https://www.hawaii-guide.com/blog/hawaii-car-break-in-prevention"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-23"
+  },
+  {
+    "id": "honolulu-makapuu-lighthouse",
+    "kind": "place",
+    "title": "Makapu'u Point Lighthouse Trail",
+    "title_local": "Makapuʻu",
+    "city": "honolulu",
+    "area": "Ka Iwi coast",
+    "lat": 21.309355,
+    "lon": -157.650708,
+    "tags": [
+      "hiking",
+      "photography",
+      "nature",
+      "free"
+    ],
+    "summary": "Paved 2-mile round-trip trail to a cliff above the red-roofed lighthouse, with sunrise over Rabbit Island and wide ocean views. Easy and spectacular.",
+    "do": "Start up the paved trail at 07:00, then from the upper trail frame the red-roofed lighthouse with the 70-200 and swing the 16-35 toward Rabbit Island and Waimanalo.",
+    "tips": "Ka Iwi State Scenic Shoreline, which includes the trail, is open 07:00-18:45 (winter hours), about 30 minutes after the 06:33 sunrise, so plan on early-morning light rather than the sunrise itself; arrive at 07:00 while the sun is still low over Manana (Rabbit) Island. Bring water, no shade. Photos: the lookouts at the top face east, so morning side light on the red-roofed lighthouse; 70-200 to frame the lighthouse from the upper trail, 16-35 for the coast toward Waimanalo; the summit is windy, so brace a light tripod. Works under cloud. This lot had a break-in history, so take all camera gear with you.",
+    "price": "Free",
+    "url": "https://dlnr.hawaii.gov/dsp/hiking/oahu/makapuu-point-lighthouse-trail/",
+    "booking_url": null,
+    "hours": "07:00-18:45 (winter hours)",
+    "duration_min": 90,
+    "best_time": "morning",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://dlnr.hawaii.gov/dsp/hiking/oahu/makapuu-point-lighthouse-trail/",
+      "https://ww2.aaa.com/tripcanvas/attraction/makapuu-point-lighthouse-trail-VA99889",
+      "https://dlnr.hawaii.gov/dsp/parks/oahu/kaiwi-state-scenic-shoreline/",
+      "https://www.hawaiinewsnow.com/2025/09/30/police-praise-surveillance-camera-pilot-project/"
+    ],
+    "confidence": "verified",
+    "checked": "2026-10-23"
+  },
+  {
+    "id": "honolulu-manoa-falls",
+    "kind": "place",
+    "title": "Manoa Falls Trail",
+    "title_local": "Mānoa",
+    "city": "honolulu",
+    "area": "Manoa Valley",
+    "lat": 21.332722,
+    "lon": -157.800936,
+    "tags": [
+      "hiking",
+      "nature",
+      "photography"
+    ],
+    "summary": "Easy rainforest walk (about 1.7 mi round trip) through bamboo and banyans to a tall waterfall, 15 minutes from Waikiki. Jurassic Park scenery.",
+    "do": "Walk the muddy trail through bamboo and banyans, then set up the tripod and ND at the falls for 1/4-2 s silky water, wiping spray off the lens between frames.",
+    "tips": "Muddy after rain; wear shoes you can trash. Paid lot about $5-7, or free street parking a short walk downhill. Check hawaiitrails.hawaii.gov for weather closures. Lyon Arboretum is next door. Photos: the falls sit in deep shade, so an overcast day is ideal; bring a tripod and a 3-6 stop ND for silky water (1/4-2 s), a 16-35 for the whole drop and a 24-70 for the bamboo and banyans, plus a cloth for spray and a rain cover.",
+    "price": "Free trail; parking about $5-7",
+    "url": "https://hawaiitrails.hawaii.gov/",
+    "booking_url": null,
+    "hours": "Sunrise to sunset",
+    "duration_min": 90,
+    "best_time": "morning",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://shakaguide.com/article/oahu/manoa-falls-travel-guide",
+      "https://hawaii.com/manoa-falls-trail/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-23"
+  }
+]

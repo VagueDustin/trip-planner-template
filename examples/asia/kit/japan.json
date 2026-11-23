@@ -1,0 +1,215 @@
+{
+  "country": "Japan",
+  "city": "tokyo",
+  "currency": "JPY",
+  "sections": [
+    {
+      "id": "entry",
+      "title": "Entry",
+      "facts": [
+        {
+          "label": "Visit Japan Web",
+          "text": "Fill it in before XX202 (do it in Honolulu). It gives QR codes for immigration and customs at Narita, and it can do the tax-free check when you leave. Free; paper forms on the plane still work if you skip it.",
+          "source": "https://www.japan-guide.com/e/e2221.html",
+          "checked": "2026-10-24",
+          "urgent": true
+        },
+        {
+          "label": "No visa",
+          "text": "Many passports, the US among them, need no visa or online authorization for a tourist stay of up to 90 days: check yours. JESTA, Japan's planned pre-registration with a fee, is targeted for fiscal 2028 (by March 2029), so not this trip.",
+          "source": "https://www.japan-guide.com/e/e2221.html",
+          "checked": "2026-10-24"
+        },
+        {
+          "label": "Medicines",
+          "text": "Adderall and other amphetamine drugs are banned even with a prescription from home, and so is anything over 10% pseudoephedrine (check Sudafed-type labels). Up to a month's supply of other prescription medicine is fine; keep it in the original packaging.",
+          "source": "https://www.mhlw.go.jp/content/001686827.pdf",
+          "checked": "2026-10-23",
+          "urgent": true
+        },
+        {
+          "label": "Ask for a passport stamp",
+          "text": "If you plan to shop tax-free, ask for an entry stamp right after the automated gates. Some shops still look for it.",
+          "source": "https://www.japan-guide.com/news/tax-free-shopping.html",
+          "checked": "2026-10-23"
+        }
+      ]
+    },
+    {
+      "id": "transit",
+      "title": "Transit",
+      "facts": [
+        {
+          "label": "Suica in Apple Wallet",
+          "text": "Wallet app, +, Transit Card, Suica (or PASMO), then top up with Apple Pay. Set it up before you land. Some foreign cards are refused for top-ups; then charge it with cash at a convenience store register, or use the Welcome Suica Mobile app (180 days; the plastic Welcome Suica lasts 28 days).",
+          "source": "https://www.japan-guide.com/e/e2359_003.html",
+          "checked": "2026-10-24",
+          "urgent": true
+        },
+        {
+          "label": "Tap your credit card",
+          "text": "A contactless Visa, Mastercard or Amex (or Apple Pay with one) opens the gates at all or most stations of Tokyo Metro, Toei, Odakyu, Keio, Tokyu, Keikyu, Yurikamome and Tsukuba Express. Not JR, Keisei or the Tokyo Monorail, so Suica is still the one card that works everywhere.",
+          "source": "https://www.japan-guide.com/e/e2359_credit_card_tap.html",
+          "checked": "2026-10-24"
+        },
+        {
+          "label": "Tokyo Subway Ticket",
+          "text": "Unlimited Tokyo Metro and Toei (not JR): 24 h ¥1,000, 48 h ¥1,500, 72 h ¥2,000. Pays off at about 4 subway rides a day. Sold at Narita arrivals and online as a QR ticket.",
+          "source": "https://www.japan-guide.com/e/e2017.html",
+          "checked": "2026-10-24",
+          "unconfirmed": true
+        },
+        {
+          "label": "Narita to the city: Skyliner",
+          "text": "Keisei Skyliner to Nippori or Ueno in about 40 min, ¥2,580, or ¥2,310 with the tourist Skyliner Discount Ticket bought online in advance. Cheapest train: Keisei Access Express, about 60 min, about ¥1,270.",
+          "source": "https://www.japan-guide.com/e/e2027.html",
+          "checked": "2026-10-23"
+        },
+        {
+          "label": "Narita to the city: N'EX and buses",
+          "text": "Narita Express to Tokyo, Shinjuku or Shibuya: about 1 to 1.5 h, all seats reserved, about ¥3,100-3,300 after JR East's March 2026 fare rise. Airport Bus TYO-NRT to Tokyo Station or Ginza: ¥1,500 (¥3,000 late night), about 1.5 h, no booking.",
+          "source": "https://www.narita-airport.jp/en/access/bus/lcb/",
+          "checked": "2026-10-23",
+          "unconfirmed": true
+        },
+        {
+          "label": "Halloween is the day after you land",
+          "text": "Sun Oct 31. Shibuya bans street drinking around the station 18:00-05:00 every night and polices Halloween heavily; Kabukicho adds a Halloween-night drinking ban. Expect crowds and fences around Hachiko.",
+          "source": "https://www.tokyoweekender.com/japan-life/news-and-opinion/shibuya-and-shinjuku-to-crack-down-on-halloween-drinking/",
+          "checked": "2026-10-23"
+        }
+      ]
+    },
+    {
+      "id": "last-trains",
+      "title": "Last trains",
+      "facts": [
+        {
+          "label": "Typical last trains",
+          "text": "Most lines stop between about 00:00 and 00:45: JR Yamanote about 00:15-00:30 from Shibuya or Shinjuku, Tokyo Metro about 00:15-00:30, private lines up to about 00:45. First trains about 05:00. Check your exact station in Google Maps before you go out.",
+          "source": "https://travelpander.com/when-does-the-last-train-run-in-tokyo/",
+          "checked": "2026-10-23",
+          "unconfirmed": true
+        },
+        {
+          "label": "Missed it",
+          "text": "Taxis run all night with a 20% late-night surcharge from 22:00 to 05:00; the GO or Uber app calls one. A 20-minute ride can reach about ¥5,000. Manga cafes, karaoke and capsule hotels are the cheap wait for the first train.",
+          "source": "https://nightlifetokyo.com/tokyo/guides/missed-last-train-tokyo",
+          "checked": "2026-10-23",
+          "unconfirmed": true
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Money",
+      "facts": [
+        {
+          "label": "Tax-free is a refund",
+          "text": "From Nov 1, 2026 you pay the full price with 10% tax at the shop (¥5,000+ before tax, same shop, same day; show your passport). On Nov 13 at KIX Terminal 2, before you check your bags, do the departure check at a customs kiosk or in Visit Japan Web; a red result means a customs inspection. Then claim the refund the way the shop told you. Every item on a receipt must leave Japan with you or the whole receipt loses its refund, so carry them on and allow extra time.",
+          "source": "https://www.japan-guide.com/news/tax-free-shopping.html",
+          "checked": "2026-10-24",
+          "urgent": true
+        },
+        {
+          "label": "Cash still matters",
+          "text": "Small bars, shrines, ramen ticket machines and some concept cafes are cash-only. Carry ¥10,000-20,000.",
+          "source": "https://www.gltjp.com/en/article/item/20622/",
+          "checked": "2026-10-23",
+          "unconfirmed": true
+        },
+        {
+          "label": "ATMs that take foreign cards",
+          "text": "7-Eleven (Seven Bank) ATMs take Visa, Mastercard, Amex, Discover, JCB and more, day or night. Japan Post ATMs also work, with shorter hours. Fees vary by card; check the screen.",
+          "source": "https://www.sevenbank.co.jp/intlcard/index2.html",
+          "checked": "2026-10-23"
+        }
+      ]
+    },
+    {
+      "id": "connectivity",
+      "title": "Phone and power",
+      "facts": [
+        {
+          "label": "eSIM",
+          "text": "Your phone must be carrier-unlocked. Install a Japan (or Japan plus Korea) data eSIM on Wi-Fi before you leave, keep your home line on in dual-SIM mode for texts, and turn off data roaming on it.",
+          "source": "https://prepaidsim.gaj.jetboy.jp/eSIM/article/8",
+          "checked": "2026-10-23"
+        },
+        {
+          "label": "Power",
+          "text": "100 V with two flat pins, as in North America: chargers from there work. Three-prong plugs may need a cheap adapter.",
+          "source": "https://people.wku.edu/joon.sung/edu/abroad/jk/te.html",
+          "checked": "2026-10-23"
+        }
+      ]
+    },
+    {
+      "id": "emergency",
+      "title": "Emergency",
+      "facts": [
+        {
+          "label": "Police 110, fire and ambulance 119",
+          "text": "Free from any phone. Tokyo's 119 has English-speaking staff; say where you are, or have someone read out the address.",
+          "source": "https://jp.usembassy.gov/services/calling-for-help/",
+          "checked": "2026-10-24"
+        },
+        {
+          "label": "Japan Visitor Hotline +81-50-3816-2787",
+          "text": "JNTO, 24/7, English. For illness, accidents, disasters and general help. From a Japanese phone: 050-3816-2787.",
+          "source": "https://www.japan.travel/en/plan/hotline/",
+          "checked": "2026-10-24"
+        },
+        {
+          "label": "Your embassy (US: +81-3-3224-5000)",
+          "text": "Look up your own country's before you fly. For US passport holders, American Citizen Services handles a lost passport, an arrest or other serious trouble. From a Japanese phone: 03-3224-5000. 1-10-5 Akasaka, Minato-ku. The State Department's 24/7 line from abroad: +1-202-501-4444.",
+          "source": "https://jp.usembassy.gov/contact/",
+          "checked": "2026-10-24"
+        }
+      ]
+    },
+    {
+      "id": "etiquette",
+      "title": "Bars and etiquette",
+      "facts": [
+        {
+          "label": "Concept bar pricing",
+          "text": "Expect a seat or cover charge (about ¥500-1,500) for a set time, often 60-90 min; staying longer starts another charge, and some bars auto-extend. Ask about the system when you sit down.",
+          "source": "https://www.gltjp.com/en/article/item/20622/",
+          "checked": "2026-10-23"
+        },
+        {
+          "label": "Drinks for staff",
+          "text": "Buying a drink for the staff member you are chatting with is charged extra and is how many of these bars make money. Ask the price before you offer.",
+          "source": "https://www.fun-japan.jp/en/articles/14387",
+          "checked": "2026-10-23",
+          "unconfirmed": true
+        },
+        {
+          "label": "Cheki and photos",
+          "text": "Cheki (instant photos with staff) cost about ¥500-1,000+ each. Photos of staff without buying a cheki are usually not allowed; food and decor are fine. Staff don't give out contact details.",
+          "source": "https://japannook.com/en/articles/japan-maid-cafe-guide",
+          "checked": "2026-10-23"
+        },
+        {
+          "label": "Touts",
+          "text": "Never follow a street tout or a 'free information center' in Kabukicho or Roppongi; they are paid by the bars they send you to. Pick bars you looked up yourself.",
+          "source": "https://soranews24.com/2026/07/14/man-arrested-in-tokyo-after-allegedly-luring-foreign-tourists-into-shady-kabukicho-establishments/",
+          "checked": "2026-10-23"
+        },
+        {
+          "label": "No tipping",
+          "text": "Pay what the bill says, in restaurants, bars, hotels and taxis.",
+          "source": "https://www.japan.travel/en/plan/tipping-in-japan/",
+          "checked": "2026-10-23"
+        },
+        {
+          "label": "Photography",
+          "text": "Ask before photographing people; shooting identifiable people without consent can bring legal trouble. Watch for no-photo signs in shops and parts of temples and shrines, and keep other diners and staff out of food shots.",
+          "source": "https://www.japan.travel/en/responsible-travel-guide/features/responsible-photography/",
+          "checked": "2026-10-23"
+        }
+      ]
+    }
+  ]
+}

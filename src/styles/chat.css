@@ -1,0 +1,42 @@
+/* The group chat (views/ChatView.tsx). The composer sticks above the tab bar on phones. */
+/* Fills the screen between the header and the tab bar (index.css .main padding), so a short chat still has its composer at the bottom. */
+.chat { display: flex; flex-direction: column; max-width: 760px; margin: 0 auto;
+  min-height: calc(100dvh - var(--safe-t) - 14px - var(--tab-h) - var(--safe-b) - 28px); }
+@media (min-width: 1024px) { .chat { min-height: calc(100dvh - 76px); } }
+.chat-head { margin-bottom: 12px; }
+.chat-head .muted { margin: 4px 0 0; font-size: .9rem; }
+
+.chat-list { list-style: none; margin: 0; padding: 0 0 12px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.chat-list .empty { margin: 24px 0; text-align: center; }
+.chat-msg { display: flex; flex-direction: column; align-items: flex-start; max-width: 86%; }
+.chat-msg.mine { align-self: flex-end; align-items: flex-end; }
+.chat-meta { margin: 8px 4px 2px; display: flex; gap: 8px; align-items: baseline; font-size: .78rem; color: var(--fg2); }
+.chat-meta strong { color: var(--fg); font-weight: 700; }
+.chat-bubble { position: relative; padding: 8px 12px; border-radius: var(--radius); background: var(--bg2); border: 1px solid var(--line);
+  display: grid; gap: 8px; min-width: 0; max-width: 100%; }
+.chat-msg.mine .chat-bubble { background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+.chat-text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.chat-pin p { margin: 0 0 8px; display: flex; gap: 6px; align-items: flex-start; font-weight: 600; }
+.chat-pin p svg { flex: none; margin-top: 3px; color: var(--live); }
+.chat-pin-links { display: flex; flex-wrap: wrap; gap: 6px; }
+.chat-pin-links .btn { min-height: 40px; text-decoration: none; }
+.chat-del { position: absolute; top: -10px; right: -10px; width: 28px; height: 28px; display: grid; place-items: center; padding: 0;
+  border-radius: 50%; border: 1px solid var(--line); background: var(--bg); color: var(--fg2); opacity: 0; }
+.chat-bubble:hover .chat-del, .chat-del:focus-visible { opacity: 1; }
+@media (hover: none) { .chat-del { opacity: .7; } }
+
+.chat-form { position: sticky; bottom: calc(var(--tab-h) + var(--safe-b)); z-index: 5; display: grid; gap: 8px;
+  margin: 0 -16px; padding: 10px 16px; background: var(--glass); border-top: 1px solid var(--line);
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+@media (min-width: 1024px) { .chat-form { bottom: 0; margin: 0; border: 1px solid var(--line); border-radius: var(--radius); } }
+.chat-compose { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; align-items: end; }
+.chat-compose .btn { min-width: 46px; min-height: 46px; padding: 0 12px; }
+.chat-compose .btn.on { color: var(--live); }
+.chat-compose textarea { min-height: 46px; max-height: 40vh; resize: vertical; }
+.chat-picker { display: grid; gap: 8px; }
+.chat-picker .plan-hint { margin: 0; }
+.chat-draft-pin { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; gap: 6px; align-items: center; }
+.chat-draft-pin > svg { color: var(--live); }
+.chat-draft-pin .btn { min-width: 44px; min-height: 44px; padding: 0; }
+.chat-msg.mine .chat-del { right: auto; left: -10px; } /* clear of the time above a right-hand bubble */
+.chat-via { font-weight: 500; color: var(--fg2); }

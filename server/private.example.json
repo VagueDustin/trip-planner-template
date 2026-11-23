@@ -1,0 +1,25 @@
+{
+  "confirmations": {
+    "xx101": "ABC123",
+    "ginza-apartment": "HOTEL-CODE",
+    "car-hnl": "CAR-CODE"
+  },
+  "everyone": [
+    "ginza-apartment"
+  ],
+  "stays": [
+    {
+      "trips": [
+        "alex",
+        "sam"
+      ],
+      "city": "tokyo",
+      "lat": 35.7281,
+      "lon": 139.7709,
+      "label": "Hotel",
+      "name": "A hotel only two of you booked",
+      "check_in": "2027-11-08",
+      "check_out": "2027-11-09"
+    }
+  ]
+}

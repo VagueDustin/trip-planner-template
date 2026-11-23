@@ -1,0 +1,62 @@
+/* Add plan form and friends' suggestions. */
+
+/* Above the item sheet when opened from its Edit button. */
+.plan-backdrop { z-index: 55; }
+.plan-sheet form { flex: 1 0 auto; display: flex; flex-direction: column; } /* the bar stays at the bottom of a tall panel */
+.plan-sheet .sheet-pad { display: grid; gap: 12px; }
+@media (min-width: 1024px) { .plan-sheet .sheet-pad { padding-top: 20px; } }
+.plan-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.plan-head h2 { font: 700 1.3rem var(--font-display); letter-spacing: .05em; text-transform: uppercase; display: flex; align-items: center; gap: 8px; }
+.plan-head h2::before { content: ''; width: 4px; height: 16px; background: var(--accent); }
+.plan-sheet .field .input { color: var(--fg); font-weight: 400; }
+.plan-sheet .input:disabled { opacity: .5; }
+.plan-sheet input[type='time'] { min-width: 0; }
+.plan-sheet .seg { margin: 0; flex-wrap: wrap; }
+.plan-opt { font-weight: 500; color: var(--fg3); }
+.plan-two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.plan-err { margin: -4px 0 0; color: var(--danger); font-size: .88rem; font-weight: 600; }
+.plan-hint { margin: -4px 0 0; display: flex; gap: 6px; align-items: flex-start; color: var(--warn); font-size: .88rem; }
+.plan-hint svg { flex: none; margin-top: 2px; }
+.plan-hint.info { color: var(--fg2); }
+
+.plan-hits { list-style: none; margin: -6px 0 0; padding: 0; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--bg2); }
+.plan-hits li + li { border-top: 1px solid var(--line); }
+.plan-hits button { position: relative; width: 100%; min-height: 48px; padding: 8px 12px 8px 16px; border: 0; background: transparent; text-align: left;
+  display: flex; flex-direction: column; gap: 1px; }
+.plan-hits button::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--c); }
+.plan-hits button:hover, .plan-hits button:focus-visible { background: var(--bg3); }
+.plan-hits small { color: var(--fg2); }
+.plan-pos { margin-top: -4px; display: flex; align-items: center; gap: 8px; padding: 2px 4px 2px 12px; border-radius: 12px;
+  background: color-mix(in srgb, var(--live) 12%, transparent); font-size: .88rem; }
+.plan-pos > svg { color: var(--live); flex: none; }
+.plan-pos span { flex: 1; min-width: 0; }
+.plan-pos .btn { min-width: 44px; min-height: 44px; padding: 0; }
+
+.plan-tags { border: 0; margin: 0; padding: 0; min-width: 0; }
+.plan-tags legend { padding: 0; margin-bottom: 6px; font-size: .82rem; font-weight: 600; color: var(--fg2); }
+.plan-tags .chips { flex-wrap: wrap; overflow: visible; padding: 0; }
+.plan-tags .chip { min-height: 44px; }
+.plan-tags .chip:disabled { opacity: .4; }
+@media (min-width: 1024px) { .plan-tags .chip { min-height: 36px; } }
+
+.plan-foot .btn { flex: 1; }
+.plan-foot .btn.primary { flex: 2; }
+
+/* Suggestions */
+.sugg.panel { display: grid; gap: 10px; margin: 16px 0; }
+.sugg .section { margin-bottom: 10px; }
+.sugg .eyebrow svg, .sugg .section svg { color: var(--accent-ink); }
+.sugg .section::before { display: none; }
+.sugg-form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: end; }
+.sugg-form textarea { grid-column: 1 / -1; }
+.sugg-form .btn, .sugg-form select.input { min-height: 46px; }
+.sugg-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.sugg:not(.panel) .sugg-list { margin-top: 10px; }
+.sugg-item { padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg2); display: grid; gap: 6px; justify-items: start; }
+.sugg.panel .sugg-item { background: var(--bg3); }
+.sugg-meta { margin: 0; display: flex; gap: 8px; align-items: baseline; font-size: .85rem; color: var(--fg2); }
+.sugg-meta strong { color: var(--fg); text-transform: capitalize; }
+.sugg-text { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+.sugg-act { display: flex; gap: 6px; }
+.sugg-act .btn { min-height: 44px; }
+@media (min-width: 1024px) { .sugg-act .btn { min-height: 38px; } }

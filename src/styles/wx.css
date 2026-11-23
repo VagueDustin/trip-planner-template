@@ -1,0 +1,8 @@
+/* The weather brief under the day's forecast (WxChip long): its own line at the end of .day-meta,
+   two lines until tapped. */
+.wx-brief { order: 1; flex: 1 0 100%; display: flex; align-items: flex-start; gap: 6px; min-height: 44px; margin: 2px 0 0;
+  padding: 8px 10px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--bg2);
+  color: var(--fg2); font-size: .84rem; line-height: 1.4; text-align: left; }
+.wx-brief svg { flex: none; margin-top: 2px; color: var(--fg3); }
+.wx-brief span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+.wx-brief.open span { display: block; }

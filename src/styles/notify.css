@@ -1,0 +1,30 @@
+/* Kit > Notifications (components/NotifySettings.tsx): this device's switch, what to hear about and a
+   test. */
+.ns { display: grid; gap: 10px; }
+.ns-main { display: flex; align-items: center; gap: 12px; padding: 10px 8px 10px 14px; border-radius: var(--radius); background: var(--bg2); border: 1px solid var(--line); }
+.ns-main > svg { flex: none; color: var(--fg2); }
+.ns-main.on > svg { color: var(--accent-ink); }
+.ns-text { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.ns-text .muted { font-size: .85rem; }
+
+/* The switch: a 52 x 32 track, and the whole 64 x 48 button to tap */
+.ns-switch { flex: none; position: relative; width: 64px; height: 48px; padding: 0; border: 0; border-radius: 12px; background: none; }
+.ns-switch::before { content: ''; position: absolute; inset: 8px 6px; border-radius: 999px; background: var(--bg4); border: 1px solid var(--line2); transition: background .15s, border-color .15s; }
+.ns-switch::after { content: ''; position: absolute; top: 12px; left: 10px; width: 24px; height: 24px; border-radius: 50%; background: #fff;
+  box-shadow: 0 1px 3px rgb(0 0 0 / .35); transition: transform .15s; }
+.ns-switch[aria-checked='true']::before { background: var(--accent); border-color: var(--accent); }
+.ns-switch[aria-checked='true']::after { transform: translateX(20px); }
+.ns-switch:disabled { opacity: .45; }
+
+.ns-help { display: flex; gap: 10px; margin: 0; padding: 12px 14px; border-radius: var(--radius); font-size: .9rem; line-height: 1.45;
+  background: color-mix(in srgb, var(--warn) 10%, var(--bg2)); border: 1px solid color-mix(in srgb, var(--warn) 40%, var(--line)); }
+.ns-help > svg { flex: none; margin-top: 1px; color: var(--warn); }
+
+.ns-kinds { display: grid; gap: 6px; margin: 4px 0 0; padding: 0; border: 0; min-width: 0; }
+.ns-kinds legend { padding: 0; margin-bottom: 6px; }
+.ns-kinds legend span { font: 500 .78rem var(--font-ui); letter-spacing: 0; text-transform: none; color: var(--fg3); }
+.ns-kind { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 14px; border-radius: 12px; background: var(--bg2); border: 1px solid var(--line); cursor: pointer; }
+.ns-kind input { flex: none; width: 22px; height: 22px; margin: 0; accent-color: var(--accent); }
+.ns-kind span { display: grid; gap: 1px; min-width: 0; }
+.ns-kind small { color: var(--fg2); font-size: .8rem; }
+.ns > .btn { justify-self: start; }

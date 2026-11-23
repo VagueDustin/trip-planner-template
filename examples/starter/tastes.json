@@ -1,0 +1,16 @@
+{
+  "tags": {
+    "culture": { "label": "Culture", "color": "#c98a3e", "weight": 2 },
+    "photography": { "label": "Photo", "color": "#3fa7d6", "weight": 2 },
+    "nature": { "label": "Nature", "color": "#3fae6a", "weight": 1.5 },
+    "nightlife": { "label": "Nightlife", "color": "#b04ad9", "weight": 1 },
+    "food": { "label": "Food", "color": "#e07b39", "weight": 1 },
+    "shopping": { "label": "Shopping", "color": "#7a8ca3", "weight": 0.5 },
+    "day-trip": { "label": "Day trip", "color": "#4a9d8f", "weight": 0.5 },
+    "rainy-day": { "label": "Rainy day", "color": "#5d7fa8", "weight": 0 },
+    "free": { "label": "Free", "color": "#6b9e3a", "weight": 0.3 }
+  },
+  "assistant": {
+    "about": ["Replace this with what the traveller likes, dislikes and wants from the trip."]
+  }
+}

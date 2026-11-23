@@ -1,0 +1,194 @@
+[
+  {
+    "id": "tokyo-hackerspace-open-night",
+    "kind": "place",
+    "title": "Tokyo Hackerspace open night",
+    "title_local": "東京ハッカースペース",
+    "city": "tokyo",
+    "area": "Akasaka",
+    "lat": 35.6700819,
+    "lon": 139.7302552,
+    "tags": [
+      "culture-exchange",
+      "games"
+    ],
+    "summary": "A long-running English-speaking maker and hacker space that historically opened to visitors on Tuesday evenings. A geeky way to meet Tokyo locals and expats who build things.",
+    "do": "Confirm the open night on its mailing list, then drop in on a Tuesday from 19:30, ask members what they are building and show them something you have made.",
+    "tips": "Historically Tuesdays from 19:30, free for visitors. The website was unreachable when checked, so confirm through its mailing list or social accounts before going.",
+    "price": "Free for visitors (historically)",
+    "url": "https://tokyohackerspace.org/",
+    "booking_url": null,
+    "hours": null,
+    "duration_min": 120,
+    "best_time": "evening",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.makery.info/en/2015/07/20/comment-le-tokyo-hackerspace-hacke-son-espace/",
+      "https://lists.tlug.jp/ML/1711/msg00056.html"
+    ],
+    "confidence": "unverified",
+    "checked": "2026-10-23"
+  },
+  {
+    "id": "tokyo-talk-albatross-g-golden-gai",
+    "kind": "place",
+    "title": "Albatross G (Golden Gai)",
+    "title_local": "アルバトロスG",
+    "city": "tokyo",
+    "area": "Shinjuku (Golden Gai)",
+    "lat": 35.6940952,
+    "lon": 139.7046707,
+    "tags": [
+      "culture-exchange",
+      "nightlife"
+    ],
+    "theme": "golden-gai",
+    "summary": "A red, chandelier-lit Golden Gai bar from the Albatross group, which says this branch has strong support from overseas guests. One of the easier Golden Gai doors to open as foreigners, and it stays open until 05:00.",
+    "tips": "Daily 19:00-05:00, open all year. 1-1-7 Kabukicho, on Golden Gai's 5th street (TEL 03-3203-3699). The official page does not list a seat or cover charge, so ask before you order. Seats are few, so if it is full, try again later in the night. Golden Gai gets going after 21:00. The sister bar Albatross in Omoide Yokocho opens earlier (Sun-Thu 17:00-02:00).",
+    "do": "Squeeze in at the counter, ask the bartender for the house drink, and ask the regulars which other Golden Gai bars welcome visitors. Try: 「ほかにおすすめのバーはありますか？」 (Hoka ni osusume no baa wa arimasu ka? Any other bars you'd recommend?)",
+    "price": null,
+    "url": "https://alba-s.com/shop/",
+    "booking_url": null,
+    "hours": "19:00-05:00, open every day",
+    "duration_min": 60,
+    "best_time": "night",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://alba-s.com/shop/",
+      "https://www.tokyoweekender.com/japan-life/go-down-the-shinjuku-golden-gai-rabbit-hole-area-guide/"
+    ],
+    "confidence": "verified",
+    "checked": "2026-10-27"
+  },
+  {
+    "id": "tokyo-talk-citan-hostel-lounge-nihonbashi",
+    "kind": "place",
+    "title": "CITAN basement lounge (Nihonbashi-Odenmacho)",
+    "title_local": "CITAN LOUNGE / BAR & DINING",
+    "city": "tokyo",
+    "area": "Nihonbashi-Odenmacho (Bakurocho / Kodenmacho)",
+    "lat": 35.6915643,
+    "lon": 139.7813687,
+    "tags": [
+      "culture-exchange",
+      "nightlife"
+    ],
+    "theme": "hostel-bar",
+    "summary": "A hostel's basement bar and dining lounge that says it is open to everyone, with DJs or live music on Friday and Saturday nights, beer from its own Beer Vista Brewery and a seasonal sake list. Close to your Ginza East apartment and mixed with travellers and locals.",
+    "tips": "Sun-Thu 18:00-23:30 (last order 23:00), Fri-Sat 18:00-00:00 (last order 23:30), closed on irregular days; kitchen last order 22:00. BERTH COFFEE on the ground floor runs by day. Monthly live events on top of the weekend DJs; check the event schedule on the site. Address 15-2 Nihonbashi-Odenmacho, a short walk from Bakuro-yokoyama, Higashi-nihombashi and Kodenmacho stations.",
+    "do": "Go down on a Friday or Saturday when the DJ is on, order a Beer Vista draft or a seasonal sake with the fish and chips, and talk with whoever is at the bar. Try: 「おすすめは何ですか？」 (Osusume wa nan desu ka? What do you recommend?)",
+    "price": null,
+    "url": "https://backpackersjapan.co.jp/citan/bardiningen",
+    "booking_url": null,
+    "hours": "Sun-Thu 18:00-23:30 (last order 23:00), Fri-Sat 18:00-00:00 (last order 23:30), closed irregularly",
+    "duration_min": 90,
+    "best_time": "night",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://backpackersjapan.co.jp/citan/bardiningen",
+      "https://backpackersjapan.co.jp/citan/"
+    ],
+    "confidence": "verified",
+    "checked": "2026-10-27"
+  },
+  {
+    "id": "tokyo-talk-english-only-cafe-kanda",
+    "kind": "place",
+    "title": "ENGLISH ONLY CAFE (Kanda Ogawamachi)",
+    "title_local": "ENGLISH ONLY CAFE（英語カフェ・国際交流）",
+    "city": "tokyo",
+    "area": "Kanda Ogawamachi (Jimbocho / Ogawamachi)",
+    "lat": 35.69447,
+    "lon": 139.76181,
+    "tags": [
+      "culture-exchange",
+      "games",
+      "rainy-day"
+    ],
+    "theme": "language-exchange",
+    "summary": "A cafe built around table conversation: free entry, one drink, and tables flagged English Only, Nihongo Practice or English-Japanese exchange, with roughly half the guests Japanese. On Wednesdays it also hosts a free board game night with 500+ games.",
+    "tips": "Reservation only: RSVP on the International English Meetup group (or the Tokyo Board Game & Ping Pong Meetup for Wednesdays) and agree to the Rule Book. Cash only. One drink from ¥500, more from ¥300, plus a one-time ¥100 member card. On weekdays one drink covers up to 5 hours; on weekends one drink covers each roughly 2-hour event. Sit at the table for the event you booked and move only when staff call the rotation, about every 30 minutes. It is at 3-1 Kanda Ogawamachi; Ogawamachi, Awajicho and Jimbocho stations are close.",
+    "do": "Book a Nihongo Practice or exchange table, put your member card on the table, and talk with three or four people until staff call the rotation; on Wednesday nights pick up Codenames or Ticket to Ride with whoever sits down. Try: 「趣味は何ですか？」 (Shumi wa nan desu ka? What are your hobbies?)",
+    "price": "Free entry, 1 drink from ¥500 (cash only), ¥100 member card",
+    "url": "https://englishonlycafe.com/info/",
+    "booking_url": "https://www.meetup.com/englishonlycafe/",
+    "hours": "Mon-Wed 17:00-22:00, Thu-Fri 17:00-23:00, Sat 12:10-23:00, Sun and holidays 12:10-22:00",
+    "duration_min": 120,
+    "best_time": "evening",
+    "booking": "required",
+    "dates": [],
+    "sources": [
+      "https://englishonlycafe.com/info/",
+      "https://www.meetup.com/englishonlycafe/",
+      "https://www.meetup.com/tbgmeetup/events/316894060/"
+    ],
+    "confidence": "verified",
+    "checked": "2026-10-27"
+  },
+  {
+    "id": "tokyo-talk-nui-hostel-bar-lounge-kuramae",
+    "kind": "place",
+    "title": "Nui. HOSTEL & BAR LOUNGE (Kuramae)",
+    "title_local": "Nui. HOSTEL & BAR LOUNGE",
+    "city": "tokyo",
+    "area": "Kuramae",
+    "lat": 35.7038717,
+    "lon": 139.7933819,
+    "tags": [
+      "culture-exchange",
+      "nightlife"
+    ],
+    "theme": "hostel-bar",
+    "summary": "The ground-floor lounge of this Kuramae hostel is open to anyone who comes for coffee, food or a drink: a cafe by day and a bar dining room from 18:00. Travellers from everywhere and people from the neighbourhood end up at the same tables, which makes starting a conversation easy.",
+    "tips": "Cafe 08:00-18:00, bar 18:00-00:30. About 2 minutes from exit A7 of Kuramae Station (Oedo Line) or 3 minutes from exit A2 (Asakusa Line). An easy stop after Asakusa or the Kuramae craft shops. The official site warns about fake messages impersonating it, so ignore any booking requests that do not come from the official site.",
+    "do": "Order at the counter, take a seat at a shared table, and ask the people next to you where they have been in Japan; English is the default with hostel guests. Try: 「この辺に住んでいますか？」 (Kono hen ni sunde imasu ka? Do you live around here?)",
+    "price": null,
+    "url": "https://backpackersjapan.co.jp/nuihostel/",
+    "booking_url": null,
+    "hours": "Cafe 08:00-18:00, bar 18:00-00:30",
+    "duration_min": 90,
+    "best_time": "evening",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://backpackersjapan.co.jp/nuihostel/",
+      "https://www.gltjp.com/en/directory/item/10264/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-27"
+  },
+  {
+    "id": "tokyo-talk-toco-hostel-bar-iriya",
+    "kind": "place",
+    "title": "toco. Living & Bar (Iriya)",
+    "title_local": "toco. Living & Bar",
+    "city": "tokyo",
+    "area": "Shitaya / Iriya",
+    "lat": 35.7220448,
+    "lon": 139.7839322,
+    "tags": [
+      "culture-exchange",
+      "nightlife"
+    ],
+    "theme": "hostel-bar",
+    "summary": "A small bar at the entrance of a renovated century-old Japanese house that is also a hostel; neighbours and people who just come for the bar drink alongside the guests.",
+    "tips": "Open 18:00-22:00; the page lists no closed days, so call 03-6458-1686 (13:00-22:00) to check. Beer, cocktails, Japanese sake and small snacks. 2-13-21 Shitaya, Taito-ku, near Iriya Station (Hibiya Line).",
+    "do": "Order a sake at the counter by the door, look through to the old wooden house and garden, and ask the bartender about the building. Try: 「この建物はどのくらい古いですか？」 (Kono tatemono wa dono kurai furui desu ka? How old is this building?)",
+    "price": null,
+    "url": "https://backpackersjapan.co.jp/toco/",
+    "booking_url": null,
+    "hours": "18:00-22:00 (closed days not listed)",
+    "duration_min": 60,
+    "best_time": "evening",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://backpackersjapan.co.jp/toco/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-27"
+  }
+]

@@ -1,0 +1,127 @@
+[
+  {
+    "id": "seoul-achasan-sunrise",
+    "kind": "place",
+    "title": "Achasan sunrise over the Han River",
+    "title_local": "아차산",
+    "city": "seoul",
+    "area": "Gwangjin",
+    "lat": 37.551847,
+    "lon": 127.100788,
+    "tags": [
+      "hiking",
+      "photography",
+      "free"
+    ],
+    "summary": "Easy low mountain in east Seoul famous for sunrise over the Han River and Lotte World Tower. About 30 minutes to the first viewpoint.",
+    "do": "Start from Achasan Ecopark by 06:30, climb about 30 minutes to the first viewpoint, and frame the sunrise over the Han River with Lotte World Tower in the shot.",
+    "tips": "Start at Achasan Ecopark (Achasan Station exit 2). Sunrise in mid-November is around 07:10, so start by 06:30. Continue along the ridge to Yongmasan if you want more.",
+    "price": "Free",
+    "url": null,
+    "booking_url": null,
+    "hours": "Open 24 h",
+    "duration_min": 120,
+    "best_time": "morning",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.openstreetmap.org/search?query=%EC%95%84%EC%B0%A8%EC%82%B0%20%EC%83%9D%ED%83%9C%EA%B3%B5%EC%9B%90"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-23"
+  },
+  {
+    "id": "seoul-bukhansan-baegundae",
+    "kind": "place",
+    "title": "Bukhansan: Baegundae peak hike",
+    "title_local": "북한산 백운대",
+    "city": "seoul",
+    "area": "Gangbuk (Bukhansan National Park)",
+    "lat": 37.65863,
+    "lon": 126.978003,
+    "tags": [
+      "hiking",
+      "nature",
+      "photography"
+    ],
+    "summary": "Seoul's highest peak (836 m), a granite summit with cables on the last stretch and a view over the whole city. Late-season foliage on the lower slopes in mid-November.",
+    "do": "Start early from Baegundae Trail Support Center in Ui-dong, pull on gloves for the cable section, and shoot the city spread below from the summit before heading down well before dark.",
+    "tips": "Classic route from Baegundae Trail Support Center (Ui-dong, near Bukhansan Ui Station), about 5-6 h round trip. Weekdays are far less crowded. Check knps.or.kr for autumn fire-prevention trail closures. Gloves help on the cable section.",
+    "price": "Free",
+    "url": "https://www.knps.or.kr/",
+    "booking_url": null,
+    "hours": "Trails open from before sunrise; must start descent well before dark",
+    "duration_min": 330,
+    "best_time": "morning",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bukhansan_National_Park",
+      "https://www.nomadotravel.app/en/guides/bukhansan-hiking-guide"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-23"
+  },
+  {
+    "id": "seoul-gwanaksan",
+    "kind": "place",
+    "title": "Gwanaksan hike",
+    "title_local": "관악산",
+    "city": "seoul",
+    "area": "Gwanak (south Seoul)",
+    "lat": 37.445556,
+    "lon": 126.963611,
+    "tags": [
+      "hiking",
+      "nature",
+      "photography"
+    ],
+    "summary": "Rocky southern mountain (632 m) with the cliff-top Yeonjudae hermitage, a famous photo. A good half-day alternative to Bukhansan.",
+    "do": "Hike up from Seoul National University in grippy shoes, scramble the rocky stretches, and frame the cliff-top Yeonjudae hermitage from the trail near the top.",
+    "tips": "Popular starts from Seoul National University or Gwanaksan entrance near Sadang. Rocky scrambles; wear grippy shoes. About 4 h round trip.",
+    "price": "Free",
+    "url": null,
+    "booking_url": null,
+    "hours": "Daylight",
+    "duration_min": 240,
+    "best_time": "morning",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gwanaksan"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-23"
+  },
+  {
+    "id": "seoul-inwangsan-night-hike",
+    "kind": "place",
+    "title": "Inwangsan night hike along the city wall",
+    "title_local": "인왕산",
+    "city": "seoul",
+    "area": "Jongno / Seodaemun",
+    "lat": 37.580272,
+    "lon": 126.959507,
+    "tags": [
+      "hiking",
+      "photography",
+      "free"
+    ],
+    "summary": "Short, steep climb on lit fortress-wall steps to rocky peaks with a night view over Gyeongbokgung, Namsan Tower and downtown. Best city-night hike in Seoul.",
+    "do": "Climb the lit wall steps from Sajik Park with a headlamp, then shoot the night view from the rocky peaks over Gyeongbokgung, Namsan Tower and downtown.",
+    "tips": "About 30-40 minutes up from Sajik Park or the Yun Dong-ju Literature Museum side. Bring a headlamp and a jacket; November nights are near freezing.",
+    "price": "Free",
+    "url": null,
+    "booking_url": null,
+    "hours": "Wall trail usable after dark; no official night hours found",
+    "duration_min": 120,
+    "best_time": "sunset",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.trazy.com/experience/detail/seoul-night-bike-tour-with-inwangsan-hiking"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-23"
+  }
+]

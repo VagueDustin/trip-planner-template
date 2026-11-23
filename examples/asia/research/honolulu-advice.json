@@ -1,0 +1,32 @@
+[
+  {
+    "id": "honolulu-car-break-ins-camera-gear",
+    "advice": true,
+    "kind": "place",
+    "title": "Rental car break-ins: never leave camera gear in the car",
+    "title_local": null,
+    "city": "honolulu",
+    "area": "Island-wide",
+    "lat": null,
+    "lon": null,
+    "tags": [
+      "photography"
+    ],
+    "summary": "Thieves target rental cars at Oahu's lookouts, trailheads and beach lots, and a car with camera gear in it is the jackpot.",
+    "tips": "Carry the camera and every lens with you at each stop, even for five minutes; a sling or small backpack makes that easy. Anything that must stay in the car goes in the trunk before you arrive, never in the lot where someone can watch you. Leave nothing in view: no bags, chargers, mounts, or paperwork with your name or itinerary. Lock every door, close the windows, and never hide the key on a tire or in the sand. Park in busy, visible spots near a lifeguard tower or kiosk. Highest risk: East Oahu lookouts, Lanikai and the Pillbox trailhead streets, and any quiet trailhead or beach lot where you'll be gone an hour or more. Keep your passport, laptop and spare cards in the hotel safe.",
+    "price": null,
+    "url": null,
+    "booking_url": null,
+    "hours": null,
+    "duration_min": 10,
+    "best_time": "any",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://www.hawaii-guide.com/blog/hawaii-car-break-in-prevention",
+      "https://www.hawaiinewsnow.com/2025/09/30/police-praise-surveillance-camera-pilot-project/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-24"
+  }
+]

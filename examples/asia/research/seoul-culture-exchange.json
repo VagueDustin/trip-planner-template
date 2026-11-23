@@ -1,0 +1,190 @@
+[
+  {
+    "id": "seoul-gangnam-language-exchange-meetup",
+    "kind": "place",
+    "title": "Language Exchange in Gangnam (Meetup group)",
+    "title_local": null,
+    "city": "seoul",
+    "area": "Gangnam",
+    "lat": null,
+    "lon": null,
+    "tags": [
+      "culture-exchange"
+    ],
+    "summary": "Meetup.com community with regular all-level exchange meetups in Gangnam.",
+    "do": "Join the group, RSVP to a session in your week, then sit with Koreans practicing English and trade questions; ask them for food and places to see while you're in Seoul.",
+    "tips": "Join the group a few days before so RSVPs open. Also browse the 'Seoul Language Exchange - make Korean international friends' group for more dates.",
+    "price": null,
+    "url": "https://www.meetup.com/language-exchange-in-gangnam/",
+    "booking_url": "https://www.meetup.com/language-exchange-in-gangnam/",
+    "hours": "Varies by event",
+    "duration_min": 150,
+    "best_time": "evening",
+    "booking": "recommended",
+    "dates": [],
+    "sources": [
+      "https://www.meetup.com/language-exchange-in-gangnam/",
+      "https://www.meetup.com/seoul-language-exchange-make-korean-international-friends/"
+    ],
+    "confidence": "unverified",
+    "checked": "2026-10-23"
+  },
+  {
+    "id": "seoul-talk-anjeong-ri-rodeo",
+    "kind": "place",
+    "title": "Anjeong-ri Rodeo strip by Camp Humphreys",
+    "title_local": "안정리 로데오거리",
+    "city": "seoul",
+    "area": "Anjeong-ri, Paengseong-eup, Pyeongtaek",
+    "lat": 36.959867,
+    "lon": 127.044632,
+    "tags": [
+      "culture-exchange",
+      "food",
+      "nightlife"
+    ],
+    "theme": "base-town",
+    "summary": "A relaxed place near home to talk with local owners and Americans without any Korean.",
+    "tips": "A concrete stop: Fish & Chips, 136-10 Anjeong-ri, about 15 minutes' walk from the main gate. The pin is the end of the strip by the old K-6 gate; search 안정리 로데오거리 in Naver Map for the whole street. It is a short drive, so no train needed.",
+    "price": null,
+    "url": "https://en.wikipedia.org/wiki/Anjeong-ri",
+    "booking_url": null,
+    "hours": "Varies by venue",
+    "duration_min": 120,
+    "best_time": "evening",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anjeong-ri",
+      "https://www.stripes.com/living/pacific_travel/after_hours/2023-09-28/fish-chips-south-korea-camp-humphreys-11483702.html"
+    ],
+    "confidence": "unverified",
+    "checked": "2026-10-27"
+  },
+  {
+    "id": "seoul-talk-culcom-cheonan",
+    "kind": "place",
+    "title": "Culcom Cheonan language cafe (free for foreigners)",
+    "title_local": "컬컴 천안점",
+    "city": "seoul",
+    "area": "Cheonan (Buldang-dong, Seobuk-gu)",
+    "lat": 36.811676,
+    "lon": 127.107254,
+    "tags": [
+      "culture-exchange"
+    ],
+    "theme": "language-cafe",
+    "summary": "An English conversation cafe one city south of Pyeongtaek where Koreans pay to practise and foreigners get in free, with drinks and snacks included. Two hours of talking with locals, a short drive away.",
+    "tips": "Free for foreigners, including drinks, snacks and self-service beer. Tell the staff you came through Meetup when you arrive; RSVPs are not tracked. 5th floor, 35 Buldang 33-gil, Seobuk-gu, Cheonan. Sessions start with about 20 minutes with staff, then an optional 1:1 with a Korean partner. No Friday sessions are listed. Contact: Instagram @culcom_cheonan.",
+    "do": "Take the 1:1 partner option and ask about life in Cheonan and Pyeongtaek: where locals eat, hike and go out, which you can use on the car days.",
+    "price": "Free for foreigners",
+    "url": "https://www.meetup.com/%EF%B8%8Fmeeting-new-korean-friends-in-cheonan-free-for-forigners/events/317127326/",
+    "booking_url": null,
+    "hours": "Mon-Thu 11:00-13:00, 18:00-20:00, 20:00-22:00; Sat-Sun 11:00-13:00, 14:00-16:00; closed Fridays",
+    "duration_min": 120,
+    "best_time": "evening",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.meetup.com/%EF%B8%8Fmeeting-new-korean-friends-in-cheonan-free-for-forigners/events/317127326/"
+    ],
+    "confidence": "verified",
+    "checked": "2026-10-27"
+  },
+  {
+    "id": "seoul-talk-pallo-suwon-yeongtong",
+    "kind": "place",
+    "title": "PALLO Suwon Yeongtong English meetup (free for foreigners)",
+    "title_local": "팔로 수원영통점",
+    "city": "seoul",
+    "area": "Suwon (Yeongtong)",
+    "lat": 37.25196,
+    "lon": 127.075208,
+    "tags": [
+      "culture-exchange",
+      "nightlife"
+    ],
+    "theme": "language-cafe",
+    "summary": "A big English-speaking social in Suwon, between Pyeongtaek and Seoul: 40 to 70 people in teams of 5 to 7, free for foreigners because the Korean members pay to practise.",
+    "tips": "Free for foreigners, with free self-service beer. Mon-Thu 20:00-22:00. Directions: Yeongtong Station exit 1 (Suin-Bundang Line), turn right at Homeplus, then left toward Good Morning Pharmacy; it is on the 5th floor of the building with Boyeong Mandu, 2 Cheongmyeongnam-ro 28beon-gil, Yeongtong-gu. Tell staff you came through Meetup. Comfortable English is required, which suits you. It ends at 22:00, so come by car.",
+    "do": "Spend the first 20 minutes with the staff host, then take the optional 1:1 with a Korean partner and ask them to recommend a Suwon dinner spot for next time.",
+    "price": "Free for foreigners",
+    "url": "https://www.meetup.com/pallo-suwonyeongtong/events/317157178/",
+    "booking_url": null,
+    "hours": "Mon-Thu 20:00-22:00, closed Fri-Sun",
+    "duration_min": 120,
+    "best_time": "evening",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.meetup.com/pallo-suwonyeongtong/events/317157178/"
+    ],
+    "confidence": "verified",
+    "checked": "2026-10-27"
+  },
+  {
+    "id": "seoul-tour-gangnam-youth-society",
+    "kind": "place",
+    "title": "SeoulDude Gangnam walking tour on youth and society in South Korea",
+    "title_local": null,
+    "city": "seoul",
+    "area": "Gangnam",
+    "lat": 37.497928,
+    "lon": 127.027583,
+    "tags": [
+      "culture-exchange",
+      "culture"
+    ],
+    "theme": "guided-tour",
+    "summary": "A SeoulDude local guide walks you from Gangnam Station to the Han River and talks frankly about what life is like for young Koreans: hagwon cram schools, the low birth rate, lookism and the rows of plastic surgery clinics. Rated 4.96 from 1,073 reviews on Airbnb: the closest thing to a long conversation with a local you can book.",
+    "tips": "Runs Mondays, Wednesdays and Fridays at 10:30. Meet outside Exit 11 of Gangnam Station (Line 2 and Shinbundang Line). Up to 10 guests. Bring about ₩2,300 for the subway ride on the tour. Free cancellation up to 1 day before. From Pyeongtaek, take the SRT to Suseo and then the subway, or Line 1 with transfers; leave early for a 10:30 start. Book a date ahead on Airbnb Experiences, since some dates were down to their last spot when checked.",
+    "do": "Come with questions about school, dating, jobs and K-pop and ask them all as you walk; stop at the Gangnam Style statue, look up at the clinic and beauty ads the guide points out, then find lunch near the river where the tour ends.",
+    "price": "From ₩36,000 per person on Airbnb (listed down from ₩45,000)",
+    "url": "https://www.seouldude.com/tours",
+    "booking_url": "https://www.airbnb.com/experiences/878875",
+    "hours": "Mon, Wed, Fri 10:30-13:00, closed Tuesdays, Thursdays, Saturdays and Sundays",
+    "duration_min": 150,
+    "best_time": "morning",
+    "booking": "required",
+    "dates": [],
+    "sources": [
+      "https://www.airbnb.com/experiences/878875?currency=KRW",
+      "https://www.seouldude.com/tours",
+      "https://en.wikipedia.org/wiki/Gangnam_station"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-27"
+  },
+  {
+    "id": "seoul-yna-language-exchange-hongdae",
+    "kind": "place",
+    "title": "YNA language exchange (Hongdae)",
+    "title_local": "YNA 언어교환",
+    "city": "seoul",
+    "area": "Hongdae",
+    "lat": 37.550412,
+    "lon": 126.922851,
+    "tags": [
+      "culture-exchange",
+      "nightlife"
+    ],
+    "theme": "language-exchange",
+    "summary": "Regular Korean-English exchange nights with topic cards and seat rotations every 40 minutes, plus an optional after-party. Easiest way to talk with locals in Hongdae.",
+    "do": "Pay the roughly ₩10,000 entry with your one drink, use the topic cards to get talking, and switch tables at each 40-minute rotation; stay for the after-party to keep chatting.",
+    "tips": "Listed at 5F, 65 Wausan-ro, about 10 minutes from Hongik Univ. Station exit 9. Listings show Wed and Thu 19:00-21:00, Fri and Sat 20:00-22:00. About ₩10,000 with one drink. Age rules differ by listing (19+ or 19-50).",
+    "price": "About ₩10,000 incl. one drink",
+    "url": null,
+    "booking_url": "https://www.airbnb.com/experiences/3634744",
+    "hours": "Wed-Thu 19:00-21:00, Fri-Sat 20:00-22:00 (per listings)",
+    "duration_min": 150,
+    "best_time": "evening",
+    "booking": "recommended",
+    "dates": [],
+    "sources": [
+      "https://www.airbnb.com/experiences/3634744",
+      "https://www.travelocity.com/things-to-do/yna-korean-english-language-exchange-global-party.a48722445.activity-details"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-23"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "kyoto-nintendo-museum",
+    "kind": "place",
+    "title": "Nintendo Museum (Uji)",
+    "title_local": "ニンテンドーミュージアム",
+    "city": "kyoto",
+    "area": "Uji (Ogura)",
+    "lat": 34.8925698,
+    "lon": 135.7842049,
+    "tags": [
+      "games",
+      "culture",
+      "rainy-day"
+    ],
+    "advice": true,
+    "summary": "Nintendo's own museum, with interactive old toys such as the Ultra Hand and Love Tester, home consoles up to the Nintendo 64, and a hanafuda workshop. It would be the headline game stop of the Kansai leg, but you almost certainly cannot get in on these dates without a ticket you do not yet have.",
+    "tips": "Plainly: treat this as not available unless you actually see a ticket for sale. Tickets are for a fixed date and time, allocated by drawing, and you need a free Nintendo Account. The official pages give no separate rule for overseas visitors, and the site is in English, so foreigners go through the same process. A third-party guide says unclaimed tickets go on sale about two weeks after results, first come first served. Payment is by credit card, which must support 3D Secure (Visa, Mastercard and JCB logos are shown). Ignore resale sites, which the museum warns against. Workshops need a same-day reservation and a separate fee. Ogura Station is the stop: 5 minutes from Kintetsu, 8 minutes from JR. The museum asks you to use public transport, not a car, bike or taxi.",
+    "do": "If a slot appears, book it, try the classic-game corner and the oversized-controller challenges in pairs, and take the hanafuda workshop. If no slot appears, drop it and go to Nintendo KYOTO instead.",
+    "price": "¥3,300 adults 18+, workshops extra",
+    "url": "https://museum.nintendo.com/en/",
+    "booking_url": "https://museum-tickets.nintendo.com/en/",
+    "hours": "10:00-20:00, closed Tuesdays",
+    "duration_min": 180,
+    "best_time": "morning",
+    "booking": "required",
+    "dates": [],
+    "sources": [
+      "https://museum.nintendo.com/en/",
+      "https://museum-tickets.nintendo.com/en/",
+      "https://en.wikipedia.org/wiki/Nintendo_Museum",
+      "https://japanticketradar.com/guides/nintendo-museum-tickets"
+    ],
+    "confidence": "verified",
+    "checked": "2026-11-08"
+  }
+]

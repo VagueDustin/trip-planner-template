@@ -1,0 +1,100 @@
+[
+  {
+    "id": "kyoto-ginza-music-bar",
+    "kind": "place",
+    "title": "GINZA MUSIC BAR KYOTO",
+    "title_local": "GINZA MUSIC BAR 京都",
+    "city": "kyoto",
+    "area": "Shijo Kiyamachi",
+    "lat": null,
+    "lon": null,
+    "tags": [
+      "nightlife",
+      "culture"
+    ],
+    "theme": "listening-bar",
+    "summary": "A grown-up contrast to the concept bars, and it does food too.",
+    "tips": "Book a seating-only reservation on TableCheck if you want to guarantee a table for four. Sushi omakase and bistro plates are on offer, and the higher TableCheck prices appear to be meal courses. Address: 2F Murakamiju Bldg, 194 Sendocho, Nishi-Kiyamachi Shijo-sagaru, about 2 minutes from Hankyu Kyoto-Kawaramachi. Coordinates were not available.",
+    "do": "Book a seating-only table around 21:00, order one drink or a plate, and listen to a full side with the room quiet.",
+    "price": "Not listed; see TableCheck",
+    "url": "https://ginzamusicbar.com/ginza-music-bar-kyoto",
+    "booking_url": "https://www.tablecheck.com/en/ginzamusicbar-kyoto",
+    "hours": "12:00-24:00, closed Mondays",
+    "duration_min": 90,
+    "best_time": "night",
+    "booking": "recommended",
+    "dates": [],
+    "sources": [
+      "https://ginzamusicbar.com/ginza-music-bar-kyoto",
+      "https://www.tablecheck.com/en/ginzamusicbar-kyoto",
+      "https://avexnet.jp/news/1027199"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-jazz-spot-yamatoya",
+    "kind": "place",
+    "title": "Jazz Spot YAMATOYA",
+    "title_local": "ジャズスポット ヤマトヤ",
+    "city": "kyoto",
+    "area": "Kumano / Marutamachi",
+    "lat": 35.0171916,
+    "lon": 135.7793448,
+    "tags": [
+      "nightlife",
+      "culture",
+      "rainy-day"
+    ],
+    "theme": "jazz-bar",
+    "summary": "A long-running Kyoto jazz kissa with a warm coffee-house feel, where records are the main event. A calm night that has nothing to do with drinking.",
+    "tips": "Hours are 12:00-22:00, last order 21:30. Soft drinks from ¥700 and beer from ¥850, with a ¥600 alcohol charge from 19:00. Now non-smoking. Older listings say closed only Wednesdays and open to midnight; the official site's newer hours apply. Near Kumano Shrine intersection, along a small alley east of Higashioji.",
+    "do": "Order a coffee, sit where you can hear the speakers, and ask the staff if you can request a record. Keep your voice down and let the music be the point.",
+    "price": "Soft drinks from ¥700; ¥600 alcohol charge from 19:00",
+    "url": "https://www.jazz-yamatoya.com/",
+    "booking_url": null,
+    "hours": "12:00-22:00 (last order 21:30), closed Wednesdays and Thursdays",
+    "duration_min": 90,
+    "best_time": "evening",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.jazz-yamatoya.com/"
+    ],
+    "confidence": "verified",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-pontocho-night",
+    "kind": "place",
+    "title": "Pontocho alley at night",
+    "title_local": "先斗町",
+    "city": "kyoto",
+    "area": "Pontocho / Kiyamachi",
+    "lat": 35.0042456,
+    "lon": 135.7712126,
+    "tags": [
+      "nightlife",
+      "food",
+      "photography",
+      "culture"
+    ],
+    "theme": "izakaya-alley",
+    "summary": "A long narrow lantern alley between Shijo and Sanjo, one block from the Kamo River, full of izakaya, small bars and geiko houses. Kyoto's most photogenic night walk, and only a few minutes from the concept-bar cluster on Kiyamachi.",
+    "tips": "A hanamachi, so give geiko and maiko room and don't stop them for photos. Many places are pricey or need a reservation, especially in autumn colour season, so reserve dinner if you want a specific restaurant, and ask about a seating charge and an English menu before you sit down. Kiyamachi, the next street west, is where the concept bars are, and side passages connect the two. Riverside decks are a warm-season thing, so don't count on them in November; you still get the river view from Shijo bridge.",
+    "do": "Walk it end to end after dark with a 35mm prime, shooting straight down the lane from the Shijo end, then duck through a side passage to Kiyamachi for a cheaper second stop.",
+    "price": "Free to walk; dinner varies",
+    "url": "https://en.wikipedia.org/wiki/Pontoch%C5%8D",
+    "booking_url": null,
+    "hours": "Varies by shop; most open in the evening",
+    "duration_min": 90,
+    "best_time": "night",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pontoch%C5%8D"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  }
+]

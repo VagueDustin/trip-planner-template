@@ -1,0 +1,72 @@
+[
+  {
+    "id": "kyoto-daimonji-hike",
+    "kind": "place",
+    "title": "Daimonji hike above Ginkaku-ji",
+    "title_local": "大文字山",
+    "city": "kyoto",
+    "area": "Higashiyama north",
+    "lat": 35.02667,
+    "lon": 135.79833,
+    "tags": [
+      "hiking",
+      "nature",
+      "photography",
+      "free"
+    ],
+    "summary": "A short, steady climb to the fire bowl of the giant character on the mountain above Ginkaku-ji, with a full view over Kyoto.",
+    "tips": "From Ginkaku-ji's gate, walk north about 100 m to Hachi-jinja Shrine, then east into the woods. About 1.5 km and about an hour round trip, with about 220 m of climb to the viewpoint, moderately steep in places. The true summit is about 20 minutes further each way. The coordinates here are Ginkaku-ji, next to the trailhead. Sunset is 16:52-16:55 on your dates, so bring a headlamp if you stay for it.",
+    "do": "Climb to the fire bowl for the last hour of light and shoot the city at 24-70mm as the sun sets over the western hills, then wait about 20 minutes for the city lights before heading down by headlamp.",
+    "price": "Free",
+    "url": null,
+    "booking_url": null,
+    "hours": "Trail open all day",
+    "duration_min": 120,
+    "best_time": "sunset",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://www.insidekyoto.com/mt-daimonji-yama-hike-ginkaku-ji-temple",
+      "https://kyoto.travel/en/nature/nt8q3200000006wg.html",
+      "https://eco.mtk.nao.ac.jp/koyomi/dni/2026/s2711.html",
+      "https://en.wikipedia.org/wiki/Ginkaku-ji"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-kurama-kibune-hike",
+    "kind": "place",
+    "title": "Kurama to Kibune mountain hike",
+    "title_local": "鞍馬寺 / 貴船",
+    "city": "kyoto",
+    "area": "Kurama and Kibune",
+    "lat": 35.11297,
+    "lon": 135.77254,
+    "tags": [
+      "hiking",
+      "nature",
+      "photography",
+      "culture"
+    ],
+    "summary": "A forested mountain trail over Kurama-dera's hillside from one valley to the next, past temple halls and roots spreading over the path. Being higher and further north, it is one of your better chances of real colour.",
+    "tips": "Kurama-dera main hall 09:00-16:15, 500 yen. From the main hall the trail to Kibune takes about an hour and is steep at times; allow 30-45 minutes to climb from the town if you skip the cable car. Coordinates are Kurama Station. Start by about 13:30 so you are down at Kibune by about 16:00, before the temple closes and the forest gets dark, then wait there for the 16:55 sunset and the light-up and return through the Eizan maple tunnel.",
+    "do": "Take the Eizan Line to Kurama, climb to the main hall, then cross the ridge to Kibune with a 24-105mm. Shoot the tangled cedar roots near the top, and finish at the Kibune lantern steps at dusk.",
+    "price": "Kurama-dera 500 yen, cable car 200 yen one way",
+    "url": "https://www.kuramadera.or.jp/",
+    "booking_url": null,
+    "hours": "Main hall 09:00-16:15; cable car 08:40 up, last down 16:25",
+    "duration_min": 240,
+    "best_time": "afternoon",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://www.kuramadera.or.jp/",
+      "https://www.japan-guide.com/e/e3933.html",
+      "https://kifunejinja.jp/",
+      "https://ja.wikipedia.org/wiki/鞍馬駅"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  }
+]

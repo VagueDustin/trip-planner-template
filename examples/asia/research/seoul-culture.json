@@ -1,0 +1,99 @@
+[
+  {
+    "id": "seoul-asan-oeam-folk-village",
+    "kind": "place",
+    "title": "Oeam Folk Village (Asan)",
+    "title_local": "아산 외암민속마을",
+    "city": "seoul",
+    "area": "Asan (Songak-myeon)",
+    "lat": 36.73056,
+    "lon": 127.01583,
+    "tags": [
+      "culture",
+      "photography"
+    ],
+    "summary": "A lived-in village, 500 to 600 years old by different accounts, with stone-walled lanes, thatched and tiled houses and persimmon trees, where residents still farm.",
+    "do": "Wander the stone-walled lanes and shoot thatched roofs with persimmon trees behind them, staying out of yards, then finish with a snack on the market street at the entrance.",
+    "tips": "₩2,000 adults. Open 09:00-17:00 in winter (09:00-18:00 in summer); the village is open every day, but the folk museum and some facilities close on Mondays. A Joseon-style market street with food sits at the entrance. People live here, so stay out of houses and yards unless they are marked open. About 47 minutes by car from Pyeongtaek (43 km, OSRM estimate with no traffic); Hyeonchungsa and Onyang are on the way.",
+    "price": "₩2,000 adults",
+    "url": "http://www.oeam.co.kr",
+    "booking_url": null,
+    "hours": "09:00-17:00 in winter; some facilities closed Mondays",
+    "duration_min": 90,
+    "best_time": "afternoon",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.ktriptips.com/kor/tourspot/126001",
+      "https://ko.wikipedia.org/wiki/아산_외암마을",
+      "https://inews24.com/view/2012069"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-24"
+  },
+  {
+    "id": "seoul-asan-onyang-hot-springs",
+    "kind": "place",
+    "title": "Onyang hot springs: the royal spa town's baths and free foot baths",
+    "title_local": "온양온천",
+    "city": "seoul",
+    "area": "Asan (Oncheon-dong)",
+    "lat": 36.78358,
+    "lon": 126.9995,
+    "tags": [
+      "culture",
+      "rainy-day"
+    ],
+    "summary": "One of Korea's oldest hot spring towns, where Joseon kings built a palace for bathing.",
+    "do": "Pay at the hotel's B1 bath, wash fully at the showers before you soak, then take a free foot bath at Onyang Oncheon Station or in the market on your way out.",
+    "tips": "It is a 5-minute walk from Onyang Oncheon Station exit 1. The free foot baths are at Onyang Oncheon Station (recently renovated) and on Saemsotneun-geori in Onyang Oncheon Traditional Market. About 38 minutes by car from Pyeongtaek (35 km, OSRM estimate with no traffic).",
+    "price": "₩12,000 adults (hotel bath); foot baths free",
+    "url": null,
+    "booking_url": null,
+    "hours": "Hotel bath 06:00-20:00 (last entry 19:00), closed 3rd Tuesday",
+    "duration_min": 120,
+    "best_time": "evening",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://mom-mom.net/travel/properties/695ba78b7c4b817000c92598/16111",
+      "https://www.news-wa.com/amp/travel/tour-korea/2026/09/07/20260907500050",
+      "https://ko.wikipedia.org/wiki/온양온천"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-24"
+  },
+  {
+    "id": "seoul-night-nanta-hongdae",
+    "kind": "place",
+    "title": "NANTA at the Hongdae theatre (non-verbal kitchen comedy)",
+    "title_local": "홍대 난타",
+    "city": "seoul",
+    "area": "Hongdae",
+    "lat": 37.5532024,
+    "lon": 126.9211611,
+    "tags": [
+      "culture",
+      "rainy-day"
+    ],
+    "theme": "show",
+    "summary": "NANTA is a non-verbal comedy show: cooks turn a kitchen into a percussion act with knives, pots and acrobatics, so there is no language barrier at all. An easy early-evening show before a Hongdae night.",
+    "tips": "VIP ₩70,000, S ₩60,000, A ₩50,000; the site also runs promotions. Shows Wed-Fri 17:00, Sat-Sun 14:00 and 17:00; the schedule can change and the October calendar added some 14:00 weekday shows, so check November's calendar on the site. Students get 30% off. Book online up to 2 hours before; free cancellation until 24 hours before, no changes after; pickup from 1 hour before with your booking number or ID. No parking. Hongdae NANTA Theatre, B2, 29 Yanghwa-ro 16-gil, 5 minutes from Hongik Univ. Station exit 9 (Line 2).",
+    "do": "Book the 17:00 show, then walk out into Hongdae for dinner and the arcades.",
+    "price": "₩50,000-70,000",
+    "url": "https://www.nanta.co.kr/en/show/detail.php?id=2",
+    "booking_url": "https://www.nanta.co.kr/en/show/detail.php?id=2",
+    "hours": "Wed-Fri 17:00, Sat-Sun 14:00 and 17:00, closed Mondays and Tuesdays",
+    "duration_min": 90,
+    "best_time": "evening",
+    "booking": "recommended",
+    "dates": [],
+    "sources": [
+      "https://www.nanta.co.kr/en/",
+      "https://www.nanta.co.kr/en/show/detail.php?id=2",
+      "https://photon.komoot.io/api/?q=%EC%96%91%ED%99%94%EB%A1%9C16%EA%B8%B8%2029&limit=5"
+    ],
+    "confidence": "verified",
+    "checked": "2026-10-27"
+  }
+]

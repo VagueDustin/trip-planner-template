@@ -1,0 +1,95 @@
+/* Memories: the Been page (this trip's journal, an earlier trip's days), photo strips, lightbox, journal editor and the
+   map's photo popups. */
+
+/* Laptops get the wide main column; day cards fill it as a grid. */
+@media (min-width: 1024px) { .main:has(> .been) { max-width: 1240px; } }
+.been { container: been / inline-size; }
+.been-back { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; margin: -8px 0 -12px -6px; padding: 0 10px 0 4px;
+  color: var(--fg2); text-decoration: none; font: 600 .76rem var(--font-display); letter-spacing: .12em; text-transform: uppercase; }
+
+/* Thumbnail strips (Been days and map popups) */
+.thumbs { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0; scrollbar-width: none; overscroll-behavior-x: contain; }
+.thumbs::-webkit-scrollbar { display: none; }
+.thumbs button { flex: none; padding: 0; border: 0; border-radius: 10px; overflow: hidden; background: var(--bg3); line-height: 0; }
+.thumbs img { width: 96px; height: 96px; object-fit: cover; display: block; }
+/* A mouse can't swipe: give it a thin scrollbar to reach the rest of the strip */
+@media (hover: hover) and (pointer: fine) { .thumbs { scrollbar-width: thin; scrollbar-color: var(--fg3) transparent; padding-bottom: 6px; } }
+.mem-pop .thumbs img { width: 64px; height: 64px; }
+.mem-pop { display: grid; gap: 2px; }
+.mem-pop .muted { font-size: .8rem; }
+.mem-pop .btn { min-height: 38px; margin-top: 6px; }
+
+/* Lightbox */
+.lightbox { position: fixed; inset: 0; z-index: 60; background: #000e; display: grid; place-items: center;
+  padding: calc(var(--safe-t) + 60px) 12px calc(var(--safe-b) + 16px); touch-action: pinch-zoom; outline: none; animation: fade .15s; }
+.lb-fig { margin: 0; display: grid; gap: 10px; justify-items: center; max-width: 100%; }
+.lb-fig img { width: min(100%, 720px); max-height: calc(100dvh - var(--safe-t) - var(--safe-b) - 150px); object-fit: contain;
+  border-radius: 10px; user-select: none; -webkit-user-select: none; }
+.lb-fig figcaption { color: #ddd; font-size: .9rem; text-align: center; }
+.lb-count { display: inline-block; margin-right: 8px; padding: 1px 8px; border-radius: 6px; background: #fff2; color: #fff; font-size: .8rem; }
+.lightbox .icon-btn { position: absolute; background: #fff2; border-color: #fff3; color: #fff; }
+.lightbox .icon-btn:focus-visible { outline: 2px solid #fff; }
+.lb-close { top: calc(var(--safe-t) + 10px); right: 12px; }
+.lb-prev, .lb-next { top: 50%; transform: translateY(-50%); }
+.lb-prev { left: 8px; }
+.lb-next { right: 8px; }
+
+/* Journal editor (Been and the item sheet) */
+.jedit { display: grid; gap: 12px; margin: 4px 0 14px; padding: 14px; border-radius: var(--radius); background: var(--bg3); border: 1px solid var(--line);
+  box-shadow: inset 0 3px 0 var(--pink); }
+.jedit textarea.input { min-height: 92px; }
+.jstars { display: flex; flex-wrap: wrap; gap: 2px; border: 0; margin: 0; padding: 0; }
+.jstars legend { padding: 0; margin-bottom: 2px; }
+.jstars label { position: relative; display: grid; place-items: center; width: 44px; height: 44px; color: var(--fg3); cursor: pointer; border-radius: 10px; }
+.jstars label.on { color: var(--gold); }
+.jstars label.on path { fill: currentColor; }
+.jstars label:focus-within { outline: 2px solid var(--accent-ink); outline-offset: -2px; }
+.jbtns { display: flex; flex-wrap: wrap; gap: 8px; }
+.jstatus { margin: 0; }
+label.btn { cursor: pointer; position: relative; }
+label.btn:focus-within { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+
+/* This trip's moments */
+.been-add { margin: 0 0 12px; }
+.been-empty { padding: 4px 0 8px; text-align: left; }
+.jlist { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 8px; }
+.jcard { display: grid; gap: 4px; align-content: start; padding: 12px 14px 12px 18px; border-radius: var(--radius); background: var(--bg2);
+  border: 1px solid var(--line); box-shadow: inset 4px 0 0 var(--pink); }
+.jhead { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; font-size: 1.02rem; }
+.jwhen { font-size: .8rem; color: var(--fg2); }
+.jrate { color: var(--gold); letter-spacing: 1px; white-space: nowrap; }
+.jrate span { opacity: .3; }
+.jnote { margin: 2px 0; white-space: pre-line; font-size: .93rem; }
+.jcard .jbtns { margin-top: 4px; }
+.been .jbtns .btn { min-height: 44px; } /* full-size targets: Delete sits next to Edit */
+
+/* 2022 */
+.been-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0 0 6px; }
+.been-stats div { padding: 10px 12px; border-radius: 12px; background: var(--bg2); border: 1px solid var(--line); }
+.been-stats dt { font: 600 .64rem var(--font-display); letter-spacing: .1em; text-transform: uppercase; color: var(--fg2); }
+.been-stats dd { margin: 2px 0 0; font-size: 1.6rem; font-weight: 700; color: var(--gold); }
+.been-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; margin-bottom: 12px; }
+.been-tools .seg { flex: 1 1 300px; }
+.been-tools .btn { flex: 1 1 220px; }
+.been-days { display: grid; gap: 12px; }
+.been-day { display: grid; gap: 10px; min-width: 0; padding: 14px; border-radius: var(--radius); background: var(--bg2); border: 1px solid var(--line);
+  box-shadow: inset 0 3px 0 var(--gold); }
+.been-day-head { display: grid; gap: 2px; }
+.been-day-head h3 { font: 700 1.05rem var(--font-display); letter-spacing: .02em; }
+.been-day-meta { font: 600 .7rem var(--font-display); letter-spacing: .1em; text-transform: uppercase; color: var(--fg2); }
+.been-day-hoods { font-size: .82rem; color: var(--fg2); }
+.been-list { list-style: none; margin: 0; padding: 0; display: grid; }
+.been-list li + li { border-top: 1px solid var(--line); }
+.been-list a { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 6px 2px; text-decoration: none; }
+.been-list a > svg { flex: none; color: var(--fg3); }
+.been-time { flex: none; width: 60px; color: var(--fg2); font-size: .85rem; }
+.been-body { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.been-title { font-weight: 600; overflow-wrap: anywhere; }
+.been-sub { color: var(--fg2); font-size: .8rem; }
+
+@container been (min-width: 700px) {
+  .jlist, .been-days { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+}
+@container been (min-width: 1000px) {
+  .jlist, .been-days { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

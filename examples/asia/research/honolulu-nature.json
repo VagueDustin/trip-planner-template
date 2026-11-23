@@ -1,0 +1,33 @@
+[
+  {
+    "id": "honolulu-hanauma-bay",
+    "kind": "place",
+    "title": "Hanauma Bay snorkeling",
+    "title_local": null,
+    "city": "honolulu",
+    "area": "Hawaii Kai",
+    "lat": 21.271389,
+    "lon": -157.694444,
+    "tags": [
+      "nature",
+      "photography"
+    ],
+    "summary": "Protected volcanic-crater bay with reef fish and turtles.",
+    "do": "Watch the short video, snorkel the reef for fish and turtles with a waterproof phone or action camera, then shoot the bay from the overlook with a polarizer before you leave.",
+    "tips": "Last entry 13:30; mandatory short video. Bundles with transport can be booked further ahead. Photos: in the water use a waterproof phone or action camera rather than the camera; from the overlook, a polarizer cuts glare so the reef shows through. Clear, calm mornings give the best water color.",
+    "price": "$25 non-resident adult, parking $3",
+    "url": "https://www.honolulu.gov/parks-hbay/home.html",
+    "booking_url": "https://www.honolulu.gov/parks-hbay/home.html",
+    "hours": "Wed-Sun 06:45-16:00, last entry 13:30; closed Mon-Tue",
+    "duration_min": 180,
+    "best_time": "morning",
+    "booking": "required",
+    "dates": [],
+    "sources": [
+      "https://www.honolulu.gov/parks-hbay/home.html",
+      "https://www.hawaii-guide.com/oahu/sights/hanauma-bay-reservations"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-23"
+  }
+]

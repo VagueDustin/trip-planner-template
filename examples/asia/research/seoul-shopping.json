@@ -1,0 +1,33 @@
+[
+  {
+    "id": "seoul-otaku-changsin-dong-toy-street",
+    "kind": "place",
+    "title": "Changsin-dong toy street and Dongsim Shopping Center",
+    "title_local": "창신동 문구완구거리 · 동심쇼핑센터",
+    "city": "seoul",
+    "area": "Changsin-dong (by Dongdaemun Station)",
+    "lat": 37.571442,
+    "lon": 127.0141307,
+    "tags": [
+      "shopping",
+      "games",
+      "rainy-day"
+    ],
+    "summary": "Seoul's old stationery and toy street, now a hot spot for retro toy hunting. On it, Dongsim Shopping Center sells the toys Korean kids grew up with: ddakji flip cards, marbles, the classic 'ugly' dolls, 1960s household goods and old-school snacks.",
+    "tips": "Dongsim Shopping Center: 1F, 25 Jong-ro 52-gil, Jongno-gu, 10:00-19:00, open every day of the year. It's a short walk from Dongdaemun Station (Lines 1 and 4), so it pairs with Gwangjang Market, the DDP or a Naksan Park night walk. Cash helps in the smaller toy shops.",
+    "do": "Buy a stack of ddakji and get the staff to show you how to flip them (the Squid Game game), pick up some retro snacks, then browse the neighbouring toy and stationery shops along the street.",
+    "price": null,
+    "url": null,
+    "booking_url": null,
+    "hours": "Dongsim Shopping Center 10:00-19:00, open daily",
+    "duration_min": 60,
+    "best_time": "afternoon",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://heypop.kr/n/137522/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-27"
+  }
+]

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-server/
+.venv/
+__pycache__/
+*.tsbuildinfo
+.data/
+.claude/settings.local.json
+.claude/worktrees/
+
+# Booking codes and private stays (copy server/private.example.json)
+server/private.json
+# Raw photo GPS and the OpenStreetMap label cache (scripts/)
+trip/gps.csv
+trip/osm/
+public/thumbs/

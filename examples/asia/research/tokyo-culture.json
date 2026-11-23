@@ -1,0 +1,101 @@
+[
+  {
+    "id": "tokyo-akiba-fukurou-owl-cafe",
+    "kind": "place",
+    "title": "Akiba Fukurou owl cafe",
+    "title_local": "アキバフクロウ",
+    "city": "tokyo",
+    "area": "Akihabara",
+    "lat": 35.7007854,
+    "lon": 139.7748636,
+    "tags": [
+      "culture",
+      "photography",
+      "rainy-day"
+    ],
+    "summary": "The most welfare-conscious of Tokyo's owl cafes: reservation only, small groups, short hours and a published animal-welfare policy. Ethics note: owls are still kept indoors as an attraction, so treat it as the 'least bad' option, not an endorsement.",
+    "do": "Reserve online, then sit quietly and touch an owl only when staff guide you. Shoot with no flash, using a fast lens and a higher ISO indoors.",
+    "tips": "Reserve online in advance (no same-day guarantee). Quiet voices, no flash, and touch only when staff guide you; tired owls are rested. Third-party listings put one hour at about ¥3,800 and cash may be needed. 67 Kanda Neribeicho, 3 minutes from Akihabara Station. Skip the cheaper walk-in owl and 'micro-pig' cafes around Harajuku and Akihabara.",
+    "price": "About ¥3,800 for 1 hour (third-party listing); 10% off when booked online",
+    "url": "https://akiba2960.com/",
+    "booking_url": "https://akiba2960.com/",
+    "hours": "11:00-19:00, reservation only",
+    "duration_min": 60,
+    "best_time": "afternoon",
+    "booking": "required",
+    "dates": [],
+    "sources": [
+      "https://akiba2960.com/",
+      "https://akiba2960.com/access/",
+      "https://akiba2960.com/animalwelfare/",
+      "https://www.wamazing.com/activity/detail/2916"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-23"
+  },
+  {
+    "id": "tokyo-sushi-toyosu-tuna-auction",
+    "kind": "place",
+    "title": "Toyosu Market tuna auction viewing",
+    "title_local": "豊洲市場 マグロのせり見学",
+    "city": "tokyo",
+    "area": "Toyosu",
+    "lat": 35.642214,
+    "lon": 139.782252,
+    "tags": [
+      "culture",
+      "sushi",
+      "photography"
+    ],
+    "summary": "Watch Tokyo's wholesale tuna auction from the visitor gallery at Toyosu, the market that took over from Tsukiji's inner market. It is over by about 06:30, so pair it with a sushi breakfast at Sushi Dai or Daiwa Sushi in the same complex.",
+    "do": "Take a taxi to be at the Block 7 second-floor windows by 05:15, then shoot down on the rows of tuna and the bidding with your lens hood pressed to the glass to cut reflections.",
+    "tips": "The auction runs about 05:30-06:30. You can watch for free, with no booking, from the second-floor windows of the Fisheries Wholesale Market Building (Block 7); visitor entry opens at 05:00, so be at the glass before 05:30. If you do win, bring passports and the printed confirmation. The first Yurikamome trains reach Shijo-mae only around the start of the auction, so a taxi is the safe way to arrive on time.",
+    "price": "Free from the gallery windows; lower observation deck by lottery",
+    "url": "https://www.toyosu-market.or.jp/en/",
+    "booking_url": "https://toyosu.jcdlotterysite.jp/?lng=2",
+    "hours": "05:00-07:00, closed Sundays (the auction runs about 05:30-06:30; the visitor area stays open to 17:00 but the bidding is over)",
+    "duration_min": 60,
+    "best_time": "sunrise",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://asset.japan.travel/image/upload/v1767774751/pdf/2026_TIC/202601/2026_Toyosu_Fish_Market.pdf",
+      "https://www.livingthedreamrtw.com/?p=25407"
+    ],
+    "confidence": "verified",
+    "checked": "2026-10-24"
+  },
+  {
+    "id": "tokyo-tour-magicaltrip-yanaka-old-town",
+    "kind": "place",
+    "title": "MagicalTrip Yanaka old-town walking tour (Nezu to Nippori)",
+    "title_local": null,
+    "city": "tokyo",
+    "area": "Nezu / Yanaka",
+    "lat": 35.717346,
+    "lon": 139.765737,
+    "tags": [
+      "culture",
+      "photography",
+      "culture-exchange"
+    ],
+    "theme": "guided-tour",
+    "summary": "A slow afternoon through Tokyo's best-preserved old neighbourhood with a local: Nezu Shrine's torii tunnel, the winding Hebimichi lane, a local gallery, painting your own maneki-neko at a cafe, and snacks along Yanaka Ginza. Rated 4.86 from 67 reviews on MagicalTrip, and it ends at Nippori.",
+    "tips": "One start a day at 13:30, closed Mondays. Meet at the top of the stairs outside Exit 1 of Nezu Station (Chiyoda Line). Snacks, sweets and one cafe drink are included but not lunch, so eat first. Book online on MagicalTrip, which confirms instantly; cancel at least 24 hours before the start for a full refund.",
+    "do": "Shoot the vermilion torii rows at Nezu Shrine and the cats and shopfronts of Yanaka Ginza in late-afternoon light; take your painted lucky cat home and ask the guide where locals eat dinner nearby.",
+    "price": "¥10,300 per person",
+    "url": "https://www.magical-trip.com/product/460ceb6f-0099-47a6-a447-2de274da7e9f",
+    "booking_url": "https://www.magical-trip.com/product/460ceb6f-0099-47a6-a447-2de274da7e9f",
+    "hours": "13:30-17:00, closed Mondays",
+    "duration_min": 210,
+    "best_time": "afternoon",
+    "booking": "required",
+    "dates": [],
+    "sources": [
+      "https://www.magical-trip.com/product/460ceb6f-0099-47a6-a447-2de274da7e9f",
+      "https://www.magical-trip.com/api/server-gql-cache?op=getProductCards&v=%7B%22currency%22%3A%22JPY%22%2C%22language%22%3A%22en%22%2C%22limit%22%3A100%2C%22locationId%22%3A%2296d199a0-87fe-3e1e-3cf3-20f4b27d5fef%22%2C%22offset%22%3A0%7D&ttl=3600"
+    ],
+    "confidence": "verified",
+    "checked": "2026-10-27"
+  }
+]

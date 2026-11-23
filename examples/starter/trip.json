@@ -1,0 +1,47 @@
+{
+  "name": "Lisbon 2027",
+  "title": "Lisbon 2027",
+  "tagline": "Five days in Lisbon",
+  "description": "Day-by-day ideas and a live timeline for a few days in Lisbon.",
+  "owner": "taylor",
+  "home": "New York",
+  "homeTz": "America/New_York",
+  "homeCurrency": "USD",
+  "fallbackRates": { "date": "2026-11-01", "EUR": 0.9 },
+
+  "countries": { "PT": "Portugal" },
+
+  "cities": {
+    "lisbon": {
+      "name": "Lisbon", "offsetMin": 60, "tz": "Europe/Lisbon", "lat": 38.7223, "lon": -9.1393,
+      "country": "PT", "currency": "EUR", "callingCode": "351", "lang": "pt", "langName": "Portuguese",
+      "lastTrains": true,
+      "dates": ["2027-05-15", "2027-05-19"],
+      "box": [38.6, 38.85, -9.35, -9.05],
+      "wide": [38.3, 39.5, -9.6, -8.6]
+    }
+  },
+
+  "airports": {
+    "JFK": { "name": "New York JFK", "tz": "America/New_York" },
+    "LIS": { "name": "Lisbon", "tz": "Europe/Lisbon", "city": "lisbon", "inMin": 60, "outMin": 180 }
+  },
+
+  "stays": {
+    "hotel": { "city": "lisbon", "lat": 38.7108, "lon": -9.139, "label": "Hotel", "name": "Your hotel (replace me)",
+      "check_in": "2027-05-15", "check_out": "2027-05-19" }
+  },
+
+  "travelers": {
+    "taylor": {
+      "name": "Taylor",
+      "stays": ["hotel"],
+      "flights": [
+        { "id": "out", "code": "XX101", "airline": "Example Air", "from": "JFK", "to": "LIS",
+          "depart": "2027-05-14T22:00:00-04:00", "arrive": "2027-05-15T10:00:00+01:00", "note": "A made-up flight: replace it with yours" },
+        { "id": "home", "code": "XX102", "airline": "Example Air", "from": "LIS", "to": "JFK",
+          "depart": "2027-05-19T12:00:00+01:00", "arrive": "2027-05-19T15:00:00-04:00" }
+      ]
+    }
+  }
+}

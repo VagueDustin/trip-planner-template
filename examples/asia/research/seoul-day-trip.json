@@ -1,0 +1,140 @@
+[
+  {
+    "id": "seoul-danyang-day-trip",
+    "kind": "place",
+    "title": "Danyang road trip: Dodamsambong and Mancheonha Skywalk",
+    "title_local": "단양 도담삼봉 / 만천하 스카이워크",
+    "city": "seoul",
+    "area": "Danyang, Chungcheongbuk-do (day trip)",
+    "lat": 37.00012,
+    "lon": 128.34389,
+    "tags": [
+      "day-trip",
+      "photography",
+      "nature"
+    ],
+    "summary": "The best pure-landscape drive within reach: three rock peaks rising out of the Namhan River at Dodamsambong, known for morning mist and sunrise, then a cliff-top skywalk over the river at Mancheonha with sunset views. About 2 hours each way by car.",
+    "do": "Be at Dodamsambong for sunrise and shoot the three peaks from the riverbank in the mist, then drive to Mancheonha and walk out on the skywalk for the river at sunset.",
+    "tips": "Drive: about 1 h 57 min and 138 km each way from Pyeongtaek (OSRM estimate with no traffic). Dodamsambong is free; parking is ₩3,000 for a car. Morning mist and sunrise are its classic look, so leave early; on-site facilities (boats, carriage, museum) keep about 09:00-18:00, and the sightseeing boat costs ₩15,000 for about 50 minutes. Mancheonha Skywalk (10 Otbawi-gil) is closed Mondays; sources give ₩3,000 to ₩4,000 adults and winter hours ending at 17:00, with tickets sold until an hour before closing; the alpine coaster and zip wire cost extra, and the river view is best around sunset. Avoid Mondays.",
+    "price": "Dodamsambong free (parking ₩3,000); Skywalk ₩3,000-4,000",
+    "url": "https://www.dytc.or.kr/mancheonha/89",
+    "booking_url": null,
+    "hours": "Skywalk about 09:00-17:00 in winter, closed Mondays; Dodamsambong facilities 09:00-18:00",
+    "duration_min": 600,
+    "best_time": "morning",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.ktriptips.com/kor/tourspot/125913",
+      "https://www.ktriptips.com/ger/leisure/2811089",
+      "https://mom-mom.net/en/travel/places/651cf5f5caa4390924c221bb",
+      "https://mom-mom.net/en/travel/places/682abc874e114cfae19fb494",
+      "https://www.dytc.or.kr/mancheonha/89",
+      "https://khan.co.kr/article/202610170600121"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-24"
+  },
+  {
+    "id": "seoul-gongju-buyeo-baekje-day-trip",
+    "kind": "place",
+    "title": "Gongju and Buyeo: Baekje kingdom UNESCO sites road trip",
+    "title_local": "공주 공산성 / 부여 백제역사유적지구",
+    "city": "seoul",
+    "area": "Gongju and Buyeo, Chungcheongnam-do (day trip)",
+    "lat": 36.46272,
+    "lon": 127.12718,
+    "tags": [
+      "day-trip",
+      "culture",
+      "photography",
+      "hiking"
+    ],
+    "summary": "It is an easy loop: about an hour to Gongju, on to Buyeo, then home.",
+    "do": "Walk the Gongsanseong wall loop for the view over Gongju below, then drive on to Buyeo for the Jeongnimsa temple site and the free National Buyeo Museum.",
+    "tips": "Drive: about 1 h 5 min (81 km) to Gongsanseong, and about 1 h 30 min (112 km) back from Buyeo (OSRM estimates from Pyeongtaek, no traffic). Gongsanseong: ₩3,000 adults, 09:00-17:00 from November to February (last entry 30 minutes before closing), free parking; paths are uneven with unrailed drops, so wear proper shoes, and allow 30 to 60 minutes for the wall loop. National Buyeo Museum: free, 09:00-18:00, closed Mondays. The other UNESCO parts nearby are the Songsan-ri royal tombs in Gongju, and Busosanseong, the Gwanbuk-ri site, the Neungsan-ri tombs and the Naseong wall in Buyeo. Avoid Mondays.",
+    "price": "Gongsanseong ₩3,000; National Buyeo Museum free",
+    "url": "https://whc.unesco.org/en/list/1477",
+    "booking_url": null,
+    "hours": "Gongsanseong 09:00-17:00 (Nov-Feb); museum 09:00-18:00, closed Mondays",
+    "duration_min": 540,
+    "best_time": "morning",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://whc.unesco.org/en/list/1477",
+      "https://en.wikipedia.org/wiki/Baekje_Historic_Areas",
+      "https://mom-mom.net/travel/places/668df27b9ed4ad131da4e9bb",
+      "https://www.ktriptips.com/kor/culture/130062"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-24"
+  },
+  {
+    "id": "seoul-jeonju-hanok-village-day-trip",
+    "kind": "place",
+    "title": "Jeonju Hanok Village day trip",
+    "title_local": "전주한옥마을",
+    "city": "seoul",
+    "area": "Jeonju, Jeollabuk-do (day trip)",
+    "lat": 35.81566,
+    "lon": 127.1498,
+    "tags": [
+      "day-trip",
+      "culture",
+      "food",
+      "photography"
+    ],
+    "summary": "A big district of traditional hanok houses around Gyeonggijeon, the shrine and royal portrait museum of the Joseon dynasty's founder, made for slow street photography.",
+    "do": "Arrive early and shoot the empty lanes and tiled rooflines, then see Gyeonggijeon's grounds and royal portrait museum before the village fills up.",
+    "tips": "Drive: about 2 h 3 min and 157 km each way from Pyeongtaek (OSRM estimate with no traffic). Gyeonggijeon: ₩3,000 adults, 09:00-18:00 from November to February (last entry 17:00). The village streets are free; go early for empty lanes.",
+    "price": "Village free; Gyeonggijeon ₩3,000",
+    "url": null,
+    "booking_url": null,
+    "hours": "Gyeonggijeon 09:00-18:00 (Nov-Feb, last entry 17:00)",
+    "duration_min": 480,
+    "best_time": "morning",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://travelmapjourney.com/jeonju-gyeonggijeon-construction-visit-guide/",
+      "https://train.asamaru.net/시간표/지제역-수서평택고속선/출발/전주역-전라선-고속철도/도착/",
+      "https://train.asamaru.net/시간표/전주역-전라선-고속철도/출발/지제역-수서평택고속선/도착/",
+      "https://khan.co.kr/article/202610170600121"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-24"
+  },
+  {
+    "id": "seoul-seosan-haemieupseong-day-trip",
+    "kind": "place",
+    "title": "Haemieupseong walled town (Seosan)",
+    "title_local": "서산 해미읍성",
+    "city": "seoul",
+    "area": "Seosan, Chungcheongnam-do (day trip)",
+    "lat": 36.71317,
+    "lon": 126.54909,
+    "tags": [
+      "day-trip",
+      "culture",
+      "photography",
+      "free"
+    ],
+    "summary": "A Joseon-era walled town whose complete ring of stone walls encloses a big lawn, a traditional tavern, archery and folk games. It is free, open until 19:00 even in winter and lit at night, so an hour's drive west gets you a relaxed afternoon, a sunset and a night shoot of the walls.",
+    "do": "Join a free guided tour from the office by lot 1 and shoot 10 arrows at the archery range, then stay for sunset and shoot the lit walls before the 19:00 close.",
+    "tips": "Free entry and free parking (lots 1 to 3 beside the walls). November to February hours are 06:00-19:00, so you can shoot the lit walls after sunset before closing. Free guided tours run 10:00-17:00 from the tourist office by lot 1; traditional archery is ₩4,000 for 10 arrows. No reservations needed. About 1 h 2 min by car from Pyeongtaek (74 km, OSRM estimate with no traffic).",
+    "price": "Free",
+    "url": null,
+    "booking_url": null,
+    "hours": "06:00-19:00 (Nov-Feb), open every day",
+    "duration_min": 180,
+    "best_time": "sunset",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://mom-mom.net/travel/places/67abfacc36e7625ec2dccd15"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-24"
+  }
+]

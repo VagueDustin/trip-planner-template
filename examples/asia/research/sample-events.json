@@ -1,0 +1,141 @@
+[
+  {
+    "id": "tokyo-example-autumn-night-market",
+    "kind": "event",
+    "title_local": null,
+    "tips": "A sample event: nothing really happens here on these dates.",
+    "price": "Free",
+    "url": null,
+    "booking_url": null,
+    "hours": null,
+    "booking": "walk-in",
+    "sources": [],
+    "confidence": "unverified",
+    "checked": "2026-11-22",
+    "title": "Example: autumn night market (made up)",
+    "city": "tokyo",
+    "area": "Yoyogi Park",
+    "lat": 35.671975,
+    "lon": 139.697685,
+    "tags": [
+      "festival",
+      "food"
+    ],
+    "summary": "A made-up week-long market, here to show how an event that runs over several days looks on the timeline, in Explore and on the map.",
+    "duration_min": 90,
+    "best_time": "evening",
+    "dates": [
+      {
+        "date": "2027-10-30",
+        "end_date": "2027-11-07",
+        "start": "11:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "tokyo-example-rooftop-concert",
+    "kind": "event",
+    "title_local": null,
+    "tips": "A sample event: nothing really happens here on these dates.",
+    "price": "¥3,000",
+    "url": null,
+    "booking_url": null,
+    "hours": null,
+    "booking": "recommended",
+    "sources": [],
+    "confidence": "unverified",
+    "checked": "2026-11-22",
+    "title": "Example: rooftop concert (made up)",
+    "city": "tokyo",
+    "area": "Shibuya",
+    "lat": 35.65806,
+    "lon": 139.70139,
+    "tags": [
+      "nightlife"
+    ],
+    "summary": "A made-up one-night concert, here to show an event with a fixed start time: the planner puts it on its own evening.",
+    "duration_min": 90,
+    "best_time": "evening",
+    "dates": [
+      {
+        "date": "2027-11-05",
+        "start": "19:00",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "osaka-example-castle-light-up",
+    "kind": "event",
+    "title_local": null,
+    "tips": "A sample event: nothing really happens here on these dates.",
+    "price": "Free",
+    "url": null,
+    "booking_url": null,
+    "hours": null,
+    "booking": "walk-in",
+    "sources": [],
+    "confidence": "unverified",
+    "checked": "2026-11-22",
+    "title": "Example: castle park light-up (made up)",
+    "city": "osaka",
+    "area": "Osaka Castle Park",
+    "lat": 34.6857368,
+    "lon": 135.5241532,
+    "tags": [
+      "photography",
+      "free"
+    ],
+    "summary": "A made-up evening illumination, here to show an event that repeats on a few separate dates.",
+    "duration_min": 90,
+    "best_time": "night",
+    "dates": [
+      {
+        "date": "2027-11-11",
+        "start": "17:30",
+        "end": "21:00"
+      },
+      {
+        "date": "2027-11-12",
+        "start": "17:30",
+        "end": "21:00"
+      }
+    ]
+  },
+  {
+    "id": "seoul-example-lantern-walk",
+    "kind": "event",
+    "title_local": null,
+    "tips": "A sample event: nothing really happens here on these dates.",
+    "price": "Free",
+    "url": null,
+    "booking_url": null,
+    "hours": null,
+    "booking": "walk-in",
+    "sources": [],
+    "confidence": "unverified",
+    "checked": "2026-11-22",
+    "title": "Example: lantern walk (made up)",
+    "city": "seoul",
+    "area": "Cheonggyecheon",
+    "lat": 37.5691,
+    "lon": 126.9787,
+    "tags": [
+      "festival",
+      "photography",
+      "free"
+    ],
+    "summary": "A made-up week of lanterns along the stream, here to show an all-day event with no set hours, and the calendar export.",
+    "duration_min": 90,
+    "best_time": "night",
+    "dates": [
+      {
+        "date": "2027-11-14",
+        "end_date": "2027-11-20",
+        "start": null,
+        "end": null
+      }
+    ]
+  }
+]

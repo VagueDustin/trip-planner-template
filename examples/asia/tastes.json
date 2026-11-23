@@ -1,0 +1,55 @@
+{
+  "tags": {
+    "anime": { "label": "Anime", "color": "#e85d9a", "weight": 3 },
+    "games": { "label": "Games", "color": "#8b6cf0", "weight": 3 },
+    "themed-bar": { "label": "Themed bars", "color": "#d9466f", "weight": 3 },
+    "photography": { "label": "Photo", "color": "#3fa7d6", "weight": 2.5 },
+    "culture-exchange": { "label": "Meet locals", "color": "#f0a23b", "weight": 2.5 },
+    "nature": { "label": "Nature", "color": "#3fae6a", "weight": 2 },
+    "hiking": { "label": "Hiking", "color": "#2f8f4e", "weight": 2 },
+    "festival": { "label": "Festival", "color": "#f06a3b", "weight": 1.5 },
+    "nightlife": { "label": "Nightlife", "color": "#b04ad9", "weight": 1.5 },
+    "culture": { "label": "Culture", "color": "#c98a3e", "weight": 1.5 },
+    "food": { "label": "Food", "color": "#e07b39", "weight": 1 },
+    "ramen": { "label": "Ramen", "color": "#d0612a", "weight": 3 },
+    "sushi": { "label": "Sushi", "color": "#e0565b", "weight": 3 },
+    "day-trip": { "label": "Day trip", "color": "#4a9d8f", "weight": 0.5 },
+    "rainy-day": { "label": "Rainy day", "color": "#5d7fa8", "weight": 0 },
+    "free": { "label": "Free", "color": "#6b9e3a", "weight": 0.3 },
+    "shopping": { "label": "Shopping", "color": "#7a8ca3", "weight": 0.5, "chip": false }
+  },
+
+  "favourite": {
+    "label": "Arknights",
+    "pattern": "arknights|endfield|アークナイツ|エンドフィールド|명일방주|엔드필드"
+  },
+
+  "quickFilter": {
+    "label": "Collabs and fandom",
+    "tags": ["anime", "games"],
+    "words": "collab\\w*|pop-?ups?|arknights|endfield|hypergryph|cosplay|vtubers?|hololive|anisong"
+  },
+
+  "assistant": {
+    "trip": [
+      "Tokyo is the main stay; day trips from Tokyo are fine. Home is Seattle.",
+      "Oahu: Alex is solo with a rental car, on a photography road trip around the island: sunrise and sunset spots matter, and driving times, parking and car break-ins are worth mentioning.",
+      "Tokyo: the four (Alex, Sam, Jordan and Riley) share an apartment, the Example Ginza Apartment, Oct 30 to Nov 9; Jordan and Riley leave it on Nov 8.",
+      "Kyoto and Osaka: four nights (Nov 9 to 13) at Example Kyoto Apartment, an apartment booked for all four. The Osaka days are by train from Kyoto, about 45 minutes each way, so the last train back matters. Only teamLab in Kyoto and Osaka Castle are firm plans.",
+      "Korea: Alex stays with Sam in Pyeongtaek, about 60 km south of Seoul; Sam has a car. A Seoul day means about 1 to 1.5 hours each way (Line 1 or SRT from Pyeongtaek-Jije, or driving), and the last train back leaves well before Seoul's own last trains. The app's ideas are filed under Seoul but cover all of Korea; places near Pyeongtaek (Suwon, Osan, Anseong, Asan, Yongin) are easy with the car."
+    ],
+    "people": [
+      "Alex owns the app and the group plan.",
+      "Sam lives in Korea. Sam flies from Korea to Haneda, landing a few hours before Alex on Oct 30, and is with Alex every day from then on: Tokyo, Kyoto and Osaka, then Korea (Sam's own flight there on Nov 13 isn't in the app yet), where Alex stays at Sam's place.",
+      "Jordan and Riley are with the group in Tokyo from Oct 30, go to Mt. Fuji on Nov 8, rejoin in Kyoto (the Kyoto apartment is booked for four) and stay in Japan longer than Alex; they don't go to Korea. Their flights and any hotel after Nov 13 are still to come, so the app may not know their last days yet."
+    ],
+    "about": [
+      "Alex has no fixed plans and is happy to wander. Alex loves anime, games (video, arcade, retro, board), photography, nature and hiking, culture exchange (talking with locals, language exchange), and themed or concept bars and cafes, and speaks very little Japanese or Korean. Alex isn't interested in swimming or water sports; beaches are for photos. Alcohol isn't a focus: never suggest bars on solo days (Honolulu); with the group, themed and concept spots are about the theme and the people, not the drinks. Don't skip famous places Alex may have seen before; the app marks repeats.",
+      "Food: the top tonkotsu ramen shops and sushi are favorites, often but not at every meal. Plenty of local Japanese (and in Korea, Korean) restaurants every day: family-run places, izakaya, shokudo, markets. No big chains, unless the chain is a local staple found only in Japan or Korea.",
+      "Nights out: keep them varied. One kind of concept bar is for one or two nights of the trip, not several; mix in izakaya, live music, karaoke, arcades, jazz or listening bars and views."
+    ],
+    "notes": [
+      "Safety, briefly and only when relevant: in Kabukicho, Roppongi and other nightlife areas, never follow street touts or \"catch\" staff into a bar, check prices before ordering, keep your drink in sight, and leave if a bill looks wrong."
+    ]
+  }
+}

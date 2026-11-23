@@ -1,0 +1,233 @@
+[
+  {
+    "id": "kyoto-iwatayama-monkey-park",
+    "kind": "place",
+    "title": "Iwatayama Monkey Park",
+    "title_local": "嵐山モンキーパークいわたやま",
+    "city": "kyoto",
+    "area": "Arashiyama",
+    "lat": 35.00911,
+    "lon": 135.67494,
+    "tags": [
+      "nature",
+      "photography",
+      "hiking"
+    ],
+    "summary": "A hillside reserve where wild Japanese macaques roam free around you, with a view over Kyoto from the top. A short uphill hike and a very different kind of photo day from temples.",
+    "tips": "Entry 09:00-16:00, with the summit open to 16:30, per the park's own site. 800 yen for 16 and over, cash only. Enter within 15 minutes of buying your ticket. The entrance is on the south bank of the Katsura River, about 20 m upstream from Togetsukyo Bridge, inside the grounds of Ichitani Munakata Shrine. Use the http address of the site, because its https certificate has expired.",
+    "do": "Climb to the top terrace and shoot the macaques at 70-200mm with Kyoto spread out behind them. Keep your food away and give the monkeys room.",
+    "price": "800 yen, cash only",
+    "url": "http://www.monkeypark.jp/",
+    "booking_url": null,
+    "hours": "09:00-16:30 (last entry 16:00), irregular closures, closed in heavy rain or snow",
+    "duration_min": 90,
+    "best_time": "morning",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "http://www.monkeypark.jp/",
+      "https://www.japan-guide.com/e/e3912.html",
+      "https://ja.wikipedia.org/wiki/嵐山モンキーパークいわたやま"
+    ],
+    "confidence": "verified",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-kitano-momijien",
+    "kind": "place",
+    "title": "Kitano Tenmangu Momiji-en",
+    "title_local": "北野天満宮 史跡御土居もみじ苑",
+    "city": "kyoto",
+    "area": "Kitano",
+    "lat": 35.03111,
+    "lon": 135.73528,
+    "tags": [
+      "nature",
+      "photography",
+      "culture"
+    ],
+    "summary": "An old earthen rampart covered in maples at a historic Tenjin shrine, with a stream at the bottom.",
+    "tips": "Adults 1,500 yen. Pair it with Kinkaku-ji, which is close.",
+    "do": "Walk the rampart path and shoot the stream with the small red bridge from below at 35-50mm, looking for whatever maples have turned.",
+    "price": "1,500 yen",
+    "url": "https://kitanotenmangu.or.jp/",
+    "booking_url": null,
+    "hours": "09:00-16:00 (last entry 15:40)",
+    "duration_min": 60,
+    "best_time": "afternoon",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://kitanotenmangu.or.jp/",
+      "https://en.wikipedia.org/wiki/Kitano_Tenmang%C5%AB"
+    ],
+    "confidence": "verified",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-ohara-sanzen-in",
+    "kind": "place",
+    "title": "Ohara and Sanzen-in",
+    "title_local": "大原 三千院",
+    "city": "kyoto",
+    "area": "Ohara",
+    "lat": 35.11982,
+    "lon": 135.83442,
+    "tags": [
+      "nature",
+      "photography",
+      "culture"
+    ],
+    "summary": "A rural valley north of the city with moss gardens and small stone Jizo statues. Being higher up, it turns earlier than the city and is calm compared with central Kyoto.",
+    "tips": "Sanzen-in 08:45-16:45 in November, 700 yen, open daily. Fastest route: Karasuma subway to Kokusaikaikan, then Kyoto Bus 19 to Ohara, about 40 minutes in total. Kyoto Bus 17 runs direct from Kyoto Station in about 60 minutes. Hosen-in nearby is 900 yen including tea and a sweet, 09:00-17:00 with last entry 16:30.",
+    "do": "Walk the moss garden at Yusei-en and get low at 50-85mm for the small Jizo statues in the moss. Then cross to Hosen-in for tea looking at its old pine framed in the open room.",
+    "price": "700 yen",
+    "url": "https://www.sanzenin.or.jp/",
+    "booking_url": null,
+    "hours": "08:45-16:45",
+    "duration_min": 180,
+    "best_time": "morning",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://www.sanzenin.or.jp/",
+      "https://www.sanzenin.or.jp/guide/info/",
+      "https://www.japan-guide.com/e/e3932.html",
+      "https://selfguidejapan.com/blog/kyoto-autumn-leaves-2026",
+      "https://ja.wikipedia.org/wiki/三千院"
+    ],
+    "confidence": "verified",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-okochi-sanso",
+    "kind": "place",
+    "title": "Okochi Sanso Garden",
+    "title_local": "大河内山荘",
+    "city": "kyoto",
+    "area": "Arashiyama",
+    "lat": 35.01727,
+    "lon": 135.66935,
+    "tags": [
+      "nature",
+      "photography",
+      "culture"
+    ],
+    "summary": "The hillside villa and garden of a silent-film star, at the far end of the bamboo grove. It has quiet paths and high views over Arashiyama and the city, and far fewer people than the grove.",
+    "tips": "No official site could be read, so treat the price as likely. It opens after the grove's quiet period ends, so go straight here from the bamboo at 09:00.",
+    "do": "Follow the garden path uphill to the viewpoints and shoot across the Hozu valley at 70-200mm, then frame the tea house roof with whatever maples have started to turn.",
+    "price": "1,000 yen with matcha and a snack",
+    "url": null,
+    "booking_url": null,
+    "hours": "09:00-17:00",
+    "duration_min": 60,
+    "best_time": "morning",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://www.japan-guide.com/e/e3912.html",
+      "https://en.wikipedia.org/wiki/%C5%8Ck%C5%8Dchi_Sans%C5%8D"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-philosophers-path",
+    "kind": "place",
+    "title": "Philosopher's Path",
+    "title_local": "哲学の道",
+    "city": "kyoto",
+    "area": "Higashiyama north",
+    "lat": 35.02513,
+    "lon": 135.79617,
+    "tags": [
+      "nature",
+      "photography",
+      "culture",
+      "free"
+    ],
+    "summary": "A 2 km stone path along a canal between Ginkaku-ji and the Nanzen-ji area, shaded by trees and lined with small temples and cafes. It is the easy connector between your Higashiyama stops.",
+    "tips": "Free and open all day, about 2 km end to end. Honen-in's thatched entrance gate is a short detour and is especially good in autumn. Start at Nanzen-ji and walk north to finish at Ginkaku-ji, or reverse it if you want to end in the Nanzen-ji area.",
+    "do": "Walk it slowly with a 35mm lens and detour up to Honen-in's moss-covered gate. Shoot the canal bends where the trees meet over the water.",
+    "price": "Free",
+    "url": null,
+    "booking_url": null,
+    "hours": "Open all day",
+    "duration_min": 60,
+    "best_time": "morning",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "https://www.japan-guide.com/e/e3906.html",
+      "https://en.wikipedia.org/wiki/Philosopher%27s_Walk"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-ruriko-in",
+    "kind": "place",
+    "title": "Ruriko-in autumn special opening",
+    "title_local": "瑠璃光院",
+    "city": "kyoto",
+    "area": "Yase",
+    "lat": 35.06342,
+    "lon": 135.80861,
+    "tags": [
+      "nature",
+      "photography",
+      "culture"
+    ],
+    "summary": "The famous upstairs study where maples reflect in a polished black table.",
+    "tips": "Adults 2,000 yen. It is a short walk from Yase-Hieizanguchi on the Eizan Line.",
+    "do": "Go upstairs, kneel at the polished table and shoot the reflection at 35-50mm, f/8, from a low angle. Expect mostly green at this date, which still gives a strong reflection.",
+    "price": "2,000 yen",
+    "url": "https://rurikoin.komyoji.com/",
+    "booking_url": null,
+    "hours": "10:00-17:00 (last entry 16:30)",
+    "duration_min": 60,
+    "best_time": "afternoon",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://koyo.walkerplus.com/detail/ar0726e416761/data.html",
+      "https://ja.wikipedia.org/wiki/瑠璃光院"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-takao-jingoji",
+    "kind": "place",
+    "title": "Takao and Jingo-ji",
+    "title_local": "高雄 神護寺",
+    "city": "kyoto",
+    "area": "Takao",
+    "lat": 35.05502,
+    "lon": 135.67087,
+    "tags": [
+      "nature",
+      "hiking",
+      "photography",
+      "culture"
+    ],
+    "summary": "A wooded mountain valley with a temple at the top and steep maple-covered slopes. Its colour usually peaks around mid November, so it is likely your best shot at real autumn colour on this trip.",
+    "tips": "Jingo-ji 09:00-16:00, open every day of the year, 1,000 yen, per the temple's own site. Use its http address, because the https certificate is broken. JR buses leave Kyoto Station every 20-30 minutes and take about 50 minutes, 230 yen one way; Kyoto City Bus 8 from Shijo-Karasuma takes about 45 minutes. Get off at Takao.",
+    "do": "Climb the stone steps through the maples to the temple terrace, then throw clay discs from the edge into the valley for luck and shoot the slopes with a 70-200mm.",
+    "price": "1,000 yen",
+    "url": "http://www.jingoji.or.jp/",
+    "booking_url": null,
+    "hours": "09:00-16:00",
+    "duration_min": 240,
+    "best_time": "morning",
+    "booking": null,
+    "dates": [],
+    "sources": [
+      "http://www.jingoji.or.jp/",
+      "https://www.japan-guide.com/e/e3940.html",
+      "https://en.wikipedia.org/wiki/Jingo-ji"
+    ],
+    "confidence": "verified",
+    "checked": "2026-11-08"
+  }
+]

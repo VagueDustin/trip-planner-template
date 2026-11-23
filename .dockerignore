@@ -1,0 +1,7 @@
+node_modules
+dist
+.venv
+trip/osm
+trip/gps.csv
+.git
+dist-server

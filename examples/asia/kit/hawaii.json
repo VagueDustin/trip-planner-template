@@ -1,0 +1,118 @@
+{
+  "country": "Hawaii",
+  "city": "honolulu",
+  "currency": "USD",
+  "sections": [
+    {
+      "id": "entry",
+      "title": "Arrival",
+      "facts": [
+        {
+          "label": "Agriculture form",
+          "text": "State law requires the plants and animals declaration on every flight from the mainland, XX101 included. File it online (Akamai Arrival) before you fly; ask the crew for a paper form if the online one doesn't work for your flight.",
+          "source": "https://akamaiarrival.hawaii.gov/",
+          "checked": "2026-10-24",
+          "unconfirmed": true
+        },
+        {
+          "label": "Book Diamond Head",
+          "text": "Non-residents need an online reservation (up to 30 days ahead): $5 entry, $10 parking per car. Open 06:00-18:00, last slot 16:00. Arrive within 30 minutes of your slot or you can be turned away.",
+          "source": "https://dlnr.hawaii.gov/dsp/parks/oahu/diamond-head-state-monument/",
+          "checked": "2026-10-24",
+          "urgent": true
+        },
+        {
+          "label": "Book Hanauma Bay",
+          "text": "Entry-only reservations open just 2 days ahead at 07:00 HST and sell out in minutes: Oct 25 for Wed Oct 27, Oct 26 for Thu Oct 28. $25 (plus a 2.35% fee), parking $3 cash. Closed Mon and Tue; entry 06:45-13:30.",
+          "source": "https://www.honolulu.gov/parks-hbay/home.html",
+          "checked": "2026-10-24",
+          "urgent": true
+        }
+      ]
+    },
+    {
+      "id": "transit",
+      "title": "Getting around",
+      "facts": [
+        {
+          "label": "Your rental car",
+          "text": "Pick up Wed Oct 27 from 11:00 at the HNL rental car center; return it there Fri Oct 29 by 09:00, which leaving the hotel at 08:30 makes. Prepaid, and cancelling may cost a fee. The confirmation number is in your booking email. Keep camera gear in the trunk or with you, never in view.",
+          "source": "https://airports.hawaii.gov/hnl/",
+          "checked": "2026-10-26"
+        },
+        {
+          "label": "Rental car insurance",
+          "text": "Check whether your credit card covers rental cars before you pay for the rental company's CDW/LDW: many travel cards cover theft and collision damage when you pay for the whole rental with them. That is not liability cover, which comes from your own auto policy. Film the car at pickup and return. Don't drive past the end of the pavement at Ka'ena Point.",
+          "source": "https://airports.hawaii.gov/hnl/",
+          "checked": "2026-10-24"
+        },
+        {
+          "label": "Driving times and parking",
+          "text": "Airport to Haleiwa 45 min to 1 h 10; Waikiki to the airport 15-25 min. The weekday morning rush (06:00-08:30) adds 30-60 min on H-1, so leave early on Oct 29. Waikiki hotels charge about $40-65 a night to park; state lookouts (Pali, Tantalus) charge non-residents $7.",
+          "source": "https://www.hawaii-guide.com/oahu/oahu-driving-times",
+          "checked": "2026-10-24"
+        },
+        {
+          "label": "TheBus and Skyline",
+          "text": "HOLO card ($2) or cash. 2-hour pass $3.00 (cash $3.25 per boarding), 24-hour pass $7.50 from first tap, 3-day pass $20. Fares since July 1, 2026.",
+          "source": "https://www.thebus.org/Fare/TheBusFares20260701.asp",
+          "checked": "2026-10-24"
+        },
+        {
+          "label": "Airport to Waikiki",
+          "text": "TheBus stops on the 2nd-level center median, but bags must fit on your lap or under the seat (about 22 x 14 x 9 in). With a full suitcase take a taxi from the center median by baggage claim, or a rideshare.",
+          "source": "https://www.thebus.org/howtoride/RulesReg.asp",
+          "checked": "2026-10-23"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Money",
+      "facts": [
+        {
+          "label": "Tipping",
+          "text": "18-20% of the pre-tax total at sit-down restaurants and bars.",
+          "source": "https://www.hawaii-guide.com/blog/tipping-in-hawaii-visitor-guide",
+          "checked": "2026-10-23"
+        },
+        {
+          "label": "Tax on receipts",
+          "text": "Hawaii has no sales tax but shops pass on the General Excise Tax: about 4.712% on Oahu receipts.",
+          "source": "https://www.grassrootinstitute.org/2023/02/what-is-hawaiis-general-excise-tax/",
+          "checked": "2026-10-23"
+        }
+      ]
+    },
+    {
+      "id": "emergency",
+      "title": "Emergency and safety",
+      "facts": [
+        {
+          "label": "Emergency 911",
+          "text": "Police, fire, ambulance and ocean rescue. For trouble in the water, ask for a lifeguard.",
+          "source": "https://www.honolulu.gov/hosd/prepare-for-ocean-emergencies/",
+          "checked": "2026-10-23"
+        },
+        {
+          "label": "Ocean",
+          "text": "Swim at beaches with a lifeguard tower and ask the guards about conditions. Don't turn your back on the ocean and stay off wet rocks and ledges.",
+          "source": "https://oceansafety.hawaii.gov/safety-in-the-ocean/",
+          "checked": "2026-10-23"
+        },
+        {
+          "label": "Sunscreen",
+          "text": "Hawaii bans selling sunscreen with oxybenzone or octinoxate. Bring or buy mineral (zinc or titanium) sunscreen.",
+          "source": "https://www.hawaii-guide.com/blog/hawaii-new-reef-safe-sunscreen-law",
+          "checked": "2026-10-23"
+        },
+        {
+          "label": "Wildlife",
+          "text": "Stay at least 10 ft from sea turtles and 50 ft from monk seals, on land and in the water. Touching or harassing them is illegal.",
+          "source": "https://fisheries.noaa.gov/pacific-islands/marine-life-viewing-guidelines/viewing-marine-wildlife-hawaii",
+          "checked": "2026-10-23"
+        }
+      ]
+    }
+  ]
+}

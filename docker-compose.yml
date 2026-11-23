@@ -1,0 +1,18 @@
+services:
+  trip:
+    build: .
+    ports:
+      - "8088:8080"
+    volumes:
+      - trip-data:/data # users, sessions, the shared plan, the assistant key and its spend record
+    environment:
+      # The assistant's key is set with: docker compose exec trip node server/users.mjs assistant-key
+      # Caps in USD (see README, Assistant); a total of 0 turns the assistant off.
+      ASSISTANT_TOTAL_USD: "180"
+      ASSISTANT_OWNER_DAY_USD: "15"
+      ASSISTANT_VIEWER_DAY_USD: "3"
+    restart: unless-stopped
+    init: true
+
+volumes:
+  trip-data:

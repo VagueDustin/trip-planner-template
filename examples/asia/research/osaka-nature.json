@@ -1,0 +1,70 @@
+[
+  {
+    "id": "osaka-kobe-nunobiki-ropeway",
+    "kind": "place",
+    "title": "Kobe Nunobiki Ropeway, Herb Gardens and Falls",
+    "title_local": "神戸布引ハーブ園 / 布引の滝",
+    "city": "osaka",
+    "area": "Kobe",
+    "lat": 34.709722,
+    "lon": 135.193889,
+    "tags": [
+      "nature",
+      "photography",
+      "day-trip"
+    ],
+    "summary": "A short ropeway right above Shin-Kobe Station to hillside herb gardens and the Nunobiki waterfalls, with a view over the city and harbour. A compact half-day Kobe option, and the old foreign houses of Kitano are close by.",
+    "tips": "Fares are on a separate page and not listed here, so check before you go. Online tickets are recommended to skip the bottom-station 4th-floor counter. The Sky Bar at The Veranda Kobe closes in strong wind or rain.",
+    "do": "Ride up around 15:30, walk the gardens, then shoot the city and harbour from the top as the light drops (sunset about 16:55). Add Kitano-cho's old houses only if you left early.",
+    "price": null,
+    "url": "https://www.kobeherb.com/en/",
+    "booking_url": null,
+    "hours": "Ropeway 09:30-20:15 up, last down 21:00; Herb Gardens 10:00-20:30 (last admission 17:00)",
+    "duration_min": 180,
+    "best_time": "afternoon",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.kobeherb.com/en/",
+      "https://en.wikipedia.org/wiki/Nunobiki_Falls",
+      "https://en.wikipedia.org/wiki/Kitano-chō"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "osaka-nishinomaru-garden",
+    "kind": "place",
+    "title": "Nishinomaru Garden at Osaka Castle",
+    "title_local": "大阪城西の丸庭園",
+    "city": "osaka",
+    "area": "Osaka Castle",
+    "lat": 34.6857368,
+    "lon": 135.5241532,
+    "tags": [
+      "nature",
+      "photography",
+      "culture"
+    ],
+    "summary": "The lawn west of the keep with the view you see on every postcard: the tower rising over the inner moat with cherry trees in front. A short, cheap add-on that makes the castle day feel complete.",
+    "tips": "Be at the gate by 15:45. Junior high and younger are free. The pin marks the garden's ticket gate.",
+    "do": "Walk the lawn to the inner-moat edge and shoot the keep across the water at 35-70mm with the lawn and cherry trees in front. Late afternoon, around 15:00, gives you side light on the white walls.",
+    "price": "¥300 adults",
+    "url": "https://osaka-info.jp/en/spot/osaka-castle-nishinomaru-garden/",
+    "booking_url": null,
+    "hours": "09:00-16:30 (last entry 16:00), closed Mondays",
+    "duration_min": 45,
+    "best_time": "afternoon",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.osakacastle.net/news/detail.html?id=271",
+      "https://www.openstreetmap.org/way/405236739",
+      "https://osaka-info.jp/en/spot/osaka-castle-nishinomaru-garden/",
+      "https://explore.osaka/things-to-do/osaka-castle/markdown/",
+      "https://metronine.osaka/en/article_tour/20201211-events-osaka-castle-illuminage/"
+    ],
+    "confidence": "likely",
+    "checked": "2026-11-08"
+  }
+]

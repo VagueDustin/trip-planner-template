@@ -1,0 +1,68 @@
+[
+  {
+    "id": "kyoto-maidream-cute-a",
+    "kind": "place",
+    "title": "Maidream Cute-A (Kiyamachi maid cafe)",
+    "title_local": "メイドリームCute-A 京都",
+    "city": "kyoto",
+    "area": "Kiyamachi",
+    "lat": null,
+    "lon": null,
+    "tags": [
+      "themed-bar",
+      "nightlife",
+      "anime"
+    ],
+    "theme": "maid-cafe",
+    "summary": "A real maid cafe and bar in Kiyamachi aimed at 2D and 2.5D fans, with karaoke and irregular show times. Yes, Kyoto has them, mostly clustered between Sanjo and Shijo along the Kiyamachi canal.",
+    "tips": "Open 17:00-01:00. A 60-minute set is ¥4,800 until 21:00, then ¥6,000 after 21:00 for men; women pay ¥4,800 all night. Tax and service are included. Add all-you-can-drink for ¥1,200. A new-customer deal of ¥2,800 until 21:00 is listed. Shows are irregular even though the headline says daily. The site does not mention English support, so bring a translation app. Address: 2F, Kyoto Golden Bldg, 175 Zaimokucho. Phone 075-211-6612.",
+    "do": "Go before 21:00 to get the cheaper set, ask the shop what the first-visit deal is, order a drink and try the karaoke if the room is free.",
+    "price": "¥4,800 per 60-minute set (¥6,000 men after 21:00)",
+    "url": "https://www.maidream-cute-a.com/",
+    "booking_url": null,
+    "hours": "17:00-01:00, closed Wednesdays",
+    "duration_min": 75,
+    "best_time": "evening",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://www.maidream-cute-a.com/",
+      "https://shop.caferun.jp/column/32"
+    ],
+    "confidence": "verified",
+    "checked": "2026-11-08"
+  },
+  {
+    "id": "kyoto-succubus-night-bar-yotogi",
+    "kind": "place",
+    "title": "Succubus Night Bar Yotogi (Kiyamachi)",
+    "title_local": "Succubus Night Bar 夜伽 京都木屋町店",
+    "city": "kyoto",
+    "area": "Kiyamachi",
+    "lat": null,
+    "lon": null,
+    "tags": [
+      "themed-bar",
+      "nightlife",
+      "culture-exchange"
+    ],
+    "theme": "succubus",
+    "summary": "Kyoto's own succubus concept bar: a neon demon-themed room on the 5th floor in Kiyamachi, with an English menu and staff who are happy to chat through a translation app.",
+    "tips": "Open daily 17:00-01:00, walk-ins welcome; book by X or Instagram DM (@succubus_kyoto) in English or phone 075-708-3599 if you want a table for four. 20 and over only, with photo ID, so bring your passport. New-customer plan is ¥4,000 for 60 minutes of all-you-can-drink, with no tax or service charge on top; a shisha is +¥3,000 and shared by up to 2. Nicotine-free flavours exist. You may photograph the room, neon and drinks, but not the cast with your phone; pay for a cheki with a succubus instead. Address: 5F, THE CITY Kiyamachi 1, 221 Nabeyacho, 5 minutes from Keihan Sanjo Station. Check their social pages for schedule changes. Coordinates were not available.",
+    "do": "Take the ¥4,000 first-visit hour, skip the shisha unless you want it, order a cheki and use a translation app to ask the cast about their demon character back stories.",
+    "price": "¥4,000 for 60 minutes; shisha +¥3,000",
+    "url": "http://succubus.tokyo/lp/yotogi-kiyamachi-shisha-en/",
+    "booking_url": null,
+    "hours": "17:00-01:00, no regular closing day",
+    "duration_min": 75,
+    "best_time": "night",
+    "booking": "recommended",
+    "dates": [],
+    "sources": [
+      "http://succubus.tokyo/lp/yotogi-kiyamachi-shisha-en/",
+      "https://con-ca.jp/kyoto/a_871/"
+    ],
+    "confidence": "verified",
+    "checked": "2026-11-08"
+  }
+]

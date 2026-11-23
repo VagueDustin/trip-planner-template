@@ -1,0 +1,35 @@
+[
+  {
+    "id": "honolulu-ala-moana-center",
+    "kind": "place",
+    "title": "Ala Moana Center (POP MART, Japanese food hall)",
+    "title_local": null,
+    "city": "honolulu",
+    "area": "Ala Moana",
+    "lat": 21.291111,
+    "lon": -157.843611,
+    "tags": [
+      "shopping",
+      "anime",
+      "rainy-day",
+      "food"
+    ],
+    "summary": "Hawaii's biggest mall. Anime-adjacent picks: Hawaii's first POP MART (designer figures and blind boxes, Level 3 Ewa Wing). The old Shirokiya Japan Village Walk has closed, so expect a lot less anime than Tokyo.",
+    "do": "Head to POP MART on Level 3 of the Ewa Wing for blind boxes and designer figures, then eat at the Japanese-style food court and save the big anime shopping for Tokyo.",
+    "tips": "Save real anime shopping for Tokyo three days later. Good spot for a rainy hour or a Japanese-style food court lunch.",
+    "price": "Free entry",
+    "url": "https://www.alamoanacenter.com/",
+    "booking_url": null,
+    "hours": "About 10:00-20:00",
+    "duration_min": 90,
+    "best_time": "afternoon",
+    "booking": "walk-in",
+    "dates": [],
+    "sources": [
+      "https://retailboss.co/pop-mart-opens-a-new-collectibles-destination-at-ala-moana-center/",
+      "https://en.wikipedia.org/wiki/Ala_Moana_Center"
+    ],
+    "confidence": "likely",
+    "checked": "2026-10-23"
+  }
+]

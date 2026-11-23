@@ -1,0 +1,7 @@
+/* The key to the day's lines (components/DayLegs.tsx): under the day map, and over the Map tab's bottom corner. */
+.legs-key { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 6px 2px 0; padding: 0; list-style: none; color: var(--fg2); font-size: .75rem; line-height: 1.5; }
+.legs-key li { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.legs-key i { flex: none; width: 16px; height: 4px; border-radius: 2px; background: var(--c); }
+.legs-key i.walk { height: 3px; border-radius: 0; background: repeating-linear-gradient(90deg, var(--c) 0 5px, transparent 5px 8px); }
+.mapwrap .legs-key { align-self: flex-start; margin: 0; padding: 4px 10px; border-radius: var(--radius-sm); background: var(--glass); box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); color: var(--fg); pointer-events: none; }

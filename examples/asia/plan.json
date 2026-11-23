@@ -1,0 +1,390 @@
+{
+ "picks": [
+  {
+   "date": "2027-10-27",
+   "id": "honolulu-haleiwa-matsumoto-shave-ice",
+   "start": "12:45",
+   "end": "13:45",
+   "meal": "lunch",
+   "note": "Straight from the airport, about 50 min up H-2"
+  },
+  {
+   "date": "2027-10-27",
+   "id": "honolulu-laniakea-turtles",
+   "start": "13:55",
+   "end": "14:25"
+  },
+  {
+   "date": "2027-10-27",
+   "id": "honolulu-waimea-bay",
+   "start": "14:40",
+   "end": "15:05"
+  },
+  {
+   "date": "2027-10-27",
+   "id": "honolulu-ehukai-pipeline-surf",
+   "start": "15:15",
+   "end": "15:40",
+   "note": "Then about 1 h back to Waikiki via H-2"
+  },
+  {
+   "date": "2027-10-27",
+   "id": "honolulu-puu-ualakaa-sunset",
+   "start": "17:25",
+   "end": "18:35",
+   "note": "Sunset 5:58, city lights until about 6:20; the gate locks at 6:45"
+  },
+  {
+   "date": "2027-10-28",
+   "id": "honolulu-lanikai-pillbox",
+   "start": "05:45",
+   "end": "07:30",
+   "note": "Leave Waikiki by 5:10 and park at Kailua Beach Park; then Lanikai Beach, and breakfast in Kailua before Byodo-In"
+  },
+  {
+   "date": "2027-10-28",
+   "id": "honolulu-byodo-in-temple",
+   "start": "08:30",
+   "end": "09:30",
+   "note": "At opening, before the crowds"
+  },
+  {
+   "date": "2027-10-28",
+   "id": "honolulu-kualoa-mokolii",
+   "start": "09:50",
+   "end": "10:30"
+  },
+  {
+   "date": "2027-10-28",
+   "id": "honolulu-kahana-bay-crouching-lion",
+   "start": "10:45",
+   "end": "11:30"
+  },
+  {
+   "date": "2027-10-28",
+   "id": "honolulu-laie-point",
+   "start": "11:50",
+   "end": "12:10"
+  },
+  {
+   "date": "2027-10-28",
+   "id": "honolulu-kahuku-giovannis-shrimp",
+   "start": "12:25",
+   "end": "13:10",
+   "meal": "lunch",
+   "note": "Then about 1 h back to Waikiki to rest"
+  },
+  {
+   "date": "2027-10-28",
+   "id": "honolulu-kakaako-murals-salt",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "date": "2027-10-28",
+   "id": "honolulu-magic-island-skyline",
+   "start": "17:10",
+   "end": "18:20",
+   "note": "Sunset 5:57, then turn around for the skyline at blue hour"
+  },
+  {
+   "date": "2027-10-29",
+   "id": "honolulu-nuuanu-pali-lookout",
+   "start": "06:10",
+   "end": "07:00",
+   "note": "Sunrise 6:33 over the windward cliffs, 15 min from the hotel"
+  },
+  {
+   "date": "2027-11-09",
+   "id": "kyoto-ride-nozomi-to-kyoto",
+   "start": "10:15",
+   "end": "13:00",
+   "note": "Leaves at 10:48 from platform 19. Check out of the Ginza apartment at 10:00 and be at Tokyo Station by 10:15"
+  },
+  {
+   "date": "2027-11-09",
+   "id": "kyoto-teamlab-biovortex",
+   "start": "17:00",
+   "end": "20:00",
+   "note": "Locked in. Buy timed tickets now for a 5 PM entry; slots can sell out. Open until 9, last entry 7:30"
+  },
+  {
+   "date": "2027-11-11",
+   "id": "osaka-castle-main-tower",
+   "start": "10:00",
+   "end": "11:30",
+   "note": "Locked in. Open 9 to 6, last entry 5:30; buy tickets ahead on the official site to skip the line"
+  }
+ ],
+ "pace": {
+  "2027-10-28": "chill"
+ },
+ "leftOut": [
+  "kyoto-nara-day-trip",
+  "kyoto-uji-byodo-in",
+  "kyoto-takao-jingoji",
+  "kyoto-ohara-sanzen-in",
+  "osaka-himeji-castle-day-trip",
+  "osaka-kobe-nunobiki-ropeway",
+  "osaka-koyasan-day-trip",
+  "osaka-usj-super-nintendo-world",
+  "osaka-food-tachizushi-shioya",
+  "kyoto-daimonji-hike",
+  "osaka-food-kinryu-dotonbori",
+  "osaka-animate-nipponbashi",
+  "osaka-jungle-nipponbashi",
+  "osaka-super-potato-retro-kan",
+  "osaka-nipponbashi-card-shop-crawl"
+ ],
+ "checkIn": {
+  "xx101": {
+   "hours": 24,
+   "url": "https://example.com/",
+   "where": "the airline's app or site: add your passport details first"
+  },
+  "xx202": {
+   "hours": 24,
+   "url": "https://example.com/",
+   "where": "the airline's app or site: add your passport details first"
+  },
+  "xx303": {
+   "hours": 24,
+   "url": "https://example.com/",
+   "where": "try the airline's app or site, but departures from KIX have needed the airport counter (closes about 3:50 PM)"
+  },
+  "xx404": {
+   "hours": 24,
+   "url": "https://example.com/",
+   "where": "the airline's app or site: add your passport details first"
+  }
+ },
+ "lounges": [
+  {
+   "flight": "xx101",
+   "arrive": "2027-10-27T05:00:00-07:00",
+   "leave": "2027-10-27T06:00:00-07:00",
+   "item": {
+    "id": "lounge-xx101",
+    "kind": "place",
+    "city": "honolulu",
+    "tags": [
+     "lounge"
+    ],
+    "dates": [],
+    "price": "Free with Priority Pass",
+    "confidence": "verified",
+    "checked": "2026-10-26",
+    "flight": "xx101",
+    "title": "The Club at SEA",
+    "area": "SEA, Concourse A",
+    "lat": 47.4435,
+    "lon": -122.3017,
+    "summary": "Priority Pass lounge airside: breakfast, coffee and a bar.",
+    "tips": "Leave the lounge about 20 minutes before boarding.",
+    "hours": "Daily 05:00-23:00",
+    "url": "https://www.theclubairportlounges.com/",
+    "sources": [
+     "https://www.theclubairportlounges.com/"
+    ]
+   }
+  },
+  {
+   "flight": "xx202",
+   "arrive": "2027-10-29T09:45:00-10:00",
+   "leave": "2027-10-29T10:45:00-10:00",
+   "item": {
+    "id": "lounge-xx202",
+    "kind": "place",
+    "city": "honolulu",
+    "tags": [
+     "lounge"
+    ],
+    "dates": [],
+    "price": "Free with Priority Pass",
+    "confidence": "verified",
+    "checked": "2026-10-26",
+    "flight": "xx202",
+    "title": "IASS Hawaii Lounge",
+    "area": "HNL Terminal 2, Garden Court",
+    "lat": 21.3327,
+    "lon": -157.9198,
+    "summary": "The only Priority Pass lounge in Terminal 2: seats, wifi and drinks, but little or no food, so eat before.",
+    "tips": "Show the Priority Pass app's QR code. Hawaiian's Premier Club near gate A18 also takes Priority Pass, about 15 minutes' walk airside.",
+    "hours": "Daily 07:30-18:00",
+    "url": "https://layoverindex.com/hnl/lounges/",
+    "sources": [
+     "https://layoverindex.com/hnl/lounges/"
+    ]
+   }
+  },
+  {
+   "flight": "xx404",
+   "arrive": "2027-11-20T18:30:00+09:00",
+   "leave": "2027-11-20T20:15:00+09:00",
+   "item": {
+    "id": "lounge-xx404",
+    "kind": "place",
+    "city": "seoul",
+    "tags": [
+     "lounge"
+    ],
+    "dates": [],
+    "price": "Free with Priority Pass",
+    "confidence": "verified",
+    "checked": "2026-10-26",
+    "flight": "xx404",
+    "title": "Matina Lounge (Incheon T2)",
+    "area": "Incheon Terminal 2, 4F, escalator near gate 252",
+    "lat": 37.4692,
+    "lon": 126.4332,
+    "summary": "Priority Pass lounge with a buffet dinner and free beer and wine.",
+    "tips": "Showers may cost extra. If Matina is full, Sky Hub Lounge near gate 247 also takes Priority Pass and is open 24 hours (5-hour cap).",
+    "url": "https://jmv.milesopedia.com/en/salons-aeroport/icn",
+    "sources": [
+     "https://jmv.milesopedia.com/en/salons-aeroport/icn"
+    ]
+   }
+  }
+ ],
+ "hotelStops": [
+  {
+   "item": {
+    "id": "waikiki-hotel-check-in",
+    "kind": "place",
+    "only_dates": true,
+    "city": "honolulu",
+    "lat": 21.2766,
+    "lon": -157.8253,
+    "tags": [
+     "hotel"
+    ],
+    "dates": [
+     {
+      "date": "2027-10-27",
+      "start": "16:50",
+      "end": "17:10"
+     }
+    ],
+    "confidence": "verified",
+    "checked": "2026-10-26",
+    "stay": "Example Waikiki Hotel",
+    "sources": [],
+    "title": "Check in at the hotel",
+    "area": "Hotel lobby",
+    "price": "Prepaid",
+    "summary": "Check in and ask about parking, which is not in the booking.",
+    "tips": "Check-in is from 3 PM.",
+    "url": null
+   }
+  },
+  {
+   "meal": "dinner",
+   "item": {
+    "id": "waikiki-hotel-ramen",
+    "kind": "place",
+    "only_dates": true,
+    "city": "honolulu",
+    "lat": 21.2766,
+    "lon": -157.8253,
+    "tags": [
+     "hotel",
+     "ramen"
+    ],
+    "dates": [
+     {
+      "date": "2027-10-27",
+      "start": "19:00",
+      "end": "20:00"
+     }
+    ],
+    "confidence": "verified",
+    "checked": "2026-10-26",
+    "stay": "Example Waikiki Hotel",
+    "sources": [],
+    "title": "Ramen dinner at the hotel",
+    "area": "Hotel, street level",
+    "price": "$15-25",
+    "summary": "A ramen shop on the ground floor of the hotel: an easy dinner after a long day.",
+    "tips": "Open until 9 PM.",
+    "url": null
+   }
+  },
+  {
+   "meal": "breakfast",
+   "item": {
+    "id": "waikiki-hotel-breakfast-30",
+    "kind": "place",
+    "only_dates": true,
+    "city": "honolulu",
+    "lat": 21.2766,
+    "lon": -157.8253,
+    "tags": [
+     "hotel",
+     "food"
+    ],
+    "dates": [
+     {
+      "date": "2027-10-29",
+      "start": "07:30",
+      "end": "08:15"
+     }
+    ],
+    "confidence": "verified",
+    "checked": "2026-10-26",
+    "stay": "Example Waikiki Hotel",
+    "sources": [],
+    "title": "Hotel breakfast",
+    "area": "Hotel",
+    "price": "Included in the booking",
+    "summary": "Breakfast at the hotel before checking out and returning the rental car.",
+    "tips": "Check out by 11 AM; leave for the airport by 8:30.",
+    "url": null
+   }
+  }
+ ],
+ "rides": [
+  {
+   "id": "kyoto-ride-nozomi-to-kyoto",
+   "kind": "event",
+   "only_dates": true,
+   "city": "kyoto",
+   "tags": [
+    "train"
+   ],
+   "dates": [
+    {
+     "date": "2027-11-09",
+     "start": "10:15",
+     "end": "13:00"
+    }
+   ],
+   "booking": "recommended",
+   "url": "https://smart-ex.jp/en/product/plan/service/",
+   "confidence": "verified",
+   "checked": "2026-11-08",
+   "sources": [
+    "https://smart-ex.jp/en/product/plan/service/",
+    "https://global.jr-central.co.jp/en/info/oversized-baggage",
+    "https://www.japan.travel/en/plan/"
+   ],
+   "title": "Nozomi 67 to Kyoto, leaves 10:48",
+   "title_local": "のぞみ67号 東京 → 京都",
+   "area": "Tokyo Station",
+   "lat": 35.68123,
+   "lon": 139.76712,
+   "ride": {
+    "lat": 34.98546,
+    "lon": 135.7588,
+    "to": "Kyoto",
+    "fare": {
+     "amount": 14170,
+     "cur": "JPY"
+    }
+   },
+   "summary": "The Tokaido Shinkansen direct from Tokyo to Kyoto, 2 h 12 min, starting at Tokyo Station (platform 19).",
+   "do": "Reserve a seat each on smartEX a day or two ahead. A bag over 160 cm (length + width + height) needs an oversized-baggage seat, booked with the ticket.",
+   "tips": "Earlier: Nozomi 147 at 10:39, arriving 12:50. Later: Nozomi 255 at 11:00, arriving 13:15. From Kyoto Station the Karasuma Line reaches Karasuma-Oike in 5 minutes for ¥220, then it is a 5-minute walk to the Kyoto apartment, which holds bags free before check-in.",
+   "price": "¥14,170 reserved (¥13,970 on smartEX), ¥13,320 non-reserved"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+/* Map tab. */
+.mapwrap { position: fixed; inset: 0 0 calc(var(--tab-h) + var(--safe-b)) 0; --map-panel: 340px; }
+.mapwrap .map { position: absolute; inset: 0; } /* beats .maplibregl-map's position: relative */
+.mapwrap.wide { inset: 0 0 0 var(--rail-w); }
+.mapwrap.wide .map { left: var(--map-panel); }
+.shell.docked .mapwrap { right: var(--dock-w); --map-panel: 280px; }
+
+/* Floating controls: glass panels over the map. */
+.map-top, .map-bottom { position: absolute; left: 8px; right: 8px; z-index: 2; display: flex; flex-direction: column; gap: 6px; pointer-events: none; }
+.map-top > *, .map-bottom > *, .map-row1 > * { pointer-events: auto; }
+.map-top { top: calc(var(--safe-t) + 8px); right: 60px; }
+.map-bottom { bottom: 8px; }
+.map-row1 { display: flex; gap: 8px; align-items: center; pointer-events: none; }
+.map-top .seg { margin: 0; background: var(--glass); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: var(--shadow-sm); }
+.map-cities button { flex: none; min-height: 44px; }
+.map-layers { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; pointer-events: none; }
+.map-layers > * { pointer-events: auto; }
+.map-top .chip, .map-bottom .chip { background: var(--glass); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: var(--shadow-sm); }
+.map-top .chip.on, .map-bottom .chip.on { background: var(--c, var(--accent)); }
+.map-layers .chip.on.l-2022 { --c: var(--gold); color: var(--bg); }
+.map-layers .chip.on.l-2026 { --c: var(--pink); color: var(--bg); }
+.map-day { min-height: 44px; max-width: 100%; padding: 0 10px; border-radius: 999px; border: 1px solid var(--line);
+  background: var(--glass); box-shadow: var(--shadow-sm); font-size: .85rem; }
+.map-note { align-self: flex-start; display: flex; align-items: center; gap: 8px; padding: 4px 4px 4px 12px; border-radius: 12px;
+  background: var(--glass); box-shadow: var(--shadow-sm); font-size: .85rem; color: var(--warn); }
+.map-note .btn { color: var(--fg); }
+.mapwrap:not(.wide) .map-note .btn { min-height: 44px; }
+
+/* Tag chips sit at the bottom on phones, in thumb reach; Save area floats just above them. */
+.map-tags { margin: 0 -8px; padding: 2px 8px 2px; }
+.map-save { align-self: flex-end; min-height: 44px; border-radius: 999px; background: var(--glass); backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px); box-shadow: var(--shadow-sm); }
+
+/* Peek card: what a tapped pin is, with Directions and Details. */
+.peek { position: relative; overflow: hidden; padding: 12px 12px 12px 18px; border-radius: var(--radius); border: 1px solid var(--line);
+  background: var(--bg2); box-shadow: var(--shadow); animation: up .18s ease-out; }
+.peek::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--c, var(--line2)); }
+.peek-head { display: flex; gap: 8px; align-items: flex-start; }
+.peek-text { flex: 1; min-width: 0; }
+.peek h2 { font-size: 1.12rem; margin: 3px 0 2px; overflow-wrap: anywhere; }
+.peek-sub { color: var(--fg2); font-size: .88rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.peek .icon-btn { margin: -4px -4px 0 0; background: transparent; border-color: transparent; }
+.peek-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+
+/* Numbered stops of the day and your stays, drawn as buttons on the map. */
+.pin-stop, .pin-stay { display: grid; place-items: center; padding: 0; cursor: pointer; box-shadow: 0 2px 8px #0006; }
+.pin-stop { width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--bg); background: var(--accent); color: var(--on-accent);
+  font-weight: 700; font-size: .9rem; }
+.pin-stay { width: 32px; height: 32px; border-radius: 10px; border: 2px solid #fff; background: var(--live); color: #fff; }
+.pin-stop::after, .pin-stay::after { content: ''; position: absolute; inset: -7px; } /* 44 px touch target */
+
+/* MapLibre's own controls, in the app's look. */
+.maplibregl-ctrl-top-right { top: var(--safe-t); }
+.maplibregl-ctrl-top-right .maplibregl-ctrl { margin: 8px 8px 0 0; }
+.maplibregl-ctrl-group { background: var(--glass); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-radius: 12px;
+  box-shadow: var(--shadow-sm); border: 1px solid var(--line); overflow: hidden; }
+.maplibregl-ctrl-group:not(:empty) { box-shadow: var(--shadow-sm); }
+.maplibregl-ctrl-group button { width: 44px; height: 44px; }
+.maplibregl-ctrl-group button + button { border-top: 1px solid var(--line); }
+.maplibregl-ctrl button:not(:disabled):hover { background: var(--bg3); }
+.maplibregl-ctrl-attrib.maplibregl-compact { background: var(--glass); color: var(--fg2); }
+.mapwrap:not(.wide) .maplibregl-ctrl-bottom-left { bottom: 104px; } /* above Save area and the tag chips */
+.maplibregl-ctrl-attrib a { color: var(--fg2); }
+/* The control icons are dark drawings: flip them on the dark theme. */
+:root:not([data-theme='light']) .maplibregl-ctrl-icon,
+:root:not([data-theme='light']) .maplibregl-ctrl-attrib-button { filter: invert(1) hue-rotate(180deg); }
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme='dark']) .maplibregl-ctrl-icon,
+  :root:not([data-theme='dark']) .maplibregl-ctrl-attrib-button { filter: none; }
+}
+/* Your location in the app's "live" cyan. */
+.maplibregl-user-location-dot, .maplibregl-user-location-dot::before { background-color: var(--live); }
+.maplibregl-user-location-accuracy-circle { background-color: color-mix(in srgb, var(--live) 18%, transparent); }
+
+.maplibregl-popup-content { background: var(--bg2); color: var(--fg); border-radius: 12px; font-size: .85rem; box-shadow: var(--shadow); }
+.maplibregl-popup-tip { border-top-color: var(--bg2) !important; border-bottom-color: var(--bg2) !important; }
+
+/* Laptops: a list of the ideas in view on the left, controls along the top, the peek bottom left. */
+.map-panel { position: absolute; inset: 0 auto 0 0; width: var(--map-panel); overflow-y: auto; overscroll-behavior: contain;
+  padding: 8px 12px 24px; background: var(--bg2); border-right: 1px solid var(--line); }
+.map-panel .section { margin: 18px 4px 8px; }
+.map-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.map-row { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 48px; padding: 6px 10px; border: 1px solid transparent;
+  border-radius: 10px; background: transparent; text-align: left; }
+.map-row:hover { background: var(--bg3); }
+.map-row.on { background: var(--bg3); border-color: var(--line2); }
+.map-dot { flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--c); }
+.map-num { flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--accent);
+  color: var(--on-accent); font-size: .8rem; font-weight: 700; }
+.map-row-text { display: grid; min-width: 0; }
+.map-row-title { font-weight: 600; font-size: .9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.map-row-sub { color: var(--fg2); font-size: .78rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.map-none { padding: 8px 4px; }
+
+.mapwrap.wide .map-top { top: 12px; left: calc(var(--map-panel) + 12px); right: 64px; }
+.mapwrap.wide .map-tags { margin: 0; padding: 0; }
+.mapwrap.wide .map-row1 { flex-wrap: wrap; }
+.map-cities, .map-save { flex: none; white-space: nowrap; }
+/* Beside the docked assistant the map is narrow: keep the tags to one scrolling row. */
+.shell.docked .mapwrap .map-tags { flex-wrap: nowrap; overflow-x: auto; }
+.mapwrap.wide .map-tags .chip, .mapwrap.wide .map-layers .chip { min-height: 34px; padding: 0 11px; font-size: .82rem; }
+.mapwrap.wide .map-cities button, .mapwrap.wide .map-day { min-height: 34px; }
+.mapwrap.wide .map-save { margin-left: auto; align-self: auto; }
+.mapwrap.wide .map-bottom { left: calc(var(--map-panel) + 12px); right: auto; bottom: 16px; width: min(400px, calc(100% - var(--map-panel) - 24px)); }
+.mapwrap.wide .maplibregl-ctrl-group button { width: 38px; height: 38px; }
+.mapwrap.wide .maplibregl-ctrl-top-right .maplibregl-ctrl { margin: 12px 12px 0 0; }
+/* A small laptop with the assistant docked: the map needs the width more than the list does. */
+@media (max-width: 1279px) {
+  .shell.docked .mapwrap { --map-panel: 0px; }
+  .shell.docked .map-panel { display: none; }
+}
